@@ -1,4 +1,4 @@
-"""Regression tests for the v12 audit fixes (each test fails on the v11 code and passes after the fix)."""
+"""Regression tests for audit fixes (each test fails on the earlier code and passes after the fix)."""
 import os
 import subprocess
 import sys
@@ -22,7 +22,7 @@ def _zone_mission(**kw):
 
 
 class DirectFullSeesPreservationViolations(unittest.TestCase):
-    """v11 bug: apply_full only inspected res.violations, but MISSING/MOVED/DESTINATION_CHANGED are preservation violations, so they never triggered the rebuild."""
+    """Bug: apply_full only inspected res.violations, but MISSING/MOVED/DESTINATION_CHANGED are preservation violations, so they never triggered the rebuild."""
 
     def test_missing_required_waypoint_is_rebuilt(self):
         m = _zone_mission(ordering=[])
@@ -70,7 +70,7 @@ class LLMValueClassNames(unittest.TestCase):
 
 
 class EvaluateWritesPerRunFolder(unittest.TestCase):
-    """v11 bug: `run.py evaluate <root>/raw/<run>` wrote into <root>/processed/ without a run subfolder, so a second evaluation overwrote the first."""
+    """Bug: `run.py evaluate <root>/raw/<run>` wrote into <root>/processed/ without a run subfolder, so a second evaluation overwrote the first."""
 
     def test_targets(self):
         sys.path.insert(0, ROOT)
@@ -105,7 +105,7 @@ class EvaluateWritesPerRunFolder(unittest.TestCase):
 
 
 class ModelFreeSessionsAndProvenance(unittest.TestCase):
-    """v12: provider 'none' (never generates text) + manifest provenance kept on resume (v11 overwrote env/code fingerprint and the condition list)."""
+    """Provider 'none' (never generates text) + manifest provenance kept on resume (the earlier code overwrote env/code fingerprint and the condition list)."""
 
     def test_none_client_cannot_generate(self):
         from src.planner.llm import make_client, LLMError
@@ -150,7 +150,7 @@ class ModelFreeSessionsAndProvenance(unittest.TestCase):
 
 
 class SpecExtraction(unittest.TestCase):
-    """v12: NL -> spec -> classical planner -> verify against the true mission."""
+    """NL -> spec -> classical planner -> verify against the true mission."""
 
     def _m(self, sid="real_chicago_00", folder="benchmark/real"):
         import json

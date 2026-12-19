@@ -12,7 +12,7 @@ def run_session(mission: Mission, provider_cfg: dict, loop_cfg: LoopConfig, seed
     if on_event and hasattr(client, "on_wait"):
         client.on_wait = lambda w, k, why: on_event({"type": "rate_limit", "wait": w, "retry": k, "why": why})
     planner = LLMPlanner(client, provider_cfg.get("temperature", 0.0), provider_cfg.get("max_tokens", 2000), provider_cfg.get("max_parse_retries", 2))
-    from src.benchmark.oracle_cache import assess_cached       # v12: cached oracle (terrain missions take minutes otherwise)
+    from src.benchmark.oracle_cache import assess_cached       # cached oracle (terrain missions take minutes otherwise)
     o = run_condition(mission, planner, loop_cfg, seed, on_event=on_event, feasibility=assess_cached(mission))
     its = [it.__dict__ for it in o.iterations]
     return {"is_mock": client.is_mock, "model": client.model, "provider": client.name, "status": o.status, "released": o.released, "iterations": its,

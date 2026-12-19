@@ -30,7 +30,7 @@ Battery/energy constraint + flight-time model; obstacles; severity levels and su
 11. **Terrain:** no real terrain/building data was bundled; obstacles are synthetic. Real elevation (e.g. SRTM) or building footprints (OpenStreetMap) would be the next data source.
 
 
-## Scope of the evaluation (added v9)
+## Scope of the evaluation
 - The verifier checks **geometric/resource feasibility under modelled constraints**. It does not establish flight safety, regulatory compliance, or executability by a vehicle. `src/verifier/dynamics.py` adds necessary dynamics screens; PX4 SITL/Gazebo execution is NOT performed here (`src/simulator/export_px4.py` exports a `.plan`).
 - Energy is a linear cost proxy (units of route length), not a battery model; see `scripts/energy_sensitivity.py`.
 - Oracle: FEASIBLE is sound by construction; INFEASIBLE only from five necessary conditions; otherwise UNKNOWN (`scripts/oracle_validation.py` reports soundness and the measured incompleteness).
@@ -39,7 +39,7 @@ Battery/energy constraint + flight-time model; obstacles; severity levels and su
 - Mid-flight changes are injected, not sensed; `detection_delays` models late knowledge only.
 
 
-## Status after v10 (what is still NOT done)
+## What is still NOT done
 - **PX4 SITL / Gazebo have not been run**: only the bridge, mission export and world generator exist. The built-in simulator is a point-mass model with representative, uncalibrated vehicle parameters.
 - **Events are sensed in simulation** by statistical sensor models; there is no real sensor pipeline.
 - **No authoritative airspace / DEM / OSM data is bundled**; loaders are tested on synthetic fixtures only.

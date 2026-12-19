@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Build a 3D urban mission set from real geodata (v12): OpenStreetMap building footprints + SRTM terrain.
+"""Build a 3D urban mission set from real geodata: OpenStreetMap building footprints + SRTM terrain.
 
   python scripts/build_bengaluru_set.py --buildings data/geodata_bengaluru/bengaluru_buildings.geojson data/geodata_bengaluru/bengaluru_buildings_east.json \
       --hgt data/geodata_bengaluru/N13E077.hgt --out benchmark/bengaluru --n-per-difficulty 10

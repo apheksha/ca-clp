@@ -1,4 +1,4 @@
-# Geodata: authoritative airspace, terrain, buildings (v10)
+# Geodata: authoritative airspace, terrain, buildings
 
 Loaders only; **no data is bundled or downloaded** (no network access in this code base). `data/geodata_samples/` contains SYNTHETIC fixtures (`scripts/make_geodata_fixtures.py`) that exercise the code.
 
@@ -14,7 +14,7 @@ Verifier/oracle support: terrain-clearance family (min/max AGL, sampled continuo
 Where to get data (check licences yourself; none of this was verified here): national AIP / UAS geozone services (OpenAIP exports, FAA UAS Facility Map, EAD/EUROCONTROL, national U-space geozones), OpenStreetMap via Overpass, SRTM / Copernicus DEM tiles.
 Caveats: coordinates use a local equirectangular projection (fine for tens of km); heights above ground vs. above sea level must be consistent between airspace, terrain and plan (see `docs/VERIFIER_RULES.md`); OSM completeness varies.
 
-## Bengaluru 3D set (v12)
+## Bengaluru 3D set
 `data/geodata_bengaluru/` holds two real OSM building exports (overpass-turbo GeoJSON around IISc/MSRIT and raw Overpass JSON for the area east of it;
 60,330 buildings after de-duplication) and the SRTM tile N13E077.
 ```

@@ -45,7 +45,7 @@ _DAY = ("per day", "perday", "per_day", "daily", "(rpd)", "(tpd)")
 
 def classify_429(text: str) -> str:
     """'daily' only when the provider names a per-day quota and no per-minute one; everything else is a transient limit that waiting fixes.
-    (v11 treated any Gemini 'Quota exceeded for metric' as daily, but Gemini words its PER-MINUTE quota the same way, with quotaId '...PerMinute...',
+    (an earlier version treated any Gemini 'Quota exceeded for metric' as daily, but Gemini words its PER-MINUTE quota the same way, with quotaId '...PerMinute...',
     so free-tier runs stopped early and needed --resume.)"""
     t = text.lower()
     if any(w in t for w in _DAY) and not any(w in t for w in _MINUTE):

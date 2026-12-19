@@ -1,4 +1,4 @@
-"""Regression tests for the merged final package (v9 additions kept in the V11 code base + fixes)."""
+"""Regression tests for the merged code base (earlier additions kept, plus fixes)."""
 import json, os, subprocess, sys, tempfile, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -33,7 +33,7 @@ class SimConfig:
     record_every: int = 5                 # store every n-th step
     stop_on_collision: bool = True
     seed: int = 0
-    # v12 flight-dynamics options (default off = earlier behaviour)
+    # flight-dynamics options (default off = earlier behaviour)
     turn_limit: bool = False              # cap the lateral acceleration at min(max_lateral_accel, V^2 / min_turn_radius_m): an explicit turning-radius limit
     smoothing_radius_m: float = 0.0       # replace every corner at a NON-required waypoint by a circular fillet of this radius (fly-by); required sites stay fly-over
     loc_delay_s: float = 0.0              # state-estimation delay: position fixes describe the vehicle `loc_delay_s` seconds earlier

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""State-estimation delay at the planning level (v12, no model calls).
+"""State-estimation delay at the planning level (no model calls).
 
 When a change is detected the re-planner starts from the ESTIMATED position. If the estimate lags by tau seconds, the vehicle is really v*tau further along its
 old route. For every zone change of the model-free mid-flight cases (new or enlarged zone, airport and synthetic missions), the visibility-graph planner plans

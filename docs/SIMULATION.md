@@ -1,4 +1,4 @@
-# Flight simulation, vehicle physics and online events (v10)
+# Flight simulation, vehicle physics and online events
 
 | Piece | File | Status |
 |---|---|---|

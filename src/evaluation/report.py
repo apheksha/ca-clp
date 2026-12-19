@@ -293,7 +293,7 @@ def make_figures(df: pd.DataFrame, summ_cond: pd.DataFrame, summ_diff: pd.DataFr
     plt.close(fig)
     pv = summ_diff.pivot(index="condition", columns="difficulty", values="final_success_rate")
     known = ["easy", "medium", "hard", "corridor", "vertical", "combo", "real_easy", "real_medium", "real_hard", "blr_easy", "blr_medium", "blr_hard", "infeasible"]
-    pv = pv.reindex(columns=[c for c in known if c in pv.columns] + sorted(c for c in pv.columns if c not in known))   # v12: unknown difficulty labels are kept, not dropped
+    pv = pv.reindex(columns=[c for c in known if c in pv.columns] + sorted(c for c in pv.columns if c not in known))   # unknown difficulty labels are kept, not dropped
     fig, ax = plt.subplots(figsize=(8, 4.5))
     pv.plot(kind="bar", ax=ax)
     ax.set_ylabel("final success rate")

@@ -50,11 +50,11 @@ EXP = "config/experiments.yaml"
 DYN = "config/experiments_dynamic_rerun.yaml"
 DYN_SYN = "config/experiments_dynamic_rerun_synthetic.yaml"
 BENGALURU = ["A_llm_only", "C_full", "C_prescriptive", "G_direct_patch", "E_classical"]
-SECOND = ["A_llm_only", "C_full", "C_prescriptive", "G_direct_patch"]      # v12.1: lean - the comparison the paper needs (RQ1/RQ2), no binary ablation
+SECOND = ["A_llm_only", "C_full", "C_prescriptive", "G_direct_patch"]      # lean: the comparison the paper needs (RQ1/RQ2), no binary ablation
 SPEC_DIRS = ["benchmark/real", "benchmark/generated"]
 # tests that guard the experimental logic itself (verifier, oracle, repair loop, mission sets, mid-flight changes, client quota handling): a failure here stops the run
 CORE_TESTS = {"tests.test_verifier", "tests.test_loop", "tests.test_benchmark", "tests.test_dynamic", "tests.test_dynamic_stale", "tests.test_robustness",
-              "tests.test_v12_free_run", "tests.test_v12_audit_fixes"}
+              "tests.test_free_run", "tests.test_audit_regressions"}
 WORST = {"tempcheck": 12, "spec": 171, "bengaluru": 30 * 7, "second": 53 * 7, "dynamic": 82 * 6, "dynamic_synthetic": 63 * 6, "spec_second": 171}
 
 

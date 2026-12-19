@@ -1,0 +1,1340 @@
+{
+ "scenario_id": "lay_london_03",
+ "difficulty": "real_easy",
+ "mission": {
+  "mission_id": "lay_london_03",
+  "description": "Fly from the base at (13267, 1987) to the destination at (18494, 17104). The route must pass through the required points A (Kenley Glider Field) at (10663, -21635), B (New Model Farm Airstrip) at (-16590, 19374); visit A before B. Maintain an altitude between 20 and 120 meters at every waypoint. Avoid all restricted zones and obstacles (Z1 [RAF Northolt (EGWU, medium_airport) protection radius 5000 m], Z2 [London Heathrow Airport (EGLL, large_airport) protection radius 8000 m], Z3 [London City Airport (EGLC, medium_airport) protection radius 5000 m], Z4 [London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m]), including the straight paths between waypoints. Keep the total horizontal route length at or below 151678 meters. (START is The Royal London Hospital Helipad; DEST is Metropolitan Police Air Support Unit Lippitts Hill.) Coordinates are meters east/north of the region center.",
+  "start": [
+   13266.6,
+   1986.8
+  ],
+  "destination": [
+   18493.7,
+   17103.8
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 10662.9,
+    "y": -21635.3
+   },
+   {
+    "id": "B",
+    "x": -16590.2,
+    "y": 19374.2
+   }
+  ],
+  "min_altitude": 20.0,
+  "max_altitude": 120.0,
+  "max_distance": 151678.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8848.6,
+      5893.5
+     ],
+     [
+      -9369.0,
+      7400.0
+     ],
+     [
+      -10845.6,
+      8526.6
+     ],
+     [
+      -12439.6,
+      8378.3
+     ],
+     [
+      -13790.6,
+      7642.0
+     ],
+     [
+      -14356.9,
+      5893.5
+     ],
+     [
+      -14022.3,
+      4170.4
+     ],
+     [
+      -12430.5,
+      3447.8
+     ],
+     [
+      -10782.6,
+      3467.6
+     ],
+     [
+      -9273.5,
+      4228.0
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9284.7,
+      5893.5
+     ],
+     [
+      -5547.2,
+      5893.5
+     ],
+     [
+      -6413.2,
+      8058.7
+     ],
+     [
+      -7388.4,
+      10145.7
+     ],
+     [
+      -9974.7,
+      7559.4
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9974.7,
+      7559.4
+     ],
+     [
+      -7504.4,
+      10029.7
+     ],
+     [
+      -9336.6,
+      11455.8
+     ],
+     [
+      -11640.6,
+      12023.4
+     ],
+     [
+      -11640.6,
+      8249.4
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11640.6,
+      8249.4
+     ],
+     [
+      -11640.6,
+      11793.7
+     ],
+     [
+      -13974.6,
+      11528.4
+     ],
+     [
+      -15908.7,
+      10161.6
+     ],
+     [
+      -13306.5,
+      7559.4
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13306.5,
+      7559.4
+     ],
+     [
+      -15704.0,
+      9956.9
+     ],
+     [
+      -17358.0,
+      8261.7
+     ],
+     [
+      -17289.1,
+      5893.5
+     ],
+     [
+      -13996.5,
+      5893.5
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13996.5,
+      5893.5
+     ],
+     [
+      -17705.6,
+      5893.5
+     ],
+     [
+      -16864.7,
+      3729.6
+     ],
+     [
+      -16001.7,
+      1532.4
+     ],
+     [
+      -13306.5,
+      4227.6
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13306.5,
+      4227.6
+     ],
+     [
+      -16059.8,
+      1474.3
+     ],
+     [
+      -14031.7,
+      121.0
+     ],
+     [
+      -11640.6,
+      233.4
+     ],
+     [
+      -11640.6,
+      3537.6
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11640.6,
+      3537.6
+     ],
+     [
+      -11640.6,
+      -340.3
+     ],
+     [
+      -9399.8,
+      483.6
+     ],
+     [
+      -7260.4,
+      1513.3
+     ],
+     [
+      -9974.7,
+      4227.6
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9974.7,
+      4227.6
+     ],
+     [
+      -7416.5,
+      1669.4
+     ],
+     [
+      -6196.4,
+      3638.4
+     ],
+     [
+      -5798.4,
+      5893.5
+     ],
+     [
+      -9284.7,
+      5893.5
+     ]
+    ],
+    "description": "RAF Northolt (EGWU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9778.8,
+      -3252.7
+     ],
+     [
+      -10737.0,
+      -816.5
+     ],
+     [
+      -13066.8,
+      711.4
+     ],
+     [
+      -15807.0,
+      1006.0
+     ],
+     [
+      -17837.1,
+      -758.0
+     ],
+     [
+      -19236.1,
+      -3252.7
+     ],
+     [
+      -18097.0,
+      -5975.2
+     ],
+     [
+      -15961.9,
+      -7605.2
+     ],
+     [
+      -13054.2,
+      -7759.3
+     ],
+     [
+      -10920.2,
+      -5944.9
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -10760.6,
+      -3252.7
+     ],
+     [
+      -5313.8,
+      -3252.7
+     ],
+     [
+      -5482.1,
+      495.1
+     ],
+     [
+      -7908.4,
+      3368.9
+     ],
+     [
+      -11864.6,
+      -587.3
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11864.6,
+      -587.3
+     ],
+     [
+      -7780.1,
+      3497.2
+     ],
+     [
+      -10928.7,
+      5441.6
+     ],
+     [
+      -14530.0,
+      6536.4
+     ],
+     [
+      -14530.0,
+      516.7
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14530.0,
+      516.7
+     ],
+     [
+      -14530.0,
+      6526.4
+     ],
+     [
+      -18141.4,
+      5466.0
+     ],
+     [
+      -21087.4,
+      3304.7
+     ],
+     [
+      -17195.4,
+      -587.3
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17195.4,
+      -587.3
+     ],
+     [
+      -21001.1,
+      3218.4
+     ],
+     [
+      -23192.9,
+      335.6
+     ],
+     [
+      -24253.7,
+      -3252.7
+     ],
+     [
+      -18299.4,
+      -3252.7
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18299.4,
+      -3252.7
+     ],
+     [
+      -23666.4,
+      -3252.7
+     ],
+     [
+      -23601.8,
+      -7010.4
+     ],
+     [
+      -20953.1,
+      -9675.8
+     ],
+     [
+      -17195.4,
+      -5918.1
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17195.4,
+      -5918.1
+     ],
+     [
+      -20959.3,
+      -9682.0
+     ],
+     [
+      -18327.2,
+      -12419.8
+     ],
+     [
+      -14530.0,
+      -12405.3
+     ],
+     [
+      -14530.0,
+      -7022.1
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14530.0,
+      -7022.1
+     ],
+     [
+      -14530.0,
+      -12655.4
+     ],
+     [
+      -10714.0,
+      -12465.2
+     ],
+     [
+      -7549.3,
+      -10233.4
+     ],
+     [
+      -11864.6,
+      -5918.1
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11864.6,
+      -5918.1
+     ],
+     [
+      -7998.7,
+      -9784.0
+     ],
+     [
+      -5616.7,
+      -6944.7
+     ],
+     [
+      -5163.5,
+      -3252.7
+     ],
+     [
+      -10760.6,
+      -3252.7
+     ]
+    ],
+    "description": "London Heathrow Airport (EGLL, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      24078.9,
+      589.2
+     ],
+     [
+      23256.9,
+      2166.4
+     ],
+     [
+      22032.4,
+      3355.1
+     ],
+     [
+      20327.1,
+      3043.5
+     ],
+     [
+      18987.0,
+      2299.8
+     ],
+     [
+      18513.0,
+      589.2
+     ],
+     [
+      18729.0,
+      -1028.1
+     ],
+     [
+      20224.8,
+      -1894.0
+     ],
+     [
+      21935.8,
+      -1882.7
+     ],
+     [
+      23355.3,
+      -948.6
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      23487.4,
+      589.2
+     ],
+     [
+      26872.8,
+      589.2
+     ],
+     [
+      26713.4,
+      2901.3
+     ],
+     [
+      25280.9,
+      4738.6
+     ],
+     [
+      22797.4,
+      2255.1
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      22797.4,
+      2255.1
+     ],
+     [
+      25433.8,
+      4891.5
+     ],
+     [
+      23392.6,
+      6048.1
+     ],
+     [
+      21131.5,
+      6739.8
+     ],
+     [
+      21131.5,
+      2945.1
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21131.5,
+      2945.1
+     ],
+     [
+      21131.5,
+      6697.5
+     ],
+     [
+      18971.0,
+      5805.2
+     ],
+     [
+      16861.0,
+      4859.7
+     ],
+     [
+      19465.6,
+      2255.1
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19465.6,
+      2255.1
+     ],
+     [
+      17123.7,
+      4597.0
+     ],
+     [
+      15705.3,
+      2836.8
+     ],
+     [
+      15136.5,
+      589.2
+     ],
+     [
+      18775.6,
+      589.2
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      18775.6,
+      589.2
+     ],
+     [
+      15260.6,
+      589.2
+     ],
+     [
+      15613.3,
+      -1696.5
+     ],
+     [
+      17131.5,
+      -3410.8
+     ],
+     [
+      19465.6,
+      -1076.7
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19465.6,
+      -1076.7
+     ],
+     [
+      16927.7,
+      -3614.6
+     ],
+     [
+      18923.3,
+      -4741.8
+     ],
+     [
+      21131.5,
+      -5190.8
+     ],
+     [
+      21131.5,
+      -1766.7
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21131.5,
+      -1766.7
+     ],
+     [
+      21131.5,
+      -5468.9
+     ],
+     [
+      23390.3,
+      -4863.9
+     ],
+     [
+      25390.6,
+      -3669.9
+     ],
+     [
+      22797.4,
+      -1076.7
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      22797.4,
+      -1076.7
+     ],
+     [
+      25448.9,
+      -3728.2
+     ],
+     [
+      26780.4,
+      -1750.7
+     ],
+     [
+      26940.1,
+      589.2
+     ],
+     [
+      23487.4,
+      589.2
+     ]
+    ],
+    "description": "London City Airport (EGLC, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      22489.7,
+      -18814.3
+     ],
+     [
+      21817.3,
+      -17227.0
+     ],
+     [
+      20388.4,
+      -16063.6
+     ],
+     [
+      18649.9,
+      -16307.7
+     ],
+     [
+      17393.4,
+      -17084.9
+     ],
+     [
+      16756.5,
+      -18814.3
+     ],
+     [
+      17354.2,
+      -20472.9
+     ],
+     [
+      18757.4,
+      -21310.9
+     ],
+     [
+      20468.6,
+      -21650.9
+     ],
+     [
+      21822.6,
+      -20499.9
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z4S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21910.7,
+      -18814.3
+     ],
+     [
+      25660.2,
+      -18814.3
+     ],
+     [
+      24838.1,
+      -16625.9
+     ],
+     [
+      23920.1,
+      -14449.0
+     ],
+     [
+      21220.7,
+      -17148.4
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21220.7,
+      -17148.4
+     ],
+     [
+      23908.0,
+      -14461.1
+     ],
+     [
+      21928.8,
+      -13082.9
+     ],
+     [
+      19554.8,
+      -12576.4
+     ],
+     [
+      19554.8,
+      -16458.4
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19554.8,
+      -16458.4
+     ],
+     [
+      19554.8,
+      -12733.5
+     ],
+     [
+      17367.7,
+      -13534.2
+     ],
+     [
+      15142.2,
+      -14401.7
+     ],
+     [
+      17888.9,
+      -17148.4
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17888.9,
+      -17148.4
+     ],
+     [
+      15545.9,
+      -14805.4
+     ],
+     [
+      14334.5,
+      -16652.0
+     ],
+     [
+      13917.1,
+      -18814.3
+     ],
+     [
+      17198.9,
+      -18814.3
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17198.9,
+      -18814.3
+     ],
+     [
+      13421.2,
+      -18814.3
+     ],
+     [
+      14037.7,
+      -21099.5
+     ],
+     [
+      15280.1,
+      -23089.0
+     ],
+     [
+      17888.9,
+      -20480.2
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17888.9,
+      -20480.2
+     ],
+     [
+      15553.4,
+      -22815.7
+     ],
+     [
+      17257.9,
+      -24359.5
+     ],
+     [
+      19554.8,
+      -24818.6
+     ],
+     [
+      19554.8,
+      -21170.2
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19554.8,
+      -21170.2
+     ],
+     [
+      19554.8,
+      -25052.5
+     ],
+     [
+      21912.8,
+      -24507.1
+     ],
+     [
+      23710.7,
+      -22970.2
+     ],
+     [
+      21220.7,
+      -20480.2
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21220.7,
+      -20480.2
+     ],
+     [
+      23555.6,
+      -22815.1
+     ],
+     [
+      25204.1,
+      -21154.3
+     ],
+     [
+      25521.7,
+      -18814.3
+     ],
+     [
+      21910.7,
+      -18814.3
+     ]
+    ],
+    "description": "London Biggin Hill Airport (EGKB, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": null,
+  "energy_k_v": 0.5,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_london_03",
+  "region": "london",
+  "region_center": [
+   51.5,
+   -0.25
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 4,
+  "zone_density": 0.1544,
+  "distance_slack": 1.4,
+  "altitude_band_width": 100.0,
+  "n_required": 2,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 108161.765774,
+  "lower_bound": 108161.8,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": null,
+  "nl_style": "formal",
+  "site_names": {
+   "A": "Kenley Glider Field",
+   "B": "New Model Farm Airstrip",
+   "START": "The Royal London Hospital Helipad",
+   "DEST": "Metropolitan Police Air Support Unit Lippitts Hill"
+  },
+  "n_blocked_legs": 1,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

@@ -74,7 +74,7 @@ def classical_replanner(clearance_m: float | None = None, edge_clearance_m: floa
     """clearance_m: extra clearance (metres) around zones for the witness route. The default (tiny) clearance verifies fine but is NOT execution-robust: a vehicle that cuts
     corners / drifts in wind hits a zone it merely 'touches'. Use >= a few tracking-error widths (e.g. 30 m) when the plan will really be flown."""
     def f(rem: Mission, stale: FlightPlan, seed: int):
-        a = assess(rem, clear=(clearance_m / rem.unit_m) if clearance_m else None, edge_clearance=edge_clearance_m / rem.unit_m)   # v12: legs keep edge_clearance_m
+        a = assess(rem, clear=(clearance_m / rem.unit_m) if clearance_m else None, edge_clearance=edge_clearance_m / rem.unit_m)   # legs keep edge_clearance_m
         return a.witness_plan if a.status == "FEASIBLE" else None
     f.name = "classical"
     return f

@@ -1,0 +1,1042 @@
+{
+ "scenario_id": "lay_chicago_01",
+ "difficulty": "real_medium",
+ "mission": {
+  "mission_id": "lay_chicago_01",
+  "description": "Route START(-19616,-3932) -> DEST(7929,-12410) via A (Gottlieb Heliport) at (-11886, 1266), B (Crown Point Corporation Helipad) at (-6720, 13821), C (John H. Stroger Hospital of Cook County Heliport) at (2201, -2802). Order: visit A before B; visit B before C. Altitude 30-100 m at all waypoints. No entry to or crossing of Z1 [Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m], Z2 [Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m], Z3 [Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m]. Total length <= 63653 meters. Battery: 70128 energy units, where energy = route length + 30 x total climb (so low altitudes save battery). (START is Elmhurst Memorial Hospital Heliport; DEST is University of Chicago Hospitals Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   -19615.9,
+   -3932.4
+  ],
+  "destination": [
+   7928.6,
+   -12409.5
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": -11886.5,
+    "y": 1265.6
+   },
+   {
+    "id": "B",
+    "x": -6719.5,
+    "y": 13820.7
+   },
+   {
+    "id": "C",
+    "x": 2201.4,
+    "y": -2801.9
+   }
+  ],
+  "min_altitude": 30.0,
+  "max_altitude": 100.0,
+  "max_distance": 63653.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      186.1,
+      -12676.4
+     ],
+     [
+      -470.3,
+      -9915.7
+     ],
+     [
+      -2991.7,
+      -8204.9
+     ],
+     [
+      -5753.7,
+      -8671.6
+     ],
+     [
+      -7971.3,
+      -9884.9
+     ],
+     [
+      -8779.5,
+      -12676.4
+     ],
+     [
+      -8083.1,
+      -15114.3
+     ],
+     [
+      -5701.6,
+      -17038.9
+     ],
+     [
+      -3060.2,
+      -16688.5
+     ],
+     [
+      -928.9,
+      -15314.9
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -567.7,
+      -12676.4
+     ],
+     [
+      5446.0,
+      -12676.4
+     ],
+     [
+      4458.4,
+      -9033.2
+     ],
+     [
+      2378.0,
+      -5961.3
+     ],
+     [
+      -1671.7,
+      -10011.0
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1671.7,
+      -10011.0
+     ],
+     [
+      2301.2,
+      -6038.1
+     ],
+     [
+      -534.8,
+      -3496.9
+     ],
+     [
+      -4337.1,
+      -3173.8
+     ],
+     [
+      -4337.1,
+      -8907.0
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -4337.1,
+      -8907.0
+     ],
+     [
+      -4337.1,
+      -3142.6
+     ],
+     [
+      -7803.9,
+      -4306.7
+     ],
+     [
+      -11283.4,
+      -5730.1
+     ],
+     [
+      -7002.5,
+      -10011.0
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7002.5,
+      -10011.0
+     ],
+     [
+      -11363.8,
+      -5649.7
+     ],
+     [
+      -12809.6,
+      -9167.0
+     ],
+     [
+      -13819.8,
+      -12676.4
+     ],
+     [
+      -8106.5,
+      -12676.4
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8106.5,
+      -12676.4
+     ],
+     [
+      -13985.2,
+      -12676.4
+     ],
+     [
+      -12738.2,
+      -16156.3
+     ],
+     [
+      -11201.7,
+      -19541.0
+     ],
+     [
+      -7002.5,
+      -15341.8
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7002.5,
+      -15341.8
+     ],
+     [
+      -11100.3,
+      -19439.6
+     ],
+     [
+      -7894.3,
+      -21264.4
+     ],
+     [
+      -4337.1,
+      -22194.1
+     ],
+     [
+      -4337.1,
+      -16445.8
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -4337.1,
+      -16445.8
+     ],
+     [
+      -4337.1,
+      -21744.0
+     ],
+     [
+      -522.3,
+      -21886.1
+     ],
+     [
+      2427.9,
+      -19441.4
+     ],
+     [
+      -1671.7,
+      -15341.8
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1671.7,
+      -15341.8
+     ],
+     [
+      2352.9,
+      -19366.4
+     ],
+     [
+      3993.6,
+      -16127.1
+     ],
+     [
+      4831.5,
+      -12676.4
+     ],
+     [
+      -567.7,
+      -12676.4
+     ]
+    ],
+    "description": "Chicago Midway International Airport (KMDW, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12345.4,
+      8739.9
+     ],
+     [
+      -13388.6,
+      11521.5
+     ],
+     [
+      -15678.0,
+      12752.8
+     ],
+     [
+      -18297.1,
+      12730.4
+     ],
+     [
+      -20590.0,
+      11249.9
+     ],
+     [
+      -21213.7,
+      8739.9
+     ],
+     [
+      -20750.4,
+      6085.5
+     ],
+     [
+      -18270.3,
+      4413.9
+     ],
+     [
+      -15623.7,
+      4747.8
+     ],
+     [
+      -13132.6,
+      6073.9
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13180.6,
+      8739.9
+     ],
+     [
+      -7053.6,
+      8739.9
+     ],
+     [
+      -8581.8,
+      12206.1
+     ],
+     [
+      -9946.8,
+      15743.1
+     ],
+     [
+      -14284.6,
+      11405.3
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14284.6,
+      11405.3
+     ],
+     [
+      -10464.8,
+      15225.1
+     ],
+     [
+      -13260.7,
+      17646.6
+     ],
+     [
+      -16950.0,
+      18543.3
+     ],
+     [
+      -16950.0,
+      12509.3
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16950.0,
+      12509.3
+     ],
+     [
+      -16950.0,
+      18253.8
+     ],
+     [
+      -20643.9,
+      17657.8
+     ],
+     [
+      -23687.6,
+      15477.5
+     ],
+     [
+      -19615.4,
+      11405.3
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19615.4,
+      11405.3
+     ],
+     [
+      -23849.3,
+      15639.2
+     ],
+     [
+      -25499.4,
+      12281.2
+     ],
+     [
+      -26131.2,
+      8739.9
+     ],
+     [
+      -20719.4,
+      8739.9
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -20719.4,
+      8739.9
+     ],
+     [
+      -26427.9,
+      8739.9
+     ],
+     [
+      -25925.6,
+      5022.1
+     ],
+     [
+      -23455.1,
+      2234.8
+     ],
+     [
+      -19615.4,
+      6074.5
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19615.4,
+      6074.5
+     ],
+     [
+      -23768.8,
+      1921.1
+     ],
+     [
+      -20678.1,
+      -260.5
+     ],
+     [
+      -16950.0,
+      -1104.2
+     ],
+     [
+      -16950.0,
+      4970.5
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16950.0,
+      4970.5
+     ],
+     [
+      -16950.0,
+      -1032.2
+     ],
+     [
+      -13231.0,
+      -238.5
+     ],
+     [
+      -10326.2,
+      2116.1
+     ],
+     [
+      -14284.6,
+      6074.5
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14284.6,
+      6074.5
+     ],
+     [
+      -10537.2,
+      2327.1
+     ],
+     [
+      -8400.2,
+      5198.5
+     ],
+     [
+      -7491.0,
+      8739.9
+     ],
+     [
+      -13180.6,
+      8739.9
+     ]
+    ],
+    "description": "Chicago O'Hare International Airport (KORD, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13926.3,
+      23820.4
+     ],
+     [
+      -14347.6,
+      25427.6
+     ],
+     [
+      -15818.7,
+      26653.1
+     ],
+     [
+      -17527.8,
+      26422.1
+     ],
+     [
+      -18916.5,
+      25391.9
+     ],
+     [
+      -19388.7,
+      23820.4
+     ],
+     [
+      -18985.8,
+      22311.5
+     ],
+     [
+      -17591.1,
+      21206.5
+     ],
+     [
+      -15826.5,
+      21113.6
+     ],
+     [
+      -14540.1,
+      22120.2
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14320.5,
+      23820.4
+     ],
+     [
+      -10449.0,
+      23820.4
+     ],
+     [
+      -11474.8,
+      25975.0
+     ],
+     [
+      -12665.3,
+      27831.5
+     ],
+     [
+      -15010.5,
+      25486.3
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15010.5,
+      25486.3
+     ],
+     [
+      -12278.6,
+      28218.2
+     ],
+     [
+      -14451.4,
+      29192.0
+     ],
+     [
+      -16676.4,
+      29843.4
+     ],
+     [
+      -16676.4,
+      26176.3
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16676.4,
+      26176.3
+     ],
+     [
+      -16676.4,
+      29942.8
+     ],
+     [
+      -18925.3,
+      29249.8
+     ],
+     [
+      -21007.5,
+      28151.5
+     ],
+     [
+      -18342.3,
+      25486.3
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18342.3,
+      25486.3
+     ],
+     [
+      -21051.8,
+      28195.8
+     ],
+     [
+      -22053.0,
+      26047.5
+     ],
+     [
+      -22538.8,
+      23820.4
+     ],
+     [
+      -19032.3,
+      23820.4
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19032.3,
+      23820.4
+     ],
+     [
+      -22530.7,
+      23820.4
+     ],
+     [
+      -22189.9,
+      21536.6
+     ],
+     [
+      -20844.8,
+      19652.0
+     ],
+     [
+      -18342.3,
+      22154.5
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18342.3,
+      22154.5
+     ],
+     [
+      -20828.7,
+      19668.1
+     ],
+     [
+      -19050.4,
+      18089.0
+     ],
+     [
+      -16676.4,
+      17667.0
+     ],
+     [
+      -16676.4,
+      21464.5
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16676.4,
+      21464.5
+     ],
+     [
+      -16676.4,
+      17751.7
+     ],
+     [
+      -14512.8,
+      18597.1
+     ],
+     [
+      -12641.1,
+      19785.1
+     ],
+     [
+      -15010.5,
+      22154.5
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15010.5,
+      22154.5
+     ],
+     [
+      -12478.8,
+      19622.8
+     ],
+     [
+      -11098.5,
+      21510.0
+     ],
+     [
+      -10994.2,
+      23820.4
+     ],
+     [
+      -14320.5,
+      23820.4
+     ]
+    ],
+    "description": "Chicago Executive Airport (KPWK, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": 70128.0,
+  "energy_k_v": 30.0,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_chicago_01",
+  "region": "chicago",
+  "region_center": [
+   41.9,
+   -87.7
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 3,
+  "zone_density": 0.17,
+  "distance_slack": 1.2,
+  "altitude_band_width": 70.0,
+  "n_required": 3,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 52941.666298,
+  "lower_bound": 52941.7,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": 1.3,
+  "nl_style": "terse",
+  "site_names": {
+   "A": "Gottlieb Heliport",
+   "B": "Crown Point Corporation Helipad",
+   "C": "John H. Stroger Hospital of Cook County Heliport",
+   "START": "Elmhurst Memorial Hospital Heliport",
+   "DEST": "University of Chicago Hospitals Heliport"
+  },
+  "n_blocked_legs": 1,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

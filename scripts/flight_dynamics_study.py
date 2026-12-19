@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Flight-dynamics check of the RELEASED plans (v12, no model calls) - answers the review's request for turning radius, climb-rate limits and path smoothing.
+"""Flight-dynamics check of the RELEASED plans (no model calls) - answers the review's request for turning radius, climb-rate limits and path smoothing.
 
 For every verified plan of C_full, C_prescriptive, G1 and E (seed 0) it reports
   (1) GEOMETRY  - the plan smoothed with the vehicle's effective turn radius R = max(min_turn_radius, v_cruise^2 / max_lateral_accel) at every corner that is not a

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Delayed map updates and state-estimation delay (v12, no model calls) - the review asked for delays measured in time, not only as a share of the route.
+"""Delayed map updates and state-estimation delay (no model calls) - the review asked for delays measured in time, not only as a share of the route.
 
 Online episodes in the built-in simulator (src/dynamic/online_experiment.py): a verified plan is flown; a zone appears or is enlarged on the remaining route; the
 UAV learns about it by a map update that arrives `broadcast latency` seconds later (UTM/NOTAM-style message), re-plans with the visibility-graph planner (legs keep 20 m from zones) after a

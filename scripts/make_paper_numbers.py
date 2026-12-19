@@ -53,6 +53,8 @@ def put(name: str, value, src: str, fmt: str | None = None):
     elif fmt == "sci":                     # e.g. 6.0\times10^{-8} (math mode)
         m_, e_ = f"{value:.1e}".split("e")
         s = f"${m_}\\times10^{{{int(e_)}}}$" if value < 0.001 else f"{value:.3f}"
+    elif fmt in (",", ",.0f") and isinstance(value, (int, float)) and abs(value) < 9999.5:
+        s = f"{value:.0f}" if fmt == ",.0f" else str(value)    # IEEE style: thousands separator only from five digits on (6512, but 60,330)
     else:
         s = format(value, fmt)
     TEX.append((name, s))
@@ -73,17 +75,17 @@ def macro_name(name: str) -> str:
 # ------------------------------------------------------------------------------------------------------------------------------
 ORDER = ["A_llm_only", "B_llm_verify", "D_resample", "X_binary_feedback", "X_binary_targeted", "X_localized", "X_one_iteration", "C_full", "X_no_guard",
          "X_no_precheck", "X_evidence_regen", "C_prescriptive", "G_direct_patch", "G_direct_full", "G_direct_full_witness", "E_classical", "F_astar"]
-# v12.1: one identifier per condition, used identically in Table II, Fig. 2 and the text (review: consistent names)
+# one identifier per condition, used identically in Table II, Fig. 2 and the text (review: consistent names)
 IDENT = {"A_llm_only": "A", "B_llm_verify": "B", "D_resample": "D", "X_binary_feedback": "X\\_binary", "X_binary_targeted": "X\\_binary\\_targ",
          "X_localized": "X\\_localized", "X_one_iteration": "X\\_one\\_round", "C_full": "C\\_full", "X_no_guard": "X\\_no\\_guard", "X_no_precheck": "X\\_no\\_precheck",
          "X_evidence_regen": "X\\_evid\\_regen", "C_prescriptive": "C\\_prescriptive", "G_direct_patch": "G1", "G_direct_full": "G2", "G_direct_full_witness": "G3",
-         "E_classical": "E", "F_astar": "F"}
+         "E_classical": "VG", "F_astar": "A$^{*}$"}     # descriptive planner names (E/F collided with the energy W and the feasible set F)
 WHAT = {"A_llm_only": "first plan released, no verifier", "B_llm_verify": "first plan, released only if valid", "D_resample": "new plan each round, $T{=}0.7$",
         "X_binary_feedback": "binary feedback, regenerate", "X_binary_targeted": "binary feedback, targeted", "X_localized": "localized feedback, regenerate",
         "X_one_iteration": "as C\\_full, one round", "C_full": "evidence, targeted, guard, precheck", "X_no_guard": "as C\\_full, no guard",
         "X_no_precheck": "as C\\_full, no precheck", "X_evidence_regen": "evidence, regenerate", "C_prescriptive": "evidence + verifier detours",
-        "G_direct_patch": "detours applied, no model", "G_direct_full": "G1 + rebuild required points", "G_direct_full_witness": "G2, else oracle witness",
-        "E_classical": "visibility-graph planner", "F_astar": "grid A* planner"}
+        "G_direct_patch": "detours applied, no model", "G_direct_full": "G1 + rebuild required points", "G_direct_full_witness": "G2, else witness plan",
+        "E_classical": "visibility graph (= oracle witness)", "F_astar": "grid A*, separate code"}
 LABEL = {k: (f"\\textbf{{{v}}}" if k in ("C_full", "C_prescriptive") else v) for k, v in IDENT.items()}
 
 real, man_r = load_runs(RUN_REAL)
@@ -157,6 +159,9 @@ verified = [c for c in ORDER if c not in ("A_llm_only",)]
 put("unsafeVerifiedAll", int(sum(((real_f[real_f.condition == c].released & ~real_f[real_f.condition == c].final_success).sum()) for c in verified)
                              + sum(((syn_f[syn_f.condition == c].released & ~syn_f[syn_f.condition == c].final_success).sum()) for c in verified)), "both runs")
 put("realAzone", float(a_r.init_viol_no_fly_zone.mean()), RUN_REAL, "pct0")
+put("realAunsafeP", float((a_r.released & ~a_r.final_success).mean()), RUN_REAL, "pct")     # one decimal, as in Table I
+put("synAunsafeP", float((a_s.released & ~a_s.final_success).mean()), RUN_SYN, "pct")
+put("realAzoneP", float(a_r.init_viol_no_fly_zone.mean()), RUN_REAL, "pct")
 put("synAzone", float(a_s.init_viol_no_fly_zone.mean()), RUN_SYN, "pct0")
 for fam in ("altitude", "distance", "ordering", "energy", "mission_preservation"):
     put(f"realAviol{fam.replace('_', '')}", int(a_r[f"init_viol_{fam}"].sum()), RUN_REAL)
@@ -312,7 +317,7 @@ if rep_ok:
     put("repFirstSame", sum(fo[k] == fn[k] for k in common) / len(common), src + ";" + RUN_SYN, "pct0")
     put("repDates", "5--6 November 2026", src)
 
-for run, tag in ((DYN_REAL_OLD, "dr"), (DYN_SYN_OLD, "ds")):      # v12.1: count reconciliation (review: 172 / 146 / 30 / 171)
+for run, tag in ((DYN_REAL_OLD, "dr"), (DYN_SYN_OLD, "ds")):      # count reconciliation (review: 172 / 146 / 30 / 171)
     cr = pd.read_csv(f"{AUDIT}/{run}/count_reconciliation.csv")
     full = cr[cr.missing_units_vs_union == 0]
     put(f"{tag}Records", int(full.records.max()), f"{AUDIT}/{run}/count_reconciliation.csv")
@@ -523,7 +528,7 @@ if os.path.exists(es):
                 f"{', '.join(f'{100 * v:g}' for v in kw)}\\% of the mission's witness route length")
     else:
         grid = f"$k_v\\in\\{{{kvs}\\}}$ and $k_w\\in\\{{{', '.join(f'{v:g}' for v in kw)}\\}}$"
-    # v12: every number of this sentence also as a macro, so the authors can write the sentence themselves
+    # every number of this sentence also as a macro, so the authors can write the sentence themselves
     put("enMissions", int(e.n_missions.iloc[0]), es)
     put("enFixedMin", float(e.feasible_fixed_budget.min()), es, "pct0")
     put("enFixedMax", float(e.feasible_fixed_budget.max()), es, "pct0")
@@ -572,6 +577,13 @@ if os.path.exists(f0):
     same = x[x.scenario_id.isin(cm)]
     put("synSimFlights", len(x), f0)
     put("synSimNear", float(x.near.mean()), f0, "pct")
+    put("synSimArrived", float(x.arrived.mean()), f0, "pct")          # a near pass is a contact with the 1 m vehicle margin and ends the flight
+    put("synSimCompleted", float(x.mission_completed.mean()), f0, "pct")                 # reached the destination after passing every site in order
+    put("synSimMissed", float((x.arrived & ~x.mission_completed).mean()), f0, "pct")      # reached the destination but missed a site or the order
+    put("synSimCompletedN", int(x.mission_completed.sum()), f0, ",")
+    put("synSimNearN", int(x.near.sum()), f0)
+    put("synSimMissedN", int((x.arrived & ~x.mission_completed).sum()), f0)
+    put("synSimEntered", int((x.intrusion_zones > 0).sum()) if "zone_entered" not in x.columns else int(x.zone_entered.sum()), f0)
     put("synSimNearVerifierDetours", float(x[x.condition.isin(["C_prescriptive", "G_direct_patch", "E_classical"])].near.mean()), f0, "pct")
     put("synSimNearCfull", float(x[x.condition == "C_full"].near.mean()), f0, "pct")
     put("synSimSameMissions", len(cm), f0)
@@ -592,6 +604,7 @@ if os.path.exists(f0):
             if w is None:
                 continue
             put(f"clr{w}Near", float(r.near_miss_or_collision_rate), cs, "pct")
+            put(f"clr{w}NearN", int(round(float(r.near_miss_or_collision_rate) * int(r.flights))), cs)
             put(f"clr{w}LTwo", float(r.L2_rate), cs, "pct")
             put(f"clr{w}Adm", int(r.admissible_missions), cs)
             put(f"clr{w}Flights", int(r.flights), cs)
@@ -606,7 +619,7 @@ if os.path.exists(f0):
 open(f"{GEN}/margin_sentence.tex", "w").write((f"lifting by {mtxt}." if mtxt else "") + syn_txt + "\n")
 
 # ------------------------------------------------------------------------------------------------------------------------------
-# v12.1 model-free additions: flight dynamics (turn radius, climb limits, smoothing), delayed map updates / state estimation, vehicle-parameter energy
+# model-free additions: flight dynamics (turn radius, climb limits, smoothing), delayed map updates / state estimation, vehicle-parameter energy
 # ------------------------------------------------------------------------------------------------------------------------------
 for tag, sub in (("fdA", "airport"), ("fdS", "synthetic")):
     f_ = f"outputs/review_v12/flight_dynamics/{sub}/summary.json"
@@ -629,6 +642,17 @@ for tag, sub in (("fdA", "airport"), ("fdS", "synthetic")):
                 put(f"{tag}{w}Arrived", mm_["arrived"], f_, "pct")
                 put(f"{tag}{w}Required", mm_["required_visited"], f_, "pct")
                 put(f"{tag}{w}Xt", f"{mm_['cross_track_p95_median_m']:.1f}", f_)
+        ff_ = f"outputs/review_v12/flight_dynamics/{sub}/flights.csv"     # mission completion = arrived after passing every site in order
+        if os.path.exists(ff_):
+            fl_ = pd.read_csv(ff_)
+            fl_ = fl_[fl_.admissible == True]  # noqa: E712
+            for mode, w in (("baseline", "Base"), ("dynamics", "Dyn")):
+                fm_ = fl_[fl_["mode"] == mode]
+                put(f"{tag}{w}Completed", float(fm_.mission_completed.mean()), ff_, "pct")
+                put(f"{tag}{w}CompletedN", int(fm_.mission_completed.sum()), ff_)
+                put(f"{tag}{w}Battery", int((fm_.status == "battery_depleted").sum()), ff_)             # usable battery exhausted (circling a waypoint)
+                put(f"{tag}{w}BatteryBeforeSites", int(((fm_.status == "battery_depleted") & ~fm_.all_required_visited.astype(bool)).sum()), ff_)
+                put(f"{tag}{w}Contact", int((fm_.status == "collision").sum()), ff_)                    # contact of the 1 m vehicle radius with a zone
 f_ = "outputs/review_v12/delay_study/delay_summary.csv"
 if os.path.exists(f_):
     dl_ = pd.read_csv(f_)
@@ -691,7 +715,9 @@ def _short(model):
 
 
 rows_iv = []      # (label, n, {cond: rate}, partial)
-COLS = ["A_llm_only", "X_binary_feedback", "C_full", "C_prescriptive", "G_direct_patch", "E_classical"]
+midflight = {}    # mid-flight LLM re-runs, combined with the model-free runs into tab_midflight.tex
+COLS = ["A_llm_only", "C_full", "C_prescriptive", "G_direct_patch", "E_classical", "F_astar"]
+MODEL_NAME = {"gemini-3.5-flash-lite": "Gemini", "openai/gpt-oss-120b": "gpt-oss"}     # model names instead of M1/M2 (M is the mission)
 
 # reference row: the main model on the airport set (Table II)
 rows_iv.append((("Airport (Table~\\ref{tab:static})", man_r["model"]), int(real_f.scenario_id.nunique()),
@@ -743,6 +769,23 @@ if _usable(ent2) and os.path.exists(os.path.join(ent2["dir"], "summary.json")):
         put("nlTwoN", s2["n"], ent2["dir"])
         for k in ("parsed", "all_fields_correct", "end_to_end_success"):
             put("nlTwo" + k.replace("_", ""), s2[k]["rate"], ent2["dir"], "pct")
+        r2 = pd.read_json(os.path.join(ent2["dir"], "records.jsonl"), lines=True)
+        put("nlTwoEnergyWrong", int(sum(not d.get("energy", True) for d in r2.fields)), ent2["dir"])
+        put("nlTwoOrderWrong", int(sum(not d.get("ordering", True) for d in r2.fields)), ent2["dir"])
+        put("nlTwoAirportFields", float(r2[r2.source == "ourairports"].all_fields_correct.mean()), ent2["dir"], "pct")
+        # what kind of errors? (a stricter order or a wrong climb coefficient with the right budget cannot make the plan invalid for the true mission)
+        _strict = _kvonly = 0
+        for _r in r2.itertuples():
+            _t = json.load(open(glob.glob(f"benchmark/*/{_r.scenario_id}.json")[0], encoding="utf-8"))["mission"]
+            _x = _r.extracted if isinstance(_r.extracted, dict) else {}
+            if not _r.fields.get("ordering", True):
+                _to = {tuple(q) for q in (_t.get("ordering") or [])} if "ordering" in _t.get("active", []) else set()
+                _strict += int(_to <= {tuple(q) for q in (_x.get("ordering") or [])})
+            if not _r.fields.get("energy", True):
+                _te = _t.get("max_energy") if "energy" in _t.get("active", []) else None
+                _kvonly += int(_te is not None and _x.get("max_energy") is not None and abs(_x["max_energy"] - _te) < 1e-6)
+        put("nlTwoOrderStricter", _strict, ent2["dir"])
+        put("nlTwoEnergyBudgetRight", _kvonly, ent2["dir"])
 
 
 def _static_row(d, label, conds_expected):
@@ -804,7 +847,13 @@ if _usable(geo_ent):
         for c, v in rates.items():
             put(f"geo{c.replace('_', '')}", v, geo_ent["dir"], "pct")
         put("geoUnsafe", unsafe, geo_ent["dir"])
+        for c, v in rates.items():                                  # mission counts behind the Table III percentages
+            put(f"geoN{c.replace('_', '')}", int(round(v * df_.scenario_id.nunique())), geo_ent["dir"])
         put("geoOnlyLLM", disc[0], geo_ent["dir"])
+        _fail = [r for r in read_jsonl(os.path.join(geo_ent["dir"], "runs.jsonl")) if r["condition"] in ("C_prescriptive", "G_direct_patch")
+                 and not (r.get("final_verification") or {}).get("success")]
+        put("geoFailTerrain", sum(any(v.get("family") == "terrain" for v in ((r.get("final_verification") or {}).get("violations") or [])) for r in _fail)
+            / max(1, len(_fail)), geo_ent["dir"], "pct0")
         put("geoOnlyDirect", disc[1], geo_ent["dir"])
         a0 = df_[df_.condition == "A_llm_only"]
         put("geoAunsafe", float((a0.released & ~a0.final_success).mean()), geo_ent["dir"], "pct")
@@ -812,6 +861,20 @@ if _usable(geo_ent):
         if nb:
             put("geoObstMin", min(nb), "benchmark/bengaluru")
             put("geoObstMax", max(nb), "benchmark/bengaluru")
+            md0 = json.load(open(sorted(glob.glob("benchmark/bengaluru/*.json"))[0], encoding="utf-8"))["metadata"]
+            put("geoBldTotal", md0["n_buildings_total"], "benchmark/bengaluru", ",")
+            put("geoBldNoHeightPct", md0["n_buildings_default_height"] / md0["n_buildings_total"], "benchmark/bengaluru", "pct")
+            put("geoBldDefaultH", f"{md0['default_height_m']:g}", "benchmark/bengaluru")
+            put("geoBldReach", md0["n_buildings_reaching_band"], "benchmark/bengaluru")
+            put("geoBldTagged", md0["n_buildings_total"] - md0["n_buildings_default_height"], "benchmark/bengaluru")     # buildings with a height or levels tag
+            put("geoMinAgl", f"{md0['min_agl']:g}", "benchmark/bengaluru")
+        _ab = "outputs/review_v13/astar_bengaluru.json"
+        if os.path.exists(_ab):
+            _abj = json.load(open(_ab, encoding="utf-8"))
+            rates["F_astar"] = _abj["n_success"] / _abj["n_missions"]
+            put("geoFastar", rates["F_astar"], _ab, "pct")
+            put("geoFastarTerrainFail", int(_abj["missions_failing_by_family"].get("terrain", 0)), _ab)
+            put("geoFastarOtherFail", int(sum(v for k, v in _abj["missions_failing_by_family"].items() if k != "terrain")), _ab)
         rows_iv.append((("Bengaluru 3D", man["model"]), int(df_.scenario_id.nunique()), rates, not geo_ent.get("complete", True)))
 
 # (d) mid-flight re-runs with the model (random samples, corrected code): airport (prefix drr) and synthetic (prefix drs)
@@ -847,9 +910,38 @@ for key_, pre, lab_ in (("dynamic", "drr", "airport"), ("dynamic_synthetic", "dr
     ol, od = sum(pres[k] and not g1[k] for k in common), sum(g1[k] and not pres[k] for k in common)
     put(f"{pre}OnlyLLM", ol, dyn_ent["dir"])
     put(f"{pre}OnlyDirect", od, dyn_ent["dir"])
+    put(f"{pre}WinsNotNewZone", sum(pres[k] and not g1[k] and k.split("__")[1] != "add_zone" for k in common), dyn_ent["dir"])
     from scipy.stats import binomtest as _bt
     put(f"{pre}McNemarP", float(_bt(ol, ol + od).pvalue) if ol + od else 1.0, dyn_ent["dir"], "p")
-    rows_iv.append(((f"Re-run, {lab_}", man["model"]), cases, rates, not dyn_ent.get("complete", True)))
+    put(f"{pre}McNemarPexact", float(_bt(ol, ol + od).pvalue) if ol + od else 1.0, dyn_ent["dir"], "sci")
+    # sample accounting: every generated case invalidated the stale plan (require_triggered); split by the oracle's verdict after the change
+    st = {}
+    for r in recs:
+        if r["condition"] == "E_classical":
+            st[r["scenario_id"]] = r["scenario_meta"].get("feasibility")
+    put(f"{pre}Generated", len(st), dyn_ent["dir"])
+    put(f"{pre}Infeasible", sum(v == "INFEASIBLE" for v in st.values()), dyn_ent["dir"])
+    put(f"{pre}Unknown", sum(v not in ("FEASIBLE", "INFEASIBLE") for v in st.values()), dyn_ent["dir"])
+    inf_ids = {k for k, v in st.items() if v == "INFEASIBLE"}
+    put(f"{pre}InfeasibleReleased", sum(bool(r["metrics"].get("released")) for r in recs
+                                        if r["scenario_id"] in inf_ids and r["condition"] not in ("A_llm_only",)), dyn_ent["dir"])
+    kinds = {}
+    for k in common:
+        kinds[k.split("__")[1]] = kinds.get(k.split("__")[1], 0) + 1
+    for kk in ("add_zone", "enlarge_zone", "tighten_distance", "reduce_energy"):
+        put(f"{pre}Kind{kk.replace('_', '')}", kinds.get(kk, 0), dyn_ent["dir"])
+    # mission-level check (cases of one mission are not independent): missions with more model wins than G1 wins
+    mw, ml = {}, {}
+    for k in common:
+        m_id = k.split("__")[0]
+        mw[m_id] = mw.get(m_id, 0) + (pres[k] and not g1[k])
+        ml[m_id] = ml.get(m_id, 0) + (g1[k] and not pres[k])
+    mpos = sum(mw[m] > ml[m] for m in mw)
+    mneg = sum(mw[m] < ml[m] for m in mw)
+    put(f"{pre}MissionWins", mpos, dyn_ent["dir"])
+    put(f"{pre}MissionLosses", mneg, dyn_ent["dir"])
+    put(f"{pre}MissionSignP", float(_bt(mpos, mpos + mneg).pvalue) if mpos + mneg else 1.0, dyn_ent["dir"], "p")
+    midflight[pre] = {"recs": recs, "dir": dyn_ent["dir"]}
 
 # (e) temperature check
 tc = idx.get("tempcheck")
@@ -865,13 +957,13 @@ if tc and tc.get("dir") and os.path.isfile(tc["dir"]):
     # one sentence the paper prints after "A direct check (the same prompt N times at each temperature) ..." (American spelling, no verdict codes)
     put("tempSentence", {
         "HONOURED": f"gave {d7_} distinct replies at 0.7 against {d0_} at 0, so the temperature was applied",
-        "INCONCLUSIVE-LIKELY-IGNORED": "gave identical replies at both temperatures, so we do not attribute D's results to temperature",
-        "NOT-HONOURED-AT-0": f"gave {d0_} distinct replies at 0 and {d7_} at 0.7, so temperature had no visible effect and we do not attribute D's results to it",
-    }.get(v_, "was inconclusive, so we do not attribute D's results to temperature"), tc["dir"])
+        "INCONCLUSIVE-LIKELY-IGNORED": "gave identical replies at both temperatures, so D's results are not attributed to temperature",
+        "NOT-HONOURED-AT-0": f"gave {d0_} distinct replies at 0 and {d7_} at 0.7, so temperature had no visible effect",
+    }.get(v_, "was inconclusive"), tc["dir"])
 
 flags["extraresults"] = len(rows_iv) > 1
-short_c = {"A_llm_only": "A", "C_full": "\\cfull", "C_prescriptive": "\\cpre", "G_direct_patch": "G1", "E_classical": "E"}
-TAB_COLS = list(short_c)          # X_binary appears only in the first row, which repeats Table II
+short_c = {"A_llm_only": "A", "C_full": "\\cfull", "C_prescriptive": "\\cpre", "G_direct_patch": "G1", "E_classical": "VG", "F_astar": "A$^{*}$"}
+TAB_COLS = list(short_c)
 lines = ["\\begin{tabular}{@{}llr" + "r" * len(TAB_COLS) + "@{}}", "\\toprule",
          "Mission set & Model & $n$ & " + " & ".join(short_c[c] for c in TAB_COLS) + "\\\\", "\\midrule"]
 models_iv = []                                   # M1 = the main model, M2 = the extra model (legend under the table keeps the column narrow)
@@ -880,15 +972,148 @@ for (set_, model_), n_, rates, partial in rows_iv:
         models_iv.append(model_)
     cells = [f"{100 * rates[c]:.1f}" if c in rates else "--" for c in TAB_COLS]
     star = "$^\\ast$" if partial else ""
-    lines.append(f"{set_}{star} & M{models_iv.index(model_) + 1} & {n_} & " + " & ".join(cells) + "\\\\")
-lines += ["\\bottomrule", "\\end{tabular}\\\\[2pt]"]
-legend = "; ".join(f"M{i + 1}: {_short(m_)}" for i, m_ in enumerate(models_iv))
+    lines.append(f"{set_}{star} & {MODEL_NAME.get(model_, _short(model_))} & {n_} & " + " & ".join(cells) + "\\\\")
+# model identifiers are given in the text (Section V-B); "--: not run" is stated in the table caption
 if any(r[3] for r in rows_iv):
-    legend += "; $^\\ast$run not complete"
-lines.append("\\parbox{\\columnwidth}{\\scriptsize " + legend + ".}")
+    lines += ["\\bottomrule", "\\end{tabular}\\\\[2pt]", "\\parbox{\\columnwidth}{\\scriptsize $^\\ast$run not complete.}"]
+else:
+    lines += ["\\bottomrule", "\\end{tabular}"]
 open(f"{GEN}/tab_extra.tex", "w", encoding="utf-8").write("\n".join(lines) + "\n")
 for fn in ("optional_language_interface.tex", "optional_nl_only.tex", "optional_second_model.tex", "optional_geo.tex"):
     open(f"{GEN}/{fn}", "w", encoding="utf-8").write("% superseded by tab_extra.tex and the macros (v12)\n")
+# ------------------------------------------------------------------------------------------------------------------------------
+# mid-flight table by change type (LLM re-runs + model-free runs on the same cases), the ten prespecified tests, resampling diversity,
+# the composition of the gated-run total, unparseable replies
+# ------------------------------------------------------------------------------------------------------------------------------
+MF_CONDS = ["C_full", "C_prescriptive", "G_direct_patch", "G_direct_full", "G_direct_full_witness", "E_classical", "F_astar"]
+MF_HEAD = ["\\cfull", "\\cpre", "G1", "G2", "G3", "VG", "A$^{*}$"]
+KIND_LAB = {"add_zone": "new zone", "enlarge_zone": "enlarged zone", "tighten_distance": "distance cut", "reduce_energy": "energy cut"}
+mf_lines = ["\\begin{tabular}{@{}lr" + "r" * len(MF_CONDS) + "@{}}", "\\toprule", "Change & $n$ & " + " & ".join(MF_HEAD) + "\\\\", "\\midrule"]
+for pre, key_mf, lab_ in (("drr", "dynamic_modelfree", "Airport"), ("drs", "dynamic_synthetic_modelfree", "Synthetic")):
+    if pre not in midflight or not idx.get(key_mf):
+        continue
+    dir_mf = idx[key_mf] if isinstance(idx[key_mf], str) else idx[key_mf]["dir"]
+    by = {}
+    for r in midflight[pre]["recs"]:
+        by.setdefault(r["scenario_id"], {})[r["condition"]] = r
+    for r in read_jsonl(os.path.join(dir_mf, "runs.jsonl")):
+        d_ = by.setdefault(r["scenario_id"], {})
+        if r["condition"] in d_:            # G1 and E ran in both: the model-free run must reproduce the recorded result exactly
+            assert (d_[r["condition"]]["final_status"] == "SUCCESS") == (r["final_status"] == "SUCCESS"), ("mid-flight reproduction", r["scenario_id"], r["condition"])
+        else:
+            d_[r["condition"]] = r
+    ok_ = [k for k, v in by.items() if v["E_classical"]["feasibility"]["status"] == "FEASIBLE"]
+    succ = lambda k, c: by[k][c]["final_status"] == "SUCCESS"
+    mf_lines.append(f"\\multicolumn{{{2 + len(MF_CONDS)}}}{{@{{}}l}}{{\\emph{{{lab_} ({len(ok_)} cases, {len({by[k]['E_classical']['dynamic']['orig_scenario'] for k in ok_})} missions)}}}}\\\\")
+    for kk in ("add_zone", "enlarge_zone", "tighten_distance", "reduce_energy"):
+        ks = [k for k in ok_ if by[k]["E_classical"]["dynamic"]["change"] == kk]
+        if not ks:
+            continue
+        mf_lines.append(f"\\quad {KIND_LAB[kk]} & {len(ks)} & " + " & ".join(str(sum(succ(k, c) for k in ks)) for c in MF_CONDS) + "\\\\")
+        for c in MF_CONDS:
+            put(f"{pre}K{kk.replace('_', '')}{c.replace('_', '')}", sum(succ(k, c) for k in ks), dir_mf)
+        put(f"{pre}Kn{kk.replace('_', '')}", len(ks), dir_mf)
+    mf_lines.append("\\quad all (\\%) & " + str(len(ok_)) + " & " + " & ".join(f"{100 * sum(succ(k, c) for k in ok_) / len(ok_):.1f}" for c in MF_CONDS) + "\\\\")
+    for c in MF_CONDS:
+        put(f"{pre}All{c.replace('_', '')}", sum(succ(k, c) for k in ok_) / len(ok_), dir_mf, "pct")
+    for g_ in ("G_direct_full", "G_direct_full_witness", "F_astar"):
+        put(f"{pre}PreVs{g_.replace('_', '')}Win", sum(succ(k, "C_prescriptive") and not succ(k, g_) for k in ok_), dir_mf)
+        put(f"{pre}PreVs{g_.replace('_', '')}Loss", sum(succ(k, g_) and not succ(k, "C_prescriptive") for k in ok_), dir_mf)
+    bad_ = [k for k, v in by.items() if v["E_classical"]["feasibility"]["status"] != "FEASIBLE"]
+    put(f"{pre}NotFeasibleReleasedAll", sum(bool((v.get("metrics") or {}).get("released")) for k in bad_ for c, v in by[k].items() if c != "A_llm_only"), dir_mf)
+mf_lines += ["\\bottomrule", "\\end{tabular}"]
+open(f"{GEN}/tab_midflight.tex", "w", encoding="utf-8").write("\n".join(mf_lines) + "\n")
+
+# the ten prespecified paired comparisons (Holm), both mission sets, one table (grouped rows so that it fits one column)
+TESTS = [("C_full", "A_llm_only"), ("C_full", "D_resample"), ("C_full", "X_binary_feedback"), ("C_full", "X_localized"), ("C_full", "X_evidence_regen"),
+         ("C_full", "X_no_guard"), ("C_full", "X_one_iteration"), ("C_full", "G_direct_patch"), ("C_prescriptive", "C_full"), ("C_prescriptive", "G_direct_patch")]
+_pr, _ps = pd.read_csv(f"{GEN}/paired_real.csv"), pd.read_csv(f"{GEN}/paired_syn.csv")
+def _pfmt(p):
+    return "$<$.001" if p < 0.001 else f"{p:.2f}" if p < 0.995 else "1.00"
+def _num(v):
+    v = round(100 * v, 1)
+    return "0.0" if v == 0 else (f"${v:.1f}$" if v < 0 else f"{v:.1f}")
+def _cell(df, t, c):
+    r = df[(df.treatment == t) & (df.control == c)].iloc[0]
+    return f"{_num(r['diff'])} & [{_num(r.diff_boot_ci_lo)}, {_num(r.diff_boot_ci_hi)}] & {_pfmt(r.scenario_perm_p_holm)}"
+tl = ["\\begin{tabular}{@{}lrlrrlr@{}}", "\\toprule", " & \\multicolumn{3}{c}{Airport (53)} & \\multicolumn{3}{c}{Synthetic (112)}\\\\",
+      "\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}", "Difference & $\\Delta$ & 95\\% CI & $p_{\\mathrm{H}}$ & $\\Delta$ & 95\\% CI & $p_{\\mathrm{H}}$\\\\", "\\midrule"]
+_grp = None
+for t, c in TESTS:
+    assert ((_pr.treatment == t) & (_pr.control == c)).any() and ((_ps.treatment == t) & (_ps.control == c)).any(), (t, c)
+    if t != _grp:
+        _grp = t
+        tl.append("\\multicolumn{7}{@{}l}{\\emph{" + IDENT[t].replace("C\\_prescriptive", "C\\_pre") + " minus}}\\\\")
+    tl.append("\\quad " + IDENT[c] + " & " + _cell(_pr, t, c) + " & " + _cell(_ps, t, c) + "\\\\")
+tl += ["\\bottomrule", "\\end{tabular}"]
+open(f"{GEN}/tab_tests.tex", "w", encoding="utf-8").write("\n".join(tl) + "\n")
+put("nTests", len(TESTS), "TESTS")
+
+# resampling baseline D: how often did a re-request return a plan different from the first one?
+for tag_, run_ in (("Real", RUN_REAL), ("Syn", RUN_SYN)):
+    nre = ndiff = nruns = 0
+    for r in read_jsonl(os.path.join(run_, "runs.jsonl")):
+        if r["condition"] != "D_resample":
+            continue
+        p0 = json.dumps(r["initial_plan"], sort_keys=True)
+        anyd = False
+        for it in r["iterations"]:
+            nre += 1
+            if it.get("plan") is not None and json.dumps(it["plan"], sort_keys=True) != p0:
+                ndiff += 1
+                anyd = True
+        nruns += anyd
+    put(f"d{tag_}ReRequests", nre, run_, ",")
+    put(f"d{tag_}ReDifferent", ndiff, run_)
+    put(f"d{tag_}ReDifferentPct", ndiff / max(1, nre), run_, "pct0")
+    put(f"d{tag_}RunsWithDifferent", nruns, run_)
+
+# composition of the gated-run total (static study) and unparseable replies
+n_gated_c = len([c for c in ORDER if c != "A_llm_only"])
+put("gatedRealRuns", int(len(real[real.condition != "A_llm_only"])), RUN_REAL, ",")
+put("gatedSynRuns", int(len(syn[syn.condition != "A_llm_only"])), RUN_SYN, ",")
+put("synAllMissions", int(syn.scenario_id.nunique()), RUN_SYN)
+for tag_, run_ in (("Real", RUN_REAL), ("Syn", RUN_SYN)):
+    rr = list(read_jsonl(os.path.join(run_, "runs.jsonl")))
+    calls_ = sum(r["metrics"]["n_llm_calls"] for r in rr)
+    pe_ = sum(r["metrics"]["n_parse_errors"] for r in rr)
+    put(f"unparse{tag_}", pe_ / max(1, calls_), run_, "pct")
+    put(f"maxCalls{tag_}", max(r["metrics"]["n_llm_calls"] for r in rr), run_)
+# further gated runs outside the static study (second model, 3D set, mid-flight with and without the model): unsafe releases
+_extra_unsafe, _extra_runs = 0, 0
+_extra_by = {"Second": 0, "Geo": 0, "Mid": 0}
+for grp_, d_ in [("Second", e["dir"]) for e in seconds] + ([("Geo", geo_ent["dir"])] if _usable(geo_ent) else []) + \
+                [("Mid", v["dir"]) for v in midflight.values()] + \
+                [("Mid", idx[k] if isinstance(idx.get(k), str) else (idx.get(k) or {}).get("dir")) for k in ("dynamic_modelfree", "dynamic_synthetic_modelfree")]:
+    if not d_ or not os.path.exists(os.path.join(d_, "runs.jsonl")):
+        continue
+    for r in read_jsonl(os.path.join(d_, "runs.jsonl")):
+        if r["condition"] == "A_llm_only":
+            continue
+        _extra_runs += 1
+        _extra_by[grp_] += 1
+        fv = r.get("final_verification") or {}
+        _extra_unsafe += int(bool(r["metrics"].get("released")) and not fv.get("success", False))
+put("extraGatedRuns", _extra_runs, "second model, 3D, mid-flight runs", ",")
+put("extraGatedUnsafe", _extra_unsafe, "second model, 3D, mid-flight runs")
+for grp_, n_ in _extra_by.items():                                   # composition of the further gated runs (stated in the text)
+    put(f"extraGated{grp_}", n_, "second model / 3D / mid-flight runs", ",")
+# budget multipliers of the synthetic set (witness length / witness energy), stated in Section V-A
+_sb = [json.load(open(f_, encoding="utf-8"))["metadata"] for f_ in sorted(glob.glob("benchmark/generated/*.json"))]
+_ds = [m_["distance_slack"] for m_ in _sb if m_.get("distance_slack")]
+_es = [m_["energy_slack"] for m_ in _sb if m_.get("energy_slack")]
+put("synDistSlackMin", f"{min(_ds):.2f}", "benchmark/generated")
+put("synDistSlackMax", f"{max(_ds):.2f}", "benchmark/generated")
+put("synEnergySlackMin", f"{min(_es):.2f}", "benchmark/generated")
+put("synEnergySlackMax", f"{max(_es):.2f}", "benchmark/generated")
+_m2 = [e for e in seconds if e.get("model") == "openai/gpt-oss-120b" or "gpt-oss" in str(e.get("model"))]
+if _m2:
+    rr = list(read_jsonl(os.path.join(_m2[0]["dir"], "runs.jsonl")))
+    put("xmOneUnparse", sum(r["metrics"]["n_parse_errors"] for r in rr), _m2[0]["dir"])
+    cf_ = [r for r in rr if r["condition"] == "C_full" and r["final_status"] != "SUCCESS"]
+    put("xmOneCfullZoneFail", sum(any(t.startswith("NFZ") for t in (r["metrics"].get("final_violation_types") or [])) for r in cf_), _m2[0]["dir"])
+    put("xmOneCfullFail", len(cf_), _m2[0]["dir"])
+
 with open(f"{GEN}/flags.tex", "w", encoding="utf-8") as fh:
     for k, v in flags.items():
         fh.write(f"\\newif\\if{k}\\{k}{'true' if v else 'false'}\n")
@@ -922,6 +1147,133 @@ ax.grid(axis="y", lw=0.3, alpha=0.5)
 fig.tight_layout(pad=0.2)
 fig.savefig(f"{FIG}/fig_success.pdf")
 plt.close(fig)
+
+# ------------------------------------------------------------------------------------------------------------------------------
+# camera-ready (review 2): computational overhead and re-planning latency, scripts/latency_study.py
+# ------------------------------------------------------------------------------------------------------------------------------
+_lf = "outputs/review_v14/latency/latency_summary.json"
+if os.path.exists(_lf):
+    _L = json.load(open(_lf))
+    _st = _L["static_airport"]
+    # static airport run: model time per mission (sum of the call latencies), the rest of the wall time is the free tier's pacing
+    _mt = {}
+    with open(f"{RUN_REAL}/runs.jsonl") as _fh:
+        for _l in _fh:
+            _r = json.loads(_l)
+            if _r["condition"] in ("C_full", "C_prescriptive") and _r["scenario_meta"]["feasibility"] == "FEASIBLE":
+                _mt.setdefault(_r["condition"], []).append(sum(c.get("latency_s") or 0.0 for it in (_r.get("iterations") or []) for c in (it.get("calls") or [])))
+    put("realCfullModelTime", float(np.mean(_mt["C_full"])), RUN_REAL, ".0f")
+    put("realCprescriptiveModelTime", float(np.mean(_mt["C_prescriptive"])), RUN_REAL, ".0f")
+    put("latCalls", _st["calls"], _lf, ",")
+    put("latCallMed", _st["call_latency_median_s"], _lf, ".1f")
+    put("latCallPninetyfive", _st["call_latency_p95_s"], _lf, ".1f")
+    put("latVerMed", max(_st["verifier_median_ms"], _L["airport"]["verifier_median_ms"], _L["synthetic"]["verifier_median_ms"]), _lf, ".1f")
+    put("latVerMax", max(_st["verifier_max_ms"], _L["airport"]["verifier_max_ms"], _L["synthetic"]["verifier_max_ms"]), _lf, ".1f")
+    for _set, _t in (("airport", "R"), ("synthetic", "S")):
+        _x = _L[_set]
+        put(f"lat{_t}Cases", _x["cases"], _lf)
+        for _c, _k in (("C_prescriptive", "Pre"), ("C_full", "Full"), ("G_direct_patch", "Gone"), ("E_classical", "VG")):
+            _y = _x[_c]
+            if _c.startswith("C_"):
+                put(f"lat{_t}{_k}Med", _y["latency_median_s"], _lf, ".1f")
+                put(f"lat{_t}{_k}Pninetyfive", _y["latency_p95_s"], _lf, ".1f")
+                put(f"lat{_t}{_k}Max", _y["latency_max_s"], _lf, ".0f")
+                put(f"lat{_t}{_k}Wall", _y["wall_median_s"], _lf, ".0f")
+                put(f"lat{_t}{_k}Lag", _y["lag_median_m"], _lf, ".0f")
+            else:
+                put(f"lat{_t}{_k}MedMs", 1000 * _y["latency_median_s"], _lf, ".0f")
+                put(f"lat{_t}{_k}MaxS", _y["latency_max_s"], _lf, ".2f")
+            put(f"lat{_t}{_k}Solved", _y["evaluated"], _lf)
+            put(f"lat{_t}{_k}Valid", _y["still_valid"], _lf)
+            put(f"lat{_t}{_k}Intr", _y["intrusion"], _lf)
+
+# ------------------------------------------------------------------------------------------------------------------------------
+# camera-ready (review 2): where verified airport plans leave the altitude band in simulation (re-run of the earlier margin study with the
+# band check split at the first plan waypoint; the verifier exempts the first leg, the climb from the ground into the band)
+# ------------------------------------------------------------------------------------------------------------------------------
+_sr = "outputs/review_v14/sim_reasons"
+if glob.glob(f"{_sr}/m20_*/executions.csv"):
+    for _m, _w in ((0, "Zero"), (10, "Ten"), (15, "Fifteen"), (20, "Twenty")):
+        _e = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f"{_sr}/m{_m}_*/executions.csv"))])
+        _a = _e.band_violation_after_wp1_m
+        put(f"simBand{_w}Flights", len(_e), _sr)
+        put(f"simBand{_w}LTwo", float(_e.L2_executed_feasible.astype(bool).mean()), _sr, "pct")
+        put(f"simBand{_w}AfterN", int((_a > 3.0).sum()), _sr)
+        put(f"simBand{_w}After", float((_a > 3.0).mean()), _sr, "pct")
+        put(f"simBand{_w}AfterMax", float(_a.max()), _sr, ".1f")
+        put(f"simBand{_w}ClimbOnlyN", int(((_e.band_violation_m > 3.0) & (_a <= 3.0)).sum()), _sr)
+        put(f"simBand{_w}DistOverN", int((~_e.distance_budget_ok.astype(bool)).sum()), _sr)
+
+# ------------------------------------------------------------------------------------------------------------------------------
+# camera-ready (review 2): execution-aware verifier, Eq. (3), implemented (src/verifier/execution_aware.py) and tested in closed loop
+# (scripts/execution_aware_study.py): bounds from calibration flights (sim seeds 0-2), check + deterministic correction of every released plan,
+# original vs corrected plans flown on new seeds 3-5
+# ------------------------------------------------------------------------------------------------------------------------------
+for _set, _p in (("airport", "exAir"), ("synthetic", "exSyn")):
+    _ef = f"outputs/review_v15/execution_aware/{_set}/summary.json"
+    if not os.path.exists(_ef):
+        continue
+    _s = json.load(open(_ef))
+    _b, _c, _k = _s["bounds"], _s["eq3_check"], _s["correction"]
+    put(f"{_p}Plans", _s["plans"], _ef)
+    put(f"{_p}Ez", _b["e_z"], _ef, ".1f")
+    put(f"{_p}Exy", _b["e_xy"], _ef, ".0f")
+    put(f"{_p}R", _b["R"], _ef, ".0f")
+    put(f"{_p}CalFlights", _s["calibration"]["flights"], _ef)
+    put(f"{_p}EqValidN", _c["valid"], _ef)
+    put(f"{_p}LineOneN", _c["line1"], _ef)
+    put(f"{_p}ClimbN", _c["climb"], _ef)
+    put(f"{_p}MarginN", _c["band_margin"], _ef)
+    put(f"{_p}NarrowN", _c["band_too_narrow"], _ef)
+    put(f"{_p}ClearN", _c["line2"], _ef)
+    put(f"{_p}TurnN", _c["line3"], _ef)
+    put(f"{_p}RelN", _k["released"], _ef)
+    put(f"{_p}Rel", _k["released"] / _s["plans"], _ef, "pct")
+    put(f"{_p}ReplanN", _k["replanned"], _ef)
+    put(f"{_p}RouteMed", _k["route_increase_pct_median"] / 100.0, _ef, "pct")
+    put(f"{_p}RouteMax", _k["route_increase_pct_max"] / 100.0, _ef, "pct")
+    for _v, _w in (("test_original_all", "Orig"), ("test_original_same_plans", "Same"), ("test_eq3", "Eq")):
+        _t = _s[_v]
+        put(f"{_p}{_w}Flights", _t["flights"], _ef)
+        put(f"{_p}{_w}Band", _t["band_ok_3m"] / _t["flights"], _ef, "pct")
+        put(f"{_p}{_w}Completed", _t["completed"] / _t["flights"], _ef, "pct")
+        put(f"{_p}{_w}CompletedN", _t["completed"], _ef)
+        put(f"{_p}{_w}ContactN", _t["zone_contact"], _ef)
+        put(f"{_p}{_w}Contact", _t["zone_contact"] / _t["flights"], _ef, "pct")
+        put(f"{_p}{_w}LTwo", _t["L2_feasible"] / _t["flights"], _ef, "pct")
+        put(f"{_p}{_w}VertOver", _t["vert_err_over_ez"] / _t["flights"], _ef, "pct")
+        put(f"{_p}{_w}LatOver", _t["lat_err_over_exy"] / _t["flights"], _ef, "pct")
+    put(f"{_p}NotRelN", _s["plans"] - _k["released"], _ef)
+    _fl = pd.read_csv(f"outputs/review_v15/execution_aware/{_set}/flights.csv")
+    _eq = _fl[_fl.variant == "eq3"]
+    put(f"{_p}EqBandExitN", int((_eq.band_violation_m > 3.0).sum()), _ef)
+    put(f"{_p}EqBandExitOverEzN", int(((_eq.band_violation_m > 3.0) & (_eq.max_vert_err_m > _b["e_z"])).sum()), _ef)
+# layered polygonal airspace (scripts/build_layered_airspace.py, scripts/layered_airspace_study.py): stored Gemini first plans + model-free conditions
+_lf = "outputs/review_v15/layered/results.csv"
+if os.path.exists(_lf):
+    _L = pd.read_csv(_lf)
+    _L["final_violations"] = _L.final_violations.fillna("")
+    _f1 = _L.drop_duplicates("scenario_id")
+    put("layN", int(_L.scenario_id.nunique()), _lf)
+    put("layFeasibleN", int((_f1.feasibility == "FEASIBLE").sum()), _lf)
+    put("layFirstValidN", int(_f1.first_plan_valid.sum()), _lf)
+    for _c, _k in (("G_direct_patch", "GOne"), ("G_direct_full", "GTwo"), ("G_direct_full_witness", "GThree"), ("E_classical", "VG"), ("F_astar", "Astar"), ("B_llm_verify", "B")):
+        _g = _L[_L.condition == _c]
+        put(f"lay{_k}N", int(_g.success.sum()), _lf)
+        put(f"lay{_k}", float(_g.success.mean()), _lf, "pct")
+        put(f"lay{_k}UnderN", int(_g.under_shelf.sum()), _lf)
+    _a = _L[(_L.condition == "F_astar") & ~_L.success]
+    put("layAstarNoRouteN", int((_a.final_violations == "").sum()), _lf)
+    put("layAstarBudgetN", int(_a.final_violations.str.contains("DISTANCE_EXCEEDED").sum()), _lf)
+# where the turn-limited fixed-wing flights of the flight-dynamics study failed (scripts/turn_failure_targets.py)
+_tf = "outputs/review_v15/turn_failures.csv"
+if os.path.exists(_tf):
+    _t = pd.read_csv(_tf)
+    put("turnFailN", len(_t), _tf)
+    put("turnFailArcN", int((_t.target_kind == "arc point of a fly-by corner").sum()), _tf)
+    put("turnFailArcContactN", int(((_t.target_kind == "arc point of a fly-by corner") & (_t.status == "collision")).sum()), _tf)
+    put("turnFailDestN", int((_t.target_kind == "destination").sum()), _tf)
+    put("turnFailSiteN", int((_t.target_kind == "required site").sum()), _tf)
 
 # ------------------------------------------------------------------------------------------------------------------------------
 json.dump(N, open(f"{GEN}/numbers.json", "w"), indent=1, default=str)

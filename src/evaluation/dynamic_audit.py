@@ -1,4 +1,4 @@
-"""Post-hoc audit of dynamic (mid-flight change) runs recorded with code older than v11-FINAL.
+"""Post-hoc audit of dynamic (mid-flight change) runs recorded before the stale-plan fix described below.
 
 Background (CHANGELOG, FINAL): before the fix, the stale remaining plan carried the ORIGINAL mission id while the re-planning mission has id `<id>_dyn`. Every stale
 plan therefore failed mission preservation (MISSION_ID_MISMATCH), so (a) the case filter "keep a case only if the change invalidates the stale plan" removed

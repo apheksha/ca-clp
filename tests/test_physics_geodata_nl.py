@@ -1,4 +1,4 @@
-"""Tests for the v10 additions: physical energy, terrain, routed oracle bound, exact geometry, simulator, event detection + online re-planning, NL understanding,
+"""Tests for physical energy, terrain, routed oracle bound, exact geometry, simulator, event detection + online re-planning, NL understanding,
 model registry, geodata loaders, PX4/Gazebo export."""
 import json, math, os, random, tempfile, unittest
 import yaml

@@ -1,12 +1,9 @@
-\begin{tabular}{@{}llrrrrrr@{}}
+\begin{tabular}{@{}llrrrrrrr@{}}
 \toprule
-Mission set & Model & $n$ & A & \cfull & \cpre & G1 & E\\
+Mission set & Model & $n$ & A & \cfull & \cpre & G1 & VG & A$^{*}$\\
 \midrule
-Airport (Table~\ref{tab:static}) & M1 & 53 & 1.9 & 50.9 & 100.0 & 100.0 & 100.0\\
-Airport & M2 & 53 & 0.0 & 26.4 & 100.0 & 100.0 & --\\
-Bengaluru 3D & M1 & 30 & 3.3 & 23.3 & 26.7 & 3.3 & 100.0\\
-Re-run, airport & M1 & 79 & 0.0 & 54.4 & 96.2 & 87.3 & 100.0\\
-Re-run, synthetic & M1 & 60 & 0.0 & 36.7 & 70.0 & 48.3 & 100.0\\
+Airport (Table~\ref{tab:static}) & Gemini & 53 & 1.9 & 50.9 & 100.0 & 100.0 & 100.0 & 100.0\\
+Airport & gpt-oss & 53 & 0.0 & 26.4 & 100.0 & 100.0 & -- & --\\
+Bengaluru 3D & Gemini & 30 & 3.3 & 23.3 & 26.7 & 3.3 & 100.0 & 0.0\\
 \bottomrule
-\end{tabular}\\[2pt]
-\parbox{\columnwidth}{\scriptsize M1: gemini-3.5-flash-lite; M2: openai/gpt-oss-120b.}
+\end{tabular}

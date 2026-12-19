@@ -1,0 +1,44 @@
+scenario_id,condition,wind,status,status_v12,target,target_kind
+real_chicago_05,E_classical,calm,battery_depleted,battery_depleted,DEST,destination
+real_chicago_05,C_prescriptive,calm,battery_depleted,battery_depleted,DEST,destination
+real_dubai_00,C_prescriptive,calm,battery_depleted,battery_depleted,D2~0,arc point of a fly-by corner
+real_frankfurt_02,E_classical,calm,battery_depleted,battery_depleted,D,required site
+real_frankfurt_02,E_classical,crosswind,battery_depleted,battery_depleted,C,required site
+real_frankfurt_02,C_prescriptive,calm,battery_depleted,battery_depleted,D,required site
+real_frankfurt_02,C_prescriptive,crosswind,battery_depleted,battery_depleted,D,required site
+real_frankfurt_05,E_classical,calm,battery_depleted,battery_depleted,W1~0,arc point of a fly-by corner
+real_frankfurt_05,C_full,crosswind,battery_depleted,battery_depleted,W3~0,arc point of a fly-by corner
+real_frankfurt_05,C_prescriptive,calm,battery_depleted,battery_depleted,W1~0,arc point of a fly-by corner
+real_london_02,E_classical,calm,battery_depleted,battery_depleted,D,required site
+real_london_02,E_classical,crosswind,battery_depleted,battery_depleted,DEST,destination
+real_london_02,C_prescriptive,calm,battery_depleted,battery_depleted,D,required site
+real_london_03,C_prescriptive,calm,battery_depleted,battery_depleted,DEST,destination
+real_new_york_02,C_prescriptive,calm,battery_depleted,battery_depleted,DEST,destination
+real_new_york_05,E_classical,calm,collision,collision,W12~0,arc point of a fly-by corner
+real_new_york_05,C_prescriptive,calm,battery_depleted,battery_depleted,W9~0,arc point of a fly-by corner
+real_new_york_05,C_prescriptive,crosswind,collision,collision,W2~0,arc point of a fly-by corner
+real_san_francisco_01,E_classical,calm,collision,collision,W1~0,arc point of a fly-by corner
+real_san_francisco_01,C_prescriptive,calm,collision,collision,W1~0,arc point of a fly-by corner
+real_san_francisco_04,E_classical,calm,battery_depleted,battery_depleted,DEST,destination
+real_san_francisco_05,E_classical,calm,battery_depleted,battery_depleted,W8~0,arc point of a fly-by corner
+real_san_francisco_05,C_prescriptive,calm,battery_depleted,battery_depleted,W8~0,arc point of a fly-by corner
+real_sydney_04,E_classical,calm,battery_depleted,battery_depleted,DEST,destination
+real_sydney_05,E_classical,calm,battery_depleted,battery_depleted,W3~0,arc point of a fly-by corner
+real_sydney_05,C_prescriptive,calm,battery_depleted,battery_depleted,W2~0,arc point of a fly-by corner
+real_tokyo_02,C_full,calm,battery_depleted,battery_depleted,W4~0,arc point of a fly-by corner
+real_tokyo_02,C_full,crosswind,battery_depleted,battery_depleted,W4~0,arc point of a fly-by corner
+real_tokyo_02,C_prescriptive,calm,battery_depleted,battery_depleted,DEST,destination
+real_chicago_05,G_direct_patch,calm,battery_depleted,battery_depleted,DEST,destination
+real_dubai_00,G_direct_patch,calm,battery_depleted,battery_depleted,D2~0,arc point of a fly-by corner
+real_frankfurt_02,G_direct_patch,calm,battery_depleted,battery_depleted,D,required site
+real_frankfurt_02,G_direct_patch,crosswind,battery_depleted,battery_depleted,D,required site
+real_frankfurt_05,G_direct_patch,calm,battery_depleted,battery_depleted,D1~0,arc point of a fly-by corner
+real_london_02,G_direct_patch,calm,battery_depleted,battery_depleted,D,required site
+real_london_03,G_direct_patch,calm,battery_depleted,battery_depleted,DEST,destination
+real_new_york_02,G_direct_patch,calm,battery_depleted,battery_depleted,DEST,destination
+real_new_york_05,G_direct_patch,calm,battery_depleted,battery_depleted,D9~0,arc point of a fly-by corner
+real_new_york_05,G_direct_patch,crosswind,collision,collision,D1~0,arc point of a fly-by corner
+real_san_francisco_01,G_direct_patch,calm,collision,collision,D1~0,arc point of a fly-by corner
+real_san_francisco_05,G_direct_patch,calm,battery_depleted,battery_depleted,D8~0,arc point of a fly-by corner
+real_sydney_05,G_direct_patch,calm,battery_depleted,battery_depleted,D3~0,arc point of a fly-by corner
+real_tokyo_02,G_direct_patch,calm,battery_depleted,battery_depleted,DEST,destination

@@ -1,0 +1,1340 @@
+{
+ "scenario_id": "lay_san_francisco_03",
+ "difficulty": "real_easy",
+ "mission": {
+  "mission_id": "lay_san_francisco_03",
+  "description": "Fly from the base at (23934, -10288) to the destination at (-1474, 20701). The route must pass through the required points A (Hayward Executive Airport) at (11269, 1023), B (Treasure Island Helipad) at (-10105, 18892); visit A before B. Maintain an altitude between 20 and 120 meters at every waypoint. Avoid all restricted zones and obstacles (Z1 [Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m], Z2 [San Francisco International Airport (KSFO, large_airport) protection radius 8000 m], Z3 [San Carlos Airport (KSQL, medium_airport) protection radius 5000 m], Z4 [Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m]), including the straight paths between waypoints. Keep the total horizontal route length at or below 81911 meters. (START is Washington Hospital Parking Structure Heliport; DEST is Children's Hospital Oakland Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   23934.5,
+   -10288.5
+  ],
+  "destination": [
+   -1473.9,
+   20701.1
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 11268.9,
+    "y": 1022.9
+   },
+   {
+    "id": "B",
+    "x": -10104.6,
+    "y": 18891.6
+   }
+  ],
+  "min_altitude": 20.0,
+  "max_altitude": 120.0,
+  "max_distance": 81911.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6986.3,
+      7793.1
+     ],
+     [
+      6069.6,
+      10264.9
+     ],
+     [
+      3878.7,
+      12267.4
+     ],
+     [
+      1269.1,
+      11852.4
+     ],
+     [
+      -1147.5,
+      10246.8
+     ],
+     [
+      -1989.5,
+      7793.1
+     ],
+     [
+      -1093.2,
+      5162.6
+     ],
+     [
+      1062.2,
+      3497.1
+     ],
+     [
+      3798.4,
+      3889.9
+     ],
+     [
+      6301.5,
+      5142.4
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6306.3,
+      7793.1
+     ],
+     [
+      12515.6,
+      7793.1
+     ],
+     [
+      11126.5,
+      11351.0
+     ],
+     [
+      8963.3,
+      14219.5
+     ],
+     [
+      5202.3,
+      10458.5
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5202.3,
+      10458.5
+     ],
+     [
+      9195.0,
+      14451.2
+     ],
+     [
+      6325.8,
+      16940.4
+     ],
+     [
+      2536.9,
+      16823.2
+     ],
+     [
+      2536.9,
+      11562.5
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2536.9,
+      11562.5
+     ],
+     [
+      2536.9,
+      17231.9
+     ],
+     [
+      -993.6,
+      16316.4
+     ],
+     [
+      -4144.3,
+      14474.3
+     ],
+     [
+      -128.5,
+      10458.5
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -128.5,
+      10458.5
+     ],
+     [
+      -4508.7,
+      14838.7
+     ],
+     [
+      -6505.1,
+      11538.4
+     ],
+     [
+      -7077.3,
+      7793.1
+     ],
+     [
+      -1232.5,
+      7793.1
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1232.5,
+      7793.1
+     ],
+     [
+      -6635.9,
+      7793.1
+     ],
+     [
+      -6472.7,
+      4061.2
+     ],
+     [
+      -4372.0,
+      884.2
+     ],
+     [
+      -128.5,
+      5127.7
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -128.5,
+      5127.7
+     ],
+     [
+      -4314.4,
+      941.8
+     ],
+     [
+      -911.0,
+      -530.9
+     ],
+     [
+      2536.9,
+      -2118.1
+     ],
+     [
+      2536.9,
+      4023.7
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2536.9,
+      4023.7
+     ],
+     [
+      2536.9,
+      -1379.4
+     ],
+     [
+      6031.5,
+      -643.7
+     ],
+     [
+      9247.7,
+      1082.3
+     ],
+     [
+      5202.3,
+      5127.7
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5202.3,
+      5127.7
+     ],
+     [
+      9591.6,
+      738.4
+     ],
+     [
+      10979.5,
+      4296.1
+     ],
+     [
+      11537.2,
+      7793.1
+     ],
+     [
+      6306.3,
+      7793.1
+     ]
+    ],
+    "description": "Oakland San Francisco Bay Airport (KOAK, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -6609.2,
+      -3357.4
+     ],
+     [
+      -7534.5,
+      -921.8
+     ],
+     [
+      -9521.4,
+      637.8
+     ],
+     [
+      -12375.3,
+      1067.2
+     ],
+     [
+      -14510.7,
+      -825.6
+     ],
+     [
+      -15282.0,
+      -3357.4
+     ],
+     [
+      -14798.8,
+      -5910.1
+     ],
+     [
+      -12397.4,
+      -7805.3
+     ],
+     [
+      -9510.2,
+      -7317.3
+     ],
+     [
+      -7504.7,
+      -6092.5
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7219.8,
+      -3357.4
+     ],
+     [
+      -1362.1,
+      -3357.4
+     ],
+     [
+      -1838.1,
+      433.1
+     ],
+     [
+      -4214.8,
+      3417.0
+     ],
+     [
+      -8323.8,
+      -692.0
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8323.8,
+      -692.0
+     ],
+     [
+      -4000.0,
+      3631.8
+     ],
+     [
+      -7261.5,
+      5642.0
+     ],
+     [
+      -10989.2,
+      6210.8
+     ],
+     [
+      -10989.2,
+      412.0
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -10989.2,
+      412.0
+     ],
+     [
+      -10989.2,
+      6285.7
+     ],
+     [
+      -14760.6,
+      5747.6
+     ],
+     [
+      -17714.1,
+      3367.5
+     ],
+     [
+      -13654.6,
+      -692.0
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13654.6,
+      -692.0
+     ],
+     [
+      -17810.4,
+      3463.8
+     ],
+     [
+      -19665.4,
+      236.4
+     ],
+     [
+      -20328.5,
+      -3357.4
+     ],
+     [
+      -14758.6,
+      -3357.4
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14758.6,
+      -3357.4
+     ],
+     [
+      -20771.3,
+      -3357.4
+     ],
+     [
+      -19401.2,
+      -6841.8
+     ],
+     [
+      -17916.9,
+      -10285.1
+     ],
+     [
+      -13654.6,
+      -6022.8
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13654.6,
+      -6022.8
+     ],
+     [
+      -17637.7,
+      -10005.9
+     ],
+     [
+      -14815.7,
+      -12595.5
+     ],
+     [
+      -10989.2,
+      -12923.5
+     ],
+     [
+      -10989.2,
+      -7126.8
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -10989.2,
+      -7126.8
+     ],
+     [
+      -10989.2,
+      -13192.2
+     ],
+     [
+      -7189.9,
+      -12529.8
+     ],
+     [
+      -4004.1,
+      -10342.5
+     ],
+     [
+      -8323.8,
+      -6022.8
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8323.8,
+      -6022.8
+     ],
+     [
+      -4018.7,
+      -10327.9
+     ],
+     [
+      -1819.0,
+      -7155.8
+     ],
+     [
+      -1733.1,
+      -3357.4
+     ],
+     [
+      -7219.8,
+      -3357.4
+     ]
+    ],
+    "description": "San Francisco International Airport (KSFO, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2783.2,
+      -15219.3
+     ],
+     [
+      2203.5,
+      -13594.9
+     ],
+     [
+      803.2,
+      -12489.8
+     ],
+     [
+      -871.5,
+      -12681.6
+     ],
+     [
+      -2306.2,
+      -13581.6
+     ],
+     [
+      -2701.2,
+      -15219.3
+     ],
+     [
+      -2443.5,
+      -16776.7
+     ],
+     [
+      -940.9,
+      -17929.6
+     ],
+     [
+      780.2,
+      -17917.1
+     ],
+     [
+      2114.4,
+      -16916.2
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2282.1,
+      -15219.3
+     ],
+     [
+      5967.0,
+      -15219.3
+     ],
+     [
+      5410.8,
+      -12947.5
+     ],
+     [
+      4159.6,
+      -10985.9
+     ],
+     [
+      1592.1,
+      -13553.4
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1592.1,
+      -13553.4
+     ],
+     [
+      4019.8,
+      -11125.7
+     ],
+     [
+      2159.1,
+      -9828.7
+     ],
+     [
+      -73.8,
+      -9514.0
+     ],
+     [
+      -73.8,
+      -12863.4
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -73.8,
+      -12863.4
+     ],
+     [
+      -73.8,
+      -9004.2
+     ],
+     [
+      -2362.6,
+      -9693.5
+     ],
+     [
+      -4078.0,
+      -11215.1
+     ],
+     [
+      -1739.7,
+      -13553.4
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1739.7,
+      -13553.4
+     ],
+     [
+      -4380.9,
+      -10912.2
+     ],
+     [
+      -5415.2,
+      -13006.8
+     ],
+     [
+      -5698.8,
+      -15219.3
+     ],
+     [
+      -2429.7,
+      -15219.3
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -2429.7,
+      -15219.3
+     ],
+     [
+      -6215.0,
+      -15219.3
+     ],
+     [
+      -5360.5,
+      -17409.1
+     ],
+     [
+      -4276.9,
+      -19422.4
+     ],
+     [
+      -1739.7,
+      -16885.2
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1739.7,
+      -16885.2
+     ],
+     [
+      -4061.2,
+      -19206.7
+     ],
+     [
+      -2362.0,
+      -20743.6
+     ],
+     [
+      -73.8,
+      -21303.5
+     ],
+     [
+      -73.8,
+      -17575.2
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -73.8,
+      -17575.2
+     ],
+     [
+      -73.8,
+      -21060.6
+     ],
+     [
+      2293.1,
+      -20933.5
+     ],
+     [
+      3962.2,
+      -19255.3
+     ],
+     [
+      1592.1,
+      -16885.2
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1592.1,
+      -16885.2
+     ],
+     [
+      3980.6,
+      -19273.7
+     ],
+     [
+      5200.6,
+      -17404.0
+     ],
+     [
+      5848.9,
+      -15219.3
+     ],
+     [
+      2282.1,
+      -15219.3
+     ]
+    ],
+    "description": "San Carlos Airport (KSQL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14474.7,
+      -21004.5
+     ],
+     [
+      14160.3,
+      -19319.4
+     ],
+     [
+      12797.1,
+      -18314.9
+     ],
+     [
+      11035.5,
+      -18418.9
+     ],
+     [
+      9567.8,
+      -19400.6
+     ],
+     [
+      9312.8,
+      -21004.5
+     ],
+     [
+      9607.4,
+      -22585.8
+     ],
+     [
+      11067.9,
+      -23718.3
+     ],
+     [
+      12780.5,
+      -23471.2
+     ],
+     [
+      14263.9,
+      -22722.1
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z4S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14241.4,
+      -21004.5
+     ],
+     [
+      17759.9,
+      -21004.5
+     ],
+     [
+      17495.9,
+      -18680.6
+     ],
+     [
+      16058.2,
+      -16831.8
+     ],
+     [
+      13551.4,
+      -19338.6
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      13551.4,
+      -19338.6
+     ],
+     [
+      16207.1,
+      -16682.9
+     ],
+     [
+      14240.7,
+      -15318.4
+     ],
+     [
+      11885.5,
+      -15106.4
+     ],
+     [
+      11885.5,
+      -18648.6
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11885.5,
+      -18648.6
+     ],
+     [
+      11885.5,
+      -15071.4
+     ],
+     [
+      9498.7,
+      -15242.2
+     ],
+     [
+      7837.3,
+      -16956.3
+     ],
+     [
+      10219.6,
+      -19338.6
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      10219.6,
+      -19338.6
+     ],
+     [
+      7808.2,
+      -16927.2
+     ],
+     [
+      6617.1,
+      -18822.2
+     ],
+     [
+      5950.0,
+      -21004.5
+     ],
+     [
+      9529.6,
+      -21004.5
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      9529.6,
+      -21004.5
+     ],
+     [
+      5651.1,
+      -21004.5
+     ],
+     [
+      6467.9,
+      -23248.6
+     ],
+     [
+      7906.4,
+      -24983.6
+     ],
+     [
+      10219.6,
+      -22670.4
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      10219.6,
+      -22670.4
+     ],
+     [
+      7829.7,
+      -25060.3
+     ],
+     [
+      9545.8,
+      -26653.0
+     ],
+     [
+      11885.5,
+      -27245.9
+     ],
+     [
+      11885.5,
+      -23360.4
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11885.5,
+      -23360.4
+     ],
+     [
+      11885.5,
+      -26677.6
+     ],
+     [
+      14227.7,
+      -26659.1
+     ],
+     [
+      16029.1,
+      -25148.1
+     ],
+     [
+      13551.4,
+      -22670.4
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      13551.4,
+      -22670.4
+     ],
+     [
+      16192.1,
+      -25311.1
+     ],
+     [
+      17345.8,
+      -23266.2
+     ],
+     [
+      17863.1,
+      -21004.5
+     ],
+     [
+      14241.4,
+      -21004.5
+     ]
+    ],
+    "description": "Palo Alto Airport (KPAO, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": null,
+  "energy_k_v": 0.5,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_san_francisco_03",
+  "region": "san_francisco",
+  "region_center": [
+   37.65,
+   -122.25
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 4,
+  "zone_density": 0.227,
+  "distance_slack": 1.4,
+  "altitude_band_width": 100.0,
+  "n_required": 2,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 54928.67044,
+  "lower_bound": 53658.5,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": null,
+  "nl_style": "formal",
+  "site_names": {
+   "A": "Hayward Executive Airport",
+   "B": "Treasure Island Helipad",
+   "START": "Washington Hospital Parking Structure Heliport",
+   "DEST": "Children's Hospital Oakland Heliport"
+  },
+  "n_blocked_legs": 1,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

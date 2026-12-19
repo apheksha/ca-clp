@@ -18,7 +18,7 @@ Problem class for which FEASIBLE/INFEASIBLE decisions are exact (modulo the nume
 constant-altitude witness, fixed visiting order derived from the precedence pairs (first topological order), linear energy proxy.
 What it does NOT guarantee:
   * route OPTIMALITY: circles are represented by a circumscribed regular n-gon (CIRCLE_SIDES, inflated by `clear`), so witness length is an UPPER bound on
-    the shortest path around the inflated circle (wrapped part overestimated by <= tan(pi/n)/(pi/n) - 1 = 2.35 % for n = 12 [v12: was misstated as 1.15 %, which is the value for n = 17]; see scripts/oracle_validation.py);
+    the shortest path around the inflated circle (wrapped part overestimated by <= tan(pi/n)/(pi/n) - 1 = 2.35 % for n = 12; see scripts/oracle_validation.py);
   * polygon inflation is a vertex push-out along the centroid ray (exact for convex star-shaped zones, heuristic for strongly concave ones -> UNKNOWN, never INFEASIBLE);
   * joint optimisation of visiting order: ties among valid orders are broken by a fixed topological order, so a feasible mission with a better order
     may be reported UNKNOWN when the fixed order is too long (never INFEASIBLE, because the length bound uses the same order only to build the witness,
@@ -141,7 +141,7 @@ def shortest_route(m: Mission, pts: list[G.Point], clear: float | None = None, z
                    n_sides: int | None = None, edge_clearance: float = 0.0) -> list[G.Point] | None:
     """Shortest path through `pts` (in order) avoiding `zones` (default: all active zones, i.e. flight at an altitude every zone blocks),
     in the visibility graph of the zones inflated by `clear`. Length is an upper bound of the true shortest path (see module docstring).
-    edge_clearance (v12, default 0 = original behaviour): when > 0, every leg must also avoid the zones grown by this many map units, so the route keeps
+    edge_clearance (default 0 = original behaviour): when > 0, every leg must also avoid the zones grown by this many map units, so the route keeps
     that clearance along its legs and not only at its corner points (with 0, `clear` only moves the candidate corners; legs are checked against the
     true zones and may graze them). Used for execution-aware planning (scripts/execution_clearance_study.py)."""
     clear = clear if clear is not None else max(0.5, extent(m) * 0.002)  # scale-aware (0.5 for the 0-100 synthetic map)
@@ -202,7 +202,7 @@ def _movable_out_of_zone(m: Mission, p: G.Point, z: NoFlyZone) -> bool:
 
 def assess(m: Mission, certify: bool = False, clear: float | None = None, edge_clearance: float = 0.0) -> Feasibility:
     """clear = extra clearance (map units) around inflated zones for the witness's corner points (default: tiny, 0.2 % of the map extent).
-    edge_clearance > 0 (v12) also keeps every witness LEG that far from the zones (execution-aware witness). Defaults reproduce the original oracle exactly."""
+    edge_clearance > 0 also keeps every witness LEG that far from the zones (execution-aware witness). Defaults reproduce the original oracle exactly."""
     f = _assess(m, clear, edge_clearance)
     if certify and f.status == "FEASIBLE" and f.witness_distance is not None:
         lb = routed_lower_bound(m)

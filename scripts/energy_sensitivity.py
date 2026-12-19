@@ -40,7 +40,7 @@ def main():
     ap.add_argument("--scenario-dir", nargs="*", default=["benchmark/generated", "benchmark/real"])
     ap.add_argument("--run-dir")
     ap.add_argument("--out", default="outputs/energy_sensitivity")
-    ap.add_argument("--relative", action="store_true", help="scale-free grid (v12): k_v = factor x the mission's own k_v; k_wp = fraction x the mission's witness route length "
+    ap.add_argument("--relative", action="store_true", help="scale-free grid: k_v = factor x the mission's own k_v; k_wp = fraction x the mission's witness route length "
                     "per waypoint. Without it the grid values are absolute (original behaviour), which is only meaningful when all missions share one scale.")
     a = ap.parse_args()
     global KV, KWP

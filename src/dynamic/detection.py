@@ -1,6 +1,6 @@
 """Event-detection interface for the dynamic (mid-flight) study.
 
-Until v9 a change was INJECTED into the mission at a known instant. Here a change is a real-world EVENT (`Event`) that happens in the simulated environment at
+In the first version of the study a change was INJECTED into the mission at a known instant. Here a change is a real-world EVENT (`Event`) that happens in the simulated environment at
 time t_appear; the UAV only learns of it through a sensing channel:
   * onboard  : `ZoneEventSensor` (src/simulator/sensors.py) sees a new/enlarged zone when the ESTIMATED position is within sensor range (+ processing delay);
   * broadcast: a NOTAM / UTM-style message arrives `broadcast_latency_s` after the event, independent of position (the only channel for resource-limit events).

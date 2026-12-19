@@ -1,0 +1,1032 @@
+{
+ "scenario_id": "lay_frankfurt_00",
+ "difficulty": "real_easy",
+ "mission": {
+  "mission_id": "lay_frankfurt_00",
+  "description": "Fly from the base at (-23483, 4100) to the destination at (4733, 23832). The route must pass through the required points A (Oppenheim Airfield) at (-15946, -23166), B (Northwest Hospital Heliport) at (1339, 11127); visit A before B. Maintain an altitude between 20 and 120 meters at every waypoint. Avoid all restricted zones and obstacles (Z1 [Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m], Z2 [Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m], Z3 [Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m]), including the straight paths between waypoints. Keep the total horizontal route length at or below 115887 meters. (START is Helios Clinic Wiesbaden Heliport; DEST is Burgholzhausen Rotorflug Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   -23482.9,
+   4099.8
+  ],
+  "destination": [
+   4733.1,
+   23832.4
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": -15946.1,
+    "y": -23165.6
+   },
+   {
+    "id": "B",
+    "x": 1338.8,
+    "y": 11127.0
+   }
+  ],
+  "min_altitude": 20.0,
+  "max_altitude": 120.0,
+  "max_distance": 115887.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1174.9,
+      -2590.2
+     ],
+     [
+      545.2,
+      -139.2
+     ],
+     [
+      -1537.9,
+      1475.0
+     ],
+     [
+      -4432.5,
+      1643.0
+     ],
+     [
+      -6491.3,
+      147.8
+     ],
+     [
+      -7494.7,
+      -2590.2
+     ],
+     [
+      -6296.2,
+      -5334.7
+     ],
+     [
+      -4414.8,
+      -6722.4
+     ],
+     [
+      -1624.5,
+      -6858.5
+     ],
+     [
+      682.4,
+      -5035.3
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      795.6,
+      -2590.2
+     ],
+     [
+      7001.9,
+      -2590.2
+     ],
+     [
+      6207.9,
+      1213.0
+     ],
+     [
+      3572.4,
+      3956.0
+     ],
+     [
+      -308.4,
+      75.2
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -308.4,
+      75.2
+     ],
+     [
+      3536.5,
+      3920.1
+     ],
+     [
+      744.5,
+      6386.5
+     ],
+     [
+      -2973.8,
+      7188.7
+     ],
+     [
+      -2973.8,
+      1179.2
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -2973.8,
+      1179.2
+     ],
+     [
+      -2973.8,
+      6463.6
+     ],
+     [
+      -6488.8,
+      5895.8
+     ],
+     [
+      -9642.9,
+      4078.9
+     ],
+     [
+      -5639.2,
+      75.2
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5639.2,
+      75.2
+     ],
+     [
+      -9646.0,
+      4082.0
+     ],
+     [
+      -11354.2,
+      881.1
+     ],
+     [
+      -12720.3,
+      -2590.2
+     ],
+     [
+      -6743.2,
+      -2590.2
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -6743.2,
+      -2590.2
+     ],
+     [
+      -12576.0,
+      -2590.2
+     ],
+     [
+      -11624.8,
+      -6173.5
+     ],
+     [
+      -9738.5,
+      -9354.9
+     ],
+     [
+      -5639.2,
+      -5255.6
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5639.2,
+      -5255.6
+     ],
+     [
+      -9670.5,
+      -9286.9
+     ],
+     [
+      -6689.8,
+      -11561.5
+     ],
+     [
+      -2973.8,
+      -12065.7
+     ],
+     [
+      -2973.8,
+      -6359.6
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -2973.8,
+      -6359.6
+     ],
+     [
+      -2973.8,
+      -11726.3
+     ],
+     [
+      627.4,
+      -11284.3
+     ],
+     [
+      4094.3,
+      -9658.3
+     ],
+     [
+      -308.4,
+      -5255.6
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -308.4,
+      -5255.6
+     ],
+     [
+      3863.8,
+      -9427.8
+     ],
+     [
+      5702.3,
+      -6184.0
+     ],
+     [
+      6151.2,
+      -2590.2
+     ],
+     [
+      795.6,
+      -2590.2
+     ]
+    ],
+    "description": "Frankfurt Main Airport (EDDF, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5914.7,
+      -10007.6
+     ],
+     [
+      5138.2,
+      -8321.2
+     ],
+     [
+      3949.1,
+      -7167.8
+     ],
+     [
+      2172.8,
+      -7177.7
+     ],
+     [
+      815.8,
+      -8466.5
+     ],
+     [
+      131.9,
+      -10007.6
+     ],
+     [
+      784.2,
+      -11725.9
+     ],
+     [
+      2209.5,
+      -12795.4
+     ],
+     [
+      3874.0,
+      -12504.2
+     ],
+     [
+      5154.9,
+      -11544.7
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5429.2,
+      -10007.6
+     ],
+     [
+      8921.1,
+      -10007.6
+     ],
+     [
+      8685.4,
+      -7683.0
+     ],
+     [
+      7422.7,
+      -5658.2
+     ],
+     [
+      4739.2,
+      -8341.7
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      4739.2,
+      -8341.7
+     ],
+     [
+      7468.9,
+      -5612.0
+     ],
+     [
+      5273.9,
+      -4694.8
+     ],
+     [
+      3073.3,
+      -4174.4
+     ],
+     [
+      3073.3,
+      -7651.7
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3073.3,
+      -7651.7
+     ],
+     [
+      3073.3,
+      -3872.7
+     ],
+     [
+      731.9,
+      -4354.9
+     ],
+     [
+      -1260.0,
+      -5674.3
+     ],
+     [
+      1407.4,
+      -8341.7
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1407.4,
+      -8341.7
+     ],
+     [
+      -961.4,
+      -5972.9
+     ],
+     [
+      -2555.9,
+      -7675.9
+     ],
+     [
+      -2909.3,
+      -10007.6
+     ],
+     [
+      717.4,
+      -10007.6
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      717.4,
+      -10007.6
+     ],
+     [
+      -3021.2,
+      -10007.6
+     ],
+     [
+      -2281.7,
+      -12225.7
+     ],
+     [
+      -1165.9,
+      -14246.8
+     ],
+     [
+      1407.4,
+      -11673.5
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1407.4,
+      -11673.5
+     ],
+     [
+      -969.9,
+      -14050.8
+     ],
+     [
+      746.3,
+      -15625.5
+     ],
+     [
+      3073.3,
+      -16155.3
+     ],
+     [
+      3073.3,
+      -12363.5
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3073.3,
+      -12363.5
+     ],
+     [
+      3073.3,
+      -15652.3
+     ],
+     [
+      5414.8,
+      -15660.5
+     ],
+     [
+      7435.7,
+      -14370.0
+     ],
+     [
+      4739.2,
+      -11673.5
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      4739.2,
+      -11673.5
+     ],
+     [
+      7385.5,
+      -14319.8
+     ],
+     [
+      8415.4,
+      -12220.4
+     ],
+     [
+      9142.4,
+      -10007.6
+     ],
+     [
+      5429.2,
+      -10007.6
+     ]
+    ],
+    "description": "Frankfurt-Egelsbach Airport (EDFE, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16776.6,
+      -22.1
+     ],
+     [
+      -17289.9,
+      1583.3
+     ],
+     [
+      -18728.0,
+      2812.3
+     ],
+     [
+      -20449.7,
+      2437.6
+     ],
+     [
+      -21815.9,
+      1544.6
+     ],
+     [
+      -22517.7,
+      -22.1
+     ],
+     [
+      -21688.1,
+      -1568.8
+     ],
+     [
+      -20500.1,
+      -2608.0
+     ],
+     [
+      -18795.4,
+      -2692.0
+     ],
+     [
+      -17387.5,
+      -1622.5
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17250.6,
+      -22.1
+     ],
+     [
+      -13529.1,
+      -22.1
+     ],
+     [
+      -14127.0,
+      2247.6
+     ],
+     [
+      -15431.8,
+      4152.6
+     ],
+     [
+      -17940.6,
+      1643.8
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17940.6,
+      1643.8
+     ],
+     [
+      -15431.1,
+      4153.3
+     ],
+     [
+      -17297.1,
+      5553.4
+     ],
+     [
+      -19606.5,
+      5980.0
+     ],
+     [
+      -19606.5,
+      2333.8
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19606.5,
+      2333.8
+     ],
+     [
+      -19606.5,
+      6102.8
+     ],
+     [
+      -21975.6,
+      5697.3
+     ],
+     [
+      -23745.0,
+      4116.4
+     ],
+     [
+      -21272.4,
+      1643.8
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21272.4,
+      1643.8
+     ],
+     [
+      -24018.5,
+      4389.9
+     ],
+     [
+      -25270.1,
+      2323.8
+     ],
+     [
+      -25809.5,
+      -22.1
+     ],
+     [
+      -21962.4,
+      -22.1
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21962.4,
+      -22.1
+     ],
+     [
+      -25744.7,
+      -22.1
+     ],
+     [
+      -25256.5,
+      -2362.4
+     ],
+     [
+      -23659.3,
+      -4074.9
+     ],
+     [
+      -21272.4,
+      -1688.0
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21272.4,
+      -1688.0
+     ],
+     [
+      -23679.4,
+      -4095.0
+     ],
+     [
+      -21947.6,
+      -5674.0
+     ],
+     [
+      -19606.5,
+      -5737.8
+     ],
+     [
+      -19606.5,
+      -2378.0
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19606.5,
+      -2378.0
+     ],
+     [
+      -19606.5,
+      -6092.7
+     ],
+     [
+      -17309.8,
+      -5566.7
+     ],
+     [
+      -15592.4,
+      -4036.2
+     ],
+     [
+      -17940.6,
+      -1688.0
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17940.6,
+      -1688.0
+     ],
+     [
+      -15383.9,
+      -4244.7
+     ],
+     [
+      -14267.0,
+      -2233.8
+     ],
+     [
+      -13941.8,
+      -22.1
+     ],
+     [
+      -17250.6,
+      -22.1
+     ]
+    ],
+    "description": "Wiesbaden Army Airfield (ETOU, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": null,
+  "energy_k_v": 0.5,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_frankfurt_00",
+  "region": "frankfurt",
+  "region_center": [
+   50.05,
+   8.6
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 3,
+  "zone_density": 0.1267,
+  "distance_slack": 1.4,
+  "altitude_band_width": 100.0,
+  "n_required": 2,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 80128.375086,
+  "lower_bound": 79841.4,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": null,
+  "nl_style": "formal",
+  "site_names": {
+   "A": "Oppenheim Airfield",
+   "B": "Northwest Hospital Heliport",
+   "START": "Helios Clinic Wiesbaden Heliport",
+   "DEST": "Burgholzhausen Rotorflug Heliport"
+  },
+  "n_blocked_legs": 2,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

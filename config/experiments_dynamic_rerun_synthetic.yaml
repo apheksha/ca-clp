@@ -1,4 +1,4 @@
-# v12: mid-flight re-planning WITH the language model, re-run with the corrected code (the stale plan must be invalid for a case to count) on a RANDOM
+# Mid-flight re-planning WITH the language model, re-run with the corrected code (the stale plan must be invalid for a case to count) on a RANDOM
 # sample of the SYNTHETIC missions (3 per difficulty group, selection seed 2024), so the LLM dynamic results no longer come from early-stopped runs on the
 # first files. Model-free controls (E, G1) and the stale plan (A) run on the same cases. Used by run_free.py (stage 'dynamic').
 seeds: [0]

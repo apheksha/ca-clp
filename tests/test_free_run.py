@@ -1,4 +1,4 @@
-"""v12: free-tier robustness of the LLM client (rate limits, quotas, system-role fallback) and the one-command run (run_free.py)."""
+"""Free-tier robustness of the LLM client (rate limits, quotas, system-role fallback) and the one-command run (run_free.py)."""
 import json
 import os
 import sys
@@ -43,7 +43,7 @@ def client(replies, **kw):
 
 class QuotaClassification(unittest.TestCase):
     def test_classify(self):
-        self.assertEqual(L.classify_429(json.dumps(GEMINI_MINUTE)), "transient")     # v11 called this daily and stopped the run
+        self.assertEqual(L.classify_429(json.dumps(GEMINI_MINUTE)), "transient")     # an earlier client called this daily and stopped the run
         self.assertEqual(L.classify_429(json.dumps(GEMINI_DAY)), "daily")
         self.assertEqual(L.classify_429(json.dumps(GROQ_TPD)), "daily")
         self.assertEqual(L.classify_429(json.dumps(GROQ_TPM)), "transient")

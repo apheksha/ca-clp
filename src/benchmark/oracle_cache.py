@@ -1,4 +1,4 @@
-"""Disk cache for feasibility-oracle verdicts (v12). The oracle needs up to a few minutes per terrain mission with many buildings, and every run session
+"""Disk cache for feasibility-oracle verdicts. The oracle needs up to a few minutes per terrain mission with many buildings, and every run session
 starts by assessing all its missions; with the cache a resumed session starts at once.
 
 Key: SHA-256 of the mission (canonical JSON) and of the oracle/verifier/geometry source files, so any change to the mission or to that code misses the

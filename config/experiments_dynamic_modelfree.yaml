@@ -1,4 +1,4 @@
-# MODEL-FREE dynamic study (v12): the corrected case filter (stale plan must be invalid) over ALL feasible missions, with detection latency.
+# MODEL-FREE dynamic study: the corrected case filter (stale plan must be invalid) over ALL feasible missions, with detection latency.
 # Only conditions that make no language-model call: A_llm_only (stale plan kept), E_classical, F_astar, G_direct_patch (verifier detours applied to the stale plan).
 # Run with the 'none' provider (it raises if a model call is ever attempted):
 #   python run.py dynamic --provider none --model none --exp-config config/experiments_dynamic_modelfree.yaml --scenario-dir benchmark/real

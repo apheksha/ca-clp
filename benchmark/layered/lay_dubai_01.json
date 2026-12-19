@@ -1,0 +1,1042 @@
+{
+ "scenario_id": "lay_dubai_01",
+ "difficulty": "real_medium",
+ "mission": {
+  "mission_id": "lay_dubai_01",
+  "description": "Route START(3944,14922) -> DEST(-21671,-12040) via A (Sharjah Government Helipad) at (7610, 17375), B (Al Majaz Pearl Tower Helipad) at (4196, 14379), C (Skydive Dubai Airport) at (-21899, -12227). Order: visit A before B; visit B before C. Altitude 30-100 m at all waypoints. No entry to or crossing of Z1 [Dubai International Airport (OMDB, large_airport) protection radius 8000 m], Z2 [Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m], Z3 [Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m]. Total length <= 57195 meters. Battery: 63132 energy units, where energy = route length + 30 x total climb (so low altitudes save battery). (START is Al Batha Tower Helipad; DEST is SkyDive Dubai Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   3943.7,
+   14921.5
+  ],
+  "destination": [
+   -21671.3,
+   -12039.9
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 7610.5,
+    "y": 17375.3
+   },
+   {
+    "id": "B",
+    "x": 4196.3,
+    "y": 14379.4
+   },
+   {
+    "id": "C",
+    "x": -21898.8,
+    "y": -12227.3
+   }
+  ],
+  "min_altitude": 30.0,
+  "max_altitude": 100.0,
+  "max_distance": 57195.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6371.2,
+      5536.4
+     ],
+     [
+      5645.2,
+      8015.7
+     ],
+     [
+      3403.3,
+      9489.3
+     ],
+     [
+      848.8,
+      9618.8
+     ],
+     [
+      -1627.2,
+      8300.7
+     ],
+     [
+      -2503.7,
+      5536.4
+     ],
+     [
+      -1288.7,
+      2919.2
+     ],
+     [
+      767.8,
+      1138.8
+     ],
+     [
+      3535.8,
+      1385.7
+     ],
+     [
+      5818.0,
+      3062.1
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5881.5,
+      5536.4
+     ],
+     [
+      11947.8,
+      5536.4
+     ],
+     [
+      10555.3,
+      9033.7
+     ],
+     [
+      8524.7,
+      11949.0
+     ],
+     [
+      4777.5,
+      8201.8
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      4777.5,
+      8201.8
+     ],
+     [
+      8599.2,
+      12023.5
+     ],
+     [
+      5692.2,
+      14179.4
+     ],
+     [
+      2112.1,
+      14653.5
+     ],
+     [
+      2112.1,
+      9305.8
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2112.1,
+      9305.8
+     ],
+     [
+      2112.1,
+      15208.2
+     ],
+     [
+      -1565.5,
+      14415.0
+     ],
+     [
+      -4533.9,
+      12182.4
+     ],
+     [
+      -553.3,
+      8201.8
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -553.3,
+      8201.8
+     ],
+     [
+      -4284.5,
+      11933.0
+     ],
+     [
+      -6509.4,
+      9107.5
+     ],
+     [
+      -7253.9,
+      5536.4
+     ],
+     [
+      -1657.3,
+      5536.4
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1657.3,
+      5536.4
+     ],
+     [
+      -7871.1,
+      5536.4
+     ],
+     [
+      -6206.7,
+      2090.6
+     ],
+     [
+      -4810.3,
+      -1386.0
+     ],
+     [
+      -553.3,
+      2871.0
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -553.3,
+      2871.0
+     ],
+     [
+      -4957.0,
+      -1532.7
+     ],
+     [
+      -1662.7,
+      -3576.8
+     ],
+     [
+      2112.1,
+      -4238.0
+     ],
+     [
+      2112.1,
+      1767.0
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2112.1,
+      1767.0
+     ],
+     [
+      2112.1,
+      -3863.1
+     ],
+     [
+      5633.5,
+      -2964.9
+     ],
+     [
+      9173.9,
+      -1525.4
+     ],
+     [
+      4777.5,
+      2871.0
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      4777.5,
+      2871.0
+     ],
+     [
+      8490.2,
+      -841.7
+     ],
+     [
+      10821.9,
+      1928.7
+     ],
+     [
+      11192.2,
+      5536.4
+     ],
+     [
+      5881.5,
+      5536.4
+     ]
+    ],
+    "description": "Dubai International Airport (OMDB, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      4479.0,
+      -19259.0
+     ],
+     [
+      3918.9,
+      -17724.3
+     ],
+     [
+      2456.3,
+      -16678.7
+     ],
+     [
+      783.1,
+      -16448.3
+     ],
+     [
+      -586.0,
+      -17526.0
+     ],
+     [
+      -1112.0,
+      -19259.0
+     ],
+     [
+      -796.8,
+      -20758.1
+     ],
+     [
+      773.0,
+      -21883.8
+     ],
+     [
+      2490.8,
+      -21868.9
+     ],
+     [
+      4010.8,
+      -20883.7
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3985.8,
+      -19259.0
+     ],
+     [
+      7388.7,
+      -19259.0
+     ],
+     [
+      7000.6,
+      -17034.4
+     ],
+     [
+      6049.3,
+      -14839.6
+     ],
+     [
+      3295.8,
+      -17593.1
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3295.8,
+      -17593.1
+     ],
+     [
+      5721.5,
+      -15167.4
+     ],
+     [
+      3939.8,
+      -13682.5
+     ],
+     [
+      1629.9,
+      -13473.3
+     ],
+     [
+      1629.9,
+      -16903.1
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1629.9,
+      -16903.1
+     ],
+     [
+      1629.9,
+      -13088.3
+     ],
+     [
+      -634.1,
+      -13793.3
+     ],
+     [
+      -2356.7,
+      -15272.4
+     ],
+     [
+      -36.0,
+      -17593.1
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -36.0,
+      -17593.1
+     ],
+     [
+      -2713.6,
+      -14915.5
+     ],
+     [
+      -3688.7,
+      -17056.0
+     ],
+     [
+      -4610.0,
+      -19259.0
+     ],
+     [
+      -726.0,
+      -19259.0
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -726.0,
+      -19259.0
+     ],
+     [
+      -4067.4,
+      -19259.0
+     ],
+     [
+      -3954.8,
+      -21572.2
+     ],
+     [
+      -2408.0,
+      -23296.9
+     ],
+     [
+      -36.0,
+      -20924.9
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -36.0,
+      -20924.9
+     ],
+     [
+      -2651.4,
+      -23540.3
+     ],
+     [
+      -553.7,
+      -24530.7
+     ],
+     [
+      1629.9,
+      -25245.7
+     ],
+     [
+      1629.9,
+      -21614.9
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      1629.9,
+      -21614.9
+     ],
+     [
+      1629.9,
+      -24993.4
+     ],
+     [
+      3999.0,
+      -24978.6
+     ],
+     [
+      5976.4,
+      -23605.5
+     ],
+     [
+      3295.8,
+      -20924.9
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3295.8,
+      -20924.9
+     ],
+     [
+      5623.4,
+      -23252.5
+     ],
+     [
+      7335.7,
+      -21622.4
+     ],
+     [
+      7714.6,
+      -19259.0
+     ],
+     [
+      3985.8,
+      -19259.0
+     ]
+    ],
+    "description": "Al Minhad Air Base (OMDM, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21291.0,
+      14299.7
+     ],
+     [
+      20364.9,
+      16948.1
+     ],
+     [
+      18090.2,
+      18848.8
+     ],
+     [
+      15545.8,
+      18742.1
+     ],
+     [
+      13466.5,
+      16707.5
+     ],
+     [
+      12357.4,
+      14299.7
+     ],
+     [
+      12947.6,
+      11479.6
+     ],
+     [
+      15359.0,
+      10339.8
+     ],
+     [
+      18134.5,
+      10340.9
+     ],
+     [
+      20564.6,
+      11560.8
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      20591.8,
+      14299.7
+     ],
+     [
+      25896.1,
+      14299.7
+     ],
+     [
+      25682.7,
+      17969.8
+     ],
+     [
+      23429.9,
+      20907.2
+     ],
+     [
+      19487.8,
+      16965.1
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19487.8,
+      16965.1
+     ],
+     [
+      23278.1,
+      20755.4
+     ],
+     [
+      20481.5,
+      23133.6
+     ],
+     [
+      16822.4,
+      24078.8
+     ],
+     [
+      16822.4,
+      18069.1
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      16822.4,
+      18069.1
+     ],
+     [
+      16822.4,
+      23789.1
+     ],
+     [
+      13074.5,
+      23347.9
+     ],
+     [
+      10006.4,
+      21115.7
+     ],
+     [
+      14157.0,
+      16965.1
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14157.0,
+      16965.1
+     ],
+     [
+      10045.9,
+      21076.2
+     ],
+     [
+      7823.8,
+      18027.0
+     ],
+     [
+      7794.9,
+      14299.7
+     ],
+     [
+      13053.0,
+      14299.7
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      13053.0,
+      14299.7
+     ],
+     [
+      7617.2,
+      14299.7
+     ],
+     [
+      8293.1,
+      10766.7
+     ],
+     [
+      10189.3,
+      7666.6
+     ],
+     [
+      14157.0,
+      11634.3
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14157.0,
+      11634.3
+     ],
+     [
+      9852.1,
+      7329.4
+     ],
+     [
+      13022.7,
+      5126.4
+     ],
+     [
+      16822.4,
+      4785.1
+     ],
+     [
+      16822.4,
+      10530.3
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      16822.4,
+      10530.3
+     ],
+     [
+      16822.4,
+      5196.0
+     ],
+     [
+      20479.0,
+      5471.9
+     ],
+     [
+      23621.9,
+      7500.2
+     ],
+     [
+      19487.8,
+      11634.3
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19487.8,
+      11634.3
+     ],
+     [
+      23358.9,
+      7763.2
+     ],
+     [
+      26006.9,
+      10495.4
+     ],
+     [
+      26640.4,
+      14299.7
+     ],
+     [
+      20591.8,
+      14299.7
+     ]
+    ],
+    "description": "Sharjah International Airport (OMSJ, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": 63132.0,
+  "energy_k_v": 30.0,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_dubai_01",
+  "region": "dubai",
+  "region_center": [
+   25.2,
+   55.35
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 3,
+  "zone_density": 0.17,
+  "distance_slack": 1.2,
+  "altitude_band_width": 70.0,
+  "n_required": 3,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 46516.659534,
+  "lower_bound": 46516.7,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": 1.3,
+  "nl_style": "terse",
+  "site_names": {
+   "A": "Sharjah Government Helipad",
+   "B": "Al Majaz Pearl Tower Helipad",
+   "C": "Skydive Dubai Airport",
+   "START": "Al Batha Tower Helipad",
+   "DEST": "SkyDive Dubai Heliport"
+  },
+  "n_blocked_legs": 1,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

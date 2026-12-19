@@ -39,7 +39,7 @@ h1,h2,h3 {{ font-family:'IBM Plex Serif',Georgia,serif !important; font-weight:6
 html, body, p, label, span, div {{ font-family:'IBM Plex Serif',Georgia,serif; }}
 code, pre, .mono {{ font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace !important; }}
 #MainMenu, footer, [data-testid="stMainMenu"], [data-testid="stAppDeployButton"], [data-testid="stDecoration"] {{ visibility:hidden; }}
-/* v12.2: keep the sidebar and its open/close arrows readable on the light page in every Streamlit theme (dark mode made them invisible) */
+/* keep the sidebar and its open/close arrows readable on the light page in every Streamlit theme (dark mode made them invisible) */
 [data-testid="stSidebar"], [data-testid="stSidebar"] * {{ color:{INK}; }}
 [data-testid="collapsedControl"], [data-testid="stSidebarCollapsedControl"], [data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapseButton"] {{ visibility:visible !important; opacity:1 !important; }}
 [data-testid="collapsedControl"] *, [data-testid="stSidebarCollapsedControl"] *, [data-testid="stExpandSidebarButton"] *, [data-testid="stSidebarCollapseButton"] *,

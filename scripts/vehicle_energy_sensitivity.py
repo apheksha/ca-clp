@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Energy of the released airport plans under different VEHICLE parameters (v12, no model calls) - the review asked for tests with different speed, payload,
+"""Energy of the released airport plans under different VEHICLE parameters (no model calls) - the review asked for tests with different speed, payload,
 climb/descent and power parameters, not only the proxy coefficients.
 
 Physical model of src/models/energy.py (rotor/airframe power, climb and descent rates, hover at waypoints), long-range fixed-wing profile. One factor is varied at a

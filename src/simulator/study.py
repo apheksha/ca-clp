@@ -119,7 +119,7 @@ def execution_record(mission: Mission, plan: FlightPlan, traj: TrajectoryResult,
 
 
 def lift_altitudes(mission: Mission, plan: FlightPlan, margin_m: float) -> FlightPlan:
-    """Execution margin (v12): move every waypoint altitude into [h_min + d, h_max - d] with d = min(margin, band/2). The verifier only checks the waypoints, so a plan that
+    """Execution margin: move every waypoint altitude into [h_min + d, h_max - d] with d = min(margin, band/2). The verifier only checks the waypoints, so a plan that
     sits exactly on the floor is 'valid' but is left with no room for vertical tracking / GNSS error. The lifted plan must be RE-VERIFIED (climb costs energy)."""
     from src.models.schemas import Waypoint
     lo, hi = mission.min_altitude, mission.max_altitude

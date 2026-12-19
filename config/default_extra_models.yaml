@@ -9,7 +9,7 @@ max_retries: 5            # 429/5xx retries (honors Retry-After header; waits ar
 safety_note: "429 = provider rate limit, never counted as a model failure"
 model: mock-heuristic-v1  # for real runs set e.g. a model id supported by your provider
 temperature: 0.0          # decoding temperature for deterministic initial planning & repair
-max_tokens: 8192          # v12 extra models only: newer models may spend part of the budget on internal reasoning; a cap, not a behaviour change
+max_tokens: 8192          # extra models only: newer models may spend part of the budget on internal reasoning; a cap, not a behaviour change
 prompt_mode: spec         # spec (NL + structured spec; paper default) | nl_only (free text only: tests constraint extraction) | spec_only
 max_parse_retries: 2      # JSON schema extraction retry budget per LLM response
 log_prompts: true         # persist full prompts and completions into raw runs.jsonl

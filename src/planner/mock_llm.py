@@ -178,7 +178,7 @@ class MockLLM(LLMClient):
         return {"waypoints": wps, "destination": dest}
 
     def generate(self, system, user, temperature, max_tokens, seed):
-        spec = {k: v for k, v in _tag(user, "MISSION_SPEC").items() if k not in PROMPT_ONLY_KEYS}   # v12: terrain missions add prompt-only keys
+        spec = {k: v for k, v in _tag(user, "MISSION_SPEC").items() if k not in PROMPT_ONLY_KEYS}   # terrain missions add prompt-only keys
         m = Mission.from_dict({**spec, "description": "mock"})
         role = _word(user, "ROLE")
         rng = random.Random(f"{seed}|{m.mission_id}|{role}|{_word(user, 'FEEDBACK_LEVEL')}|{_word(user, 'REPAIR_MODE')}")

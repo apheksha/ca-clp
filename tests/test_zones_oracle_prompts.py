@@ -1,4 +1,4 @@
-"""Tests for the reviewer-driven changes (v9): 3D zones, sound oracle, direct-patch baseline, prompt modes, temperature audit, dynamics, latency, reporting."""
+"""Tests for 3D zones, sound oracle, direct-patch baseline, prompt modes, temperature audit, dynamics, latency, reporting."""
 import json, os, random, tempfile, unittest
 from tests.helpers import mk_mission, mk_plan, GOOD
 from src.models.schemas import NoFlyZone, RequiredWaypoint, FlightPlan, Waypoint

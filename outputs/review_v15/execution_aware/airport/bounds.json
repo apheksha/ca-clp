@@ -1,0 +1,21 @@
+{
+ "set": "airport",
+ "vehicle": "long_range_fixed_wing",
+ "unit_m": 1.0,
+ "calibration_flights": 1116,
+ "calibration_seeds": [
+  0,
+  1,
+  2
+ ],
+ "quantile": 0.95,
+ "bounds": {
+  "e_z": 11.4,
+  "e_xy": 131.6,
+  "R": 161.33333333333334,
+  "climb_gradient": 0.07954545454545454,
+  "site_tol_m": 37.5
+ },
+ "e_z_raw": 11.35029705914471,
+ "e_xy_raw": 131.62751456639745
+}

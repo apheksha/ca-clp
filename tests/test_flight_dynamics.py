@@ -1,4 +1,4 @@
-"""v12.1: flight-dynamics options of the simulator (turning-radius limit, fillet smoothing, state-estimation delay) and the smoothed-plan re-verification
+"""Flight-dynamics options of the simulator (turning-radius limit, fillet smoothing, state-estimation delay) and the smoothed-plan re-verification
 used by scripts/flight_dynamics_study.py. Defaults must keep the earlier behaviour."""
 import dataclasses
 import importlib.util

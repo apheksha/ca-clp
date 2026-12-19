@@ -1,0 +1,1032 @@
+{
+ "scenario_id": "lay_tokyo_03",
+ "difficulty": "real_easy",
+ "mission": {
+  "mission_id": "lay_tokyo_03",
+  "description": "Fly from the base at (12.6, 5941) to the destination at (-10913, -21270). The route must pass through the required points A (Park City Chuo Minato Tower Helipad) at (2772, 2350), B (Yokohama Plaza Building Helipad) at (-11090, -20298); visit A before B. Maintain an altitude between 20 and 120 meters at every waypoint. Avoid all restricted zones and obstacles (Z1 [Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m], Z2 [Chofu Airport (RJTF, medium_airport) protection radius 5000 m], Z3 [JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m]), including the straight paths between waypoints. Keep the total horizontal route length at or below 44973 meters. (START is Court Resident Tower Helipad; DEST is Minatomirai Grand Central Tower Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   12.6,
+   5941.2
+  ],
+  "destination": [
+   -10912.8,
+   -21269.6
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 2772.1,
+    "y": 2349.6
+   },
+   {
+    "id": "B",
+    "x": -11090.3,
+    "y": -20297.5
+   }
+  ],
+  "min_altitude": 20.0,
+  "max_altitude": 120.0,
+  "max_distance": 44973.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      7816.4,
+      -11155.3
+     ],
+     [
+      6807.0,
+      -8621.4
+     ],
+     [
+      4698.5,
+      -7241.2
+     ],
+     [
+      2018.1,
+      -6978.7
+     ],
+     [
+      18.5,
+      -8665.1
+     ],
+     [
+      -1154.9,
+      -11155.3
+     ],
+     [
+      -201.4,
+      -13938.2
+     ],
+     [
+      2069.0,
+      -15131.4
+     ],
+     [
+      4759.6,
+      -15051.5
+     ],
+     [
+      7162.7,
+      -13800.2
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      7108.8,
+      -11155.3
+     ],
+     [
+      12611.6,
+      -11155.3
+     ],
+     [
+      11860.9,
+      -7625.6
+     ],
+     [
+      10305.3,
+      -4189.4
+     ],
+     [
+      6004.8,
+      -8489.9
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6004.8,
+      -8489.9
+     ],
+     [
+      9944.1,
+      -4550.6
+     ],
+     [
+      6959.7,
+      -2415.1
+     ],
+     [
+      3339.4,
+      -1921.6
+     ],
+     [
+      3339.4,
+      -7385.9
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3339.4,
+      -7385.9
+     ],
+     [
+      3339.4,
+      -1966.8
+     ],
+     [
+      -418.7,
+      -2082.5
+     ],
+     [
+      -3132.2,
+      -4683.7
+     ],
+     [
+      674.0,
+      -8489.9
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      674.0,
+      -8489.9
+     ],
+     [
+      -3246.3,
+      -4569.6
+     ],
+     [
+      -5519.7,
+      -7485.8
+     ],
+     [
+      -5903.4,
+      -11155.3
+     ],
+     [
+      -430.0,
+      -11155.3
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -430.0,
+      -11155.3
+     ],
+     [
+      -6544.0,
+      -11155.3
+     ],
+     [
+      -5046.8,
+      -14629.0
+     ],
+     [
+      -3582.9,
+      -18077.6
+     ],
+     [
+      674.0,
+      -13820.7
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      674.0,
+      -13820.7
+     ],
+     [
+      -3300.6,
+      -17795.3
+     ],
+     [
+      -406.0,
+      -20197.4
+     ],
+     [
+      3339.4,
+      -21139.1
+     ],
+     [
+      3339.4,
+      -14924.7
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3339.4,
+      -14924.7
+     ],
+     [
+      3339.4,
+      -20442.3
+     ],
+     [
+      7105.0,
+      -20246.3
+     ],
+     [
+      9759.8,
+      -17575.7
+     ],
+     [
+      6004.8,
+      -13820.7
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6004.8,
+      -13820.7
+     ],
+     [
+      10149.9,
+      -17965.8
+     ],
+     [
+      11795.3,
+      -14657.8
+     ],
+     [
+      12931.9,
+      -11155.3
+     ],
+     [
+      7108.8,
+      -11155.3
+     ]
+    ],
+    "description": "Tokyo Haneda International Airport (RJTT, large_airport) protection radius 8000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17291.6,
+      2412.9
+     ],
+     [
+      -17779.3,
+      4064.8
+     ],
+     [
+      -19245.6,
+      5041.4
+     ],
+     [
+      -20910.9,
+      4890.7
+     ],
+     [
+      -22485.4,
+      4062.6
+     ],
+     [
+      -22877.4,
+      2412.9
+     ],
+     [
+      -22203.0,
+      885.0
+     ],
+     [
+      -20886.6,
+      -117.5
+     ],
+     [
+      -19235.6,
+      -249.0
+     ],
+     [
+      -17661.1,
+      838.9
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17703.2,
+      2412.9
+     ],
+     [
+      -14116.0,
+      2412.9
+     ],
+     [
+      -14448.1,
+      4737.1
+     ],
+     [
+      -15669.8,
+      6802.2
+     ],
+     [
+      -18393.2,
+      4078.8
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18393.2,
+      4078.8
+     ],
+     [
+      -15840.5,
+      6631.5
+     ],
+     [
+      -17678.3,
+      8160.6
+     ],
+     [
+      -20059.1,
+      8471.4
+     ],
+     [
+      -20059.1,
+      4768.8
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -20059.1,
+      4768.8
+     ],
+     [
+      -20059.1,
+      8135.2
+     ],
+     [
+      -22307.0,
+      7839.7
+     ],
+     [
+      -24234.3,
+      6588.1
+     ],
+     [
+      -21725.0,
+      4078.8
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21725.0,
+      4078.8
+     ],
+     [
+      -24390.2,
+      6744.0
+     ],
+     [
+      -25557.5,
+      4690.4
+     ],
+     [
+      -25825.6,
+      2412.9
+     ],
+     [
+      -22415.0,
+      2412.9
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -22415.0,
+      2412.9
+     ],
+     [
+      -26248.3,
+      2412.9
+     ],
+     [
+      -25430.7,
+      187.9
+     ],
+     [
+      -24380.3,
+      -1908.3
+     ],
+     [
+      -21725.0,
+      747.0
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21725.0,
+      747.0
+     ],
+     [
+      -24243.4,
+      -1771.4
+     ],
+     [
+      -22268.9,
+      -2922.0
+     ],
+     [
+      -20059.1,
+      -3619.7
+     ],
+     [
+      -20059.1,
+      57.0
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -20059.1,
+      57.0
+     ],
+     [
+      -20059.1,
+      -3621.8
+     ],
+     [
+      -17709.2,
+      -3260.2
+     ],
+     [
+      -16052.4,
+      -1593.8
+     ],
+     [
+      -18393.2,
+      747.0
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18393.2,
+      747.0
+     ],
+     [
+      -15662.5,
+      -1983.7
+     ],
+     [
+      -14431.1,
+      81.7
+     ],
+     [
+      -14361.7,
+      2412.9
+     ],
+     [
+      -17703.2,
+      2412.9
+     ]
+    ],
+    "description": "Chofu Airport (RJTF, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      26359.9,
+      16557.1
+     ],
+     [
+      25947.9,
+      18076.4
+     ],
+     [
+      24401.0,
+      19116.9
+     ],
+     [
+      22679.3,
+      19152.3
+     ],
+     [
+      21165.1,
+      18123.8
+     ],
+     [
+      20695.9,
+      16557.1
+     ],
+     [
+      21303.9,
+      14854.7
+     ],
+     [
+      22748.0,
+      14130.7
+     ],
+     [
+      24465.4,
+      13841.3
+     ],
+     [
+      25814.4,
+      14971.8
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      25939.1,
+      16557.1
+     ],
+     [
+      29799.9,
+      16557.1
+     ],
+     [
+      29306.1,
+      18927.6
+     ],
+     [
+      27987.0,
+      20960.9
+     ],
+     [
+      25249.1,
+      18223.0
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      25249.1,
+      18223.0
+     ],
+     [
+      27999.9,
+      20973.8
+     ],
+     [
+      25813.1,
+      21940.5
+     ],
+     [
+      23583.2,
+      22300.4
+     ],
+     [
+      23583.2,
+      18913.0
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      23583.2,
+      18913.0
+     ],
+     [
+      23583.2,
+      22442.7
+     ],
+     [
+      21318.2,
+      22025.4
+     ],
+     [
+      19232.4,
+      20907.9
+     ],
+     [
+      21917.3,
+      18223.0
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21917.3,
+      18223.0
+     ],
+     [
+      19471.8,
+      20668.5
+     ],
+     [
+      17912.9,
+      18905.8
+     ],
+     [
+      17511.8,
+      16557.1
+     ],
+     [
+      21227.3,
+      16557.1
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21227.3,
+      16557.1
+     ],
+     [
+      17636.3,
+      16557.1
+     ],
+     [
+      18082.0,
+      14278.4
+     ],
+     [
+      19262.6,
+      12236.5
+     ],
+     [
+      21917.3,
+      14891.2
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      21917.3,
+      14891.2
+     ],
+     [
+      19443.5,
+      12417.4
+     ],
+     [
+      21220.1,
+      10852.0
+     ],
+     [
+      23583.2,
+      10876.3
+     ],
+     [
+      23583.2,
+      14201.2
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      23583.2,
+      14201.2
+     ],
+     [
+      23583.2,
+      10584.1
+     ],
+     [
+      25751.8,
+      11321.5
+     ],
+     [
+      27712.9,
+      12427.4
+     ],
+     [
+      25249.1,
+      14891.2
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      25249.1,
+      14891.2
+     ],
+     [
+      27838.8,
+      12301.5
+     ],
+     [
+      29236.5,
+      14215.4
+     ],
+     [
+      29447.8,
+      16557.1
+     ],
+     [
+      25939.1,
+      16557.1
+     ]
+    ],
+    "description": "JMSDF Shimofusa Air Base (RJTL, medium_airport) protection radius 5000 m -- layered: shelf, floor 70 m",
+    "category": "nfz",
+    "z_min": 70.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": null,
+  "energy_k_v": 0.5,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_tokyo_03",
+  "region": "tokyo",
+  "region_center": [
+   35.65,
+   139.75
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 3,
+  "zone_density": 0.1267,
+  "distance_slack": 1.4,
+  "altitude_band_width": 100.0,
+  "n_required": 2,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 32070.372859,
+  "lower_bound": 32070.4,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": null,
+  "nl_style": "formal",
+  "site_names": {
+   "A": "Park City Chuo Minato Tower Helipad",
+   "B": "Yokohama Plaza Building Helipad",
+   "START": "Court Resident Tower Helipad",
+   "DEST": "Minatomirai Grand Central Tower Heliport"
+  },
+  "n_blocked_legs": 1,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

@@ -15,7 +15,7 @@ class LocalizationModel:
         self.rng = random.Random(f"loc|{seed}")
         self.b = [self.rng.gauss(0, bias_sigma_m) for _ in range(3)]
         self._t_next = 0.0
-        self.delay = max(0.0, delay_s)     # v12: state-estimation delay - every fix describes where the vehicle was `delay_s` earlier
+        self.delay = max(0.0, delay_s)     # state-estimation delay: every fix describes where the vehicle was `delay_s` earlier
         self._hist: list = []
 
     def measure(self, t: float, pos):

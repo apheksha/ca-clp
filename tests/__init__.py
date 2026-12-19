@@ -1,4 +1,4 @@
-# v12: tests must not write into the project's outputs/ (the oracle cache would otherwise collect entries from test missions)
+# tests must not write into the project's outputs/ (the oracle cache would otherwise collect entries from test missions)
 import os as _os
 import tempfile as _tempfile
 

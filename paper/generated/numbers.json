@@ -943,6 +943,18 @@
   "value": 0.9811320754716981,
   "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
  },
+ "realAunsafeP": {
+  "value": 0.9811320754716981,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "synAunsafeP": {
+  "value": 0.8005952380952381,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "realAzoneP": {
+  "value": 0.9811320754716981,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
  "synAzone": {
   "value": 0.8005952380952381,
   "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
@@ -1336,7 +1348,7 @@
   "src": "paper/generated/static_table.csv"
  },
  "spearmanp": {
-  "value": 2.3395589937204026e-05,
+  "value": 2.3395589937204023e-05,
   "src": "paper/generated/static_table.csv"
  },
  "pearson": {
@@ -3228,7 +3240,7 @@
   "src": "outputs/review_v12/simulation/syn_margin5/executions.csv"
  },
  "simS5calmXt": {
-  "value": 5.1659573110781745,
+  "value": 5.165957311078175,
   "src": "outputs/review_v12/simulation/syn_margin5/executions.csv"
  },
  "simS5crosswindLTwo": {
@@ -3319,6 +3331,34 @@
   "value": 0.18209083119108826,
   "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
  },
+ "synSimArrived": {
+  "value": 0.8179091688089117,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimCompleted": {
+  "value": 0.8041988003427593,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimMissed": {
+  "value": 0.013710368466152529,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimCompletedN": {
+  "value": 1877,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimNearN": {
+  "value": 425,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimMissedN": {
+  "value": 32,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
+ "synSimEntered": {
+  "value": 2,
+  "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
+ },
  "synSimNearVerifierDetours": {
   "value": 0.2080808080808081,
   "src": "outputs/review_v12/simulation/syn_margin0/executions.csv"
@@ -3347,6 +3387,10 @@
   "value": 0.2098214285714285,
   "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
  },
+ "clrDefaultNearN": {
+  "value": 141,
+  "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
+ },
  "clrDefaultLTwo": {
   "value": 0.7797619047619048,
   "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
@@ -3363,6 +3407,10 @@
   "value": 0.0,
   "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
  },
+ "clrTwentyNearN": {
+  "value": 0,
+  "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
+ },
  "clrTwentyLTwo": {
   "value": 0.9803030303030305,
   "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
@@ -3377,6 +3425,10 @@
  },
  "clrFortyNear": {
   "value": 0.0,
+  "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
+ },
+ "clrFortyNearN": {
+  "value": 0,
   "src": "outputs/review_v12/simulation/clearance_study/clearance_summary.csv"
  },
  "clrFortyLTwo": {
@@ -3507,6 +3559,46 @@
   "value": "29.7",
   "src": "outputs/review_v12/flight_dynamics/airport/summary.json"
  },
+ "fdABaseCompleted": {
+  "value": 1.0,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdABaseCompletedN": {
+  "value": 372,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdABaseBattery": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdABaseBatteryBeforeSites": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdABaseContact": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdADynCompleted": {
+  "value": 0.8844086021505376,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdADynCompletedN": {
+  "value": 329,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdADynBattery": {
+  "value": 37,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdADynBatteryBeforeSites": {
+  "value": 16,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
+ "fdADynContact": {
+  "value": 6,
+  "src": "outputs/review_v12/flight_dynamics/airport/flights.csv"
+ },
  "fdSRadius": {
   "value": "44",
   "src": "outputs/review_v12/flight_dynamics/synthetic/summary.json"
@@ -3618,6 +3710,46 @@
  "fdSDynMarginXt": {
   "value": "6.0",
   "src": "outputs/review_v12/flight_dynamics/synthetic/summary.json"
+ },
+ "fdSBaseCompleted": {
+  "value": 0.7660668380462725,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSBaseCompletedN": {
+  "value": 596,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSBaseBattery": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSBaseBatteryBeforeSites": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSBaseContact": {
+  "value": 150,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSDynCompleted": {
+  "value": 0.7159383033419023,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSDynCompletedN": {
+  "value": 557,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSDynBattery": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSDynBatteryBeforeSites": {
+  "value": 0,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
+ },
+ "fdSDynContact": {
+  "value": 195,
+  "src": "outputs/review_v12/flight_dynamics/synthetic/flights.csv"
  },
  "dlMapZeroSuccess": {
   "value": 0.625,
@@ -3987,6 +4119,26 @@
   "value": 1.0,
   "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
  },
+ "nlTwoEnergyWrong": {
+  "value": 43,
+  "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
+ },
+ "nlTwoOrderWrong": {
+  "value": 17,
+  "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
+ },
+ "nlTwoAirportFields": {
+  "value": 0.33962264150943394,
+  "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
+ },
+ "nlTwoOrderStricter": {
+  "value": 17,
+  "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
+ },
+ "nlTwoEnergyBudgetRight": {
+  "value": 43,
+  "src": "outputs/nl_spec/groq_openai_gpt-oss-120b_20261107-104728"
+ },
  "xmOneModel": {
   "value": "openai/gpt-oss-120b",
   "src": "outputs/raw/real_20261107-010257_268beb"
@@ -4055,8 +4207,32 @@
   "value": 0,
   "src": "outputs/raw/real_20261106-232030_ffbb13"
  },
+ "geoNAllmonly": {
+  "value": 1,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
+ "geoNCfull": {
+  "value": 7,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
+ "geoNCprescriptive": {
+  "value": 8,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
+ "geoNGdirectpatch": {
+  "value": 1,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
+ "geoNEclassical": {
+  "value": 30,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
  "geoOnlyLLM": {
   "value": 7,
+  "src": "outputs/raw/real_20261106-232030_ffbb13"
+ },
+ "geoFailTerrain": {
+  "value": 1.0,
   "src": "outputs/raw/real_20261106-232030_ffbb13"
  },
  "geoOnlyDirect": {
@@ -4074,6 +4250,42 @@
  "geoObstMax": {
   "value": 59,
   "src": "benchmark/bengaluru"
+ },
+ "geoBldTotal": {
+  "value": 60330,
+  "src": "benchmark/bengaluru"
+ },
+ "geoBldNoHeightPct": {
+  "value": 0.9893088015912481,
+  "src": "benchmark/bengaluru"
+ },
+ "geoBldDefaultH": {
+  "value": "10",
+  "src": "benchmark/bengaluru"
+ },
+ "geoBldReach": {
+  "value": 96,
+  "src": "benchmark/bengaluru"
+ },
+ "geoBldTagged": {
+  "value": 645,
+  "src": "benchmark/bengaluru"
+ },
+ "geoMinAgl": {
+  "value": "20",
+  "src": "benchmark/bengaluru"
+ },
+ "geoFastar": {
+  "value": 0.0,
+  "src": "outputs/review_v13/astar_bengaluru.json"
+ },
+ "geoFastarTerrainFail": {
+  "value": 30,
+  "src": "outputs/review_v13/astar_bengaluru.json"
+ },
+ "geoFastarOtherFail": {
+  "value": 0,
+  "src": "outputs/review_v13/astar_bengaluru.json"
  },
  "drrModel": {
   "value": "gemini-3.5-flash-lite",
@@ -4115,8 +4327,60 @@
   "value": 0,
   "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
  },
+ "drrWinsNotNewZone": {
+  "value": 7,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
  "drrMcNemarP": {
   "value": 0.015625,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrMcNemarPexact": {
+  "value": 0.015625,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrGenerated": {
+  "value": 82,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrInfeasible": {
+  "value": 3,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrUnknown": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrInfeasibleReleased": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrKindaddzone": {
+  "value": 55,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrKindenlargezone": {
+  "value": 24,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrKindtightendistance": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrKindreduceenergy": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrMissionWins": {
+  "value": 6,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrMissionLosses": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
+ },
+ "drrMissionSignP": {
+  "value": 0.03125,
   "src": "outputs/raw/dyn-real_20261106-223312_3eda31"
  },
  "drsModel": {
@@ -4159,8 +4423,60 @@
   "value": 0,
   "src": "outputs/raw/dyn-real_20261106-232701_338644"
  },
+ "drsWinsNotNewZone": {
+  "value": 10,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
  "drsMcNemarP": {
   "value": 0.000244140625,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsMcNemarPexact": {
+  "value": 0.000244140625,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsGenerated": {
+  "value": 63,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsInfeasible": {
+  "value": 1,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsUnknown": {
+  "value": 2,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsInfeasibleReleased": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsKindaddzone": {
+  "value": 24,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsKindenlargezone": {
+  "value": 16,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsKindtightendistance": {
+  "value": 8,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsKindreduceenergy": {
+  "value": 12,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsMissionWins": {
+  "value": 8,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsMissionLosses": {
+  "value": 0,
+  "src": "outputs/raw/dyn-real_20261106-232701_338644"
+ },
+ "drsMissionSignP": {
+  "value": 0.0078125,
   "src": "outputs/raw/dyn-real_20261106-232701_338644"
  },
  "tempVerdict": {
@@ -4180,7 +4496,1267 @@
   "src": "outputs/tempcheck/tempcheck_gemini_gemini-3.5-flash-lite_1793982520.json"
  },
  "tempSentence": {
-  "value": "gave identical replies at both temperatures, so we do not attribute D's results to temperature",
+  "value": "gave identical replies at both temperatures, so D's results are not attributed to temperature",
   "src": "outputs/tempcheck/tempcheck_gemini_gemini-3.5-flash-lite_1793982520.json"
+ },
+ "drrKaddzoneCfull": {
+  "value": 31,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneCprescriptive": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneGdirectpatch": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneGdirectfull": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneGdirectfullwitness": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneEclassical": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKaddzoneFastar": {
+  "value": 53,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKnaddzone": {
+  "value": 55,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneCfull": {
+  "value": 12,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneCprescriptive": {
+  "value": 21,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneGdirectpatch": {
+  "value": 14,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneGdirectfull": {
+  "value": 14,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneGdirectfullwitness": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneEclassical": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKenlargezoneFastar": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrKnenlargezone": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllCfull": {
+  "value": 0.5443037974683544,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllCprescriptive": {
+  "value": 0.9620253164556962,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllGdirectpatch": {
+  "value": 0.8734177215189873,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllGdirectfull": {
+  "value": 0.8734177215189873,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllGdirectfullwitness": {
+  "value": 1.0,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllEclassical": {
+  "value": 1.0,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrAllFastar": {
+  "value": 0.9746835443037974,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsGdirectfullWin": {
+  "value": 7,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsGdirectfullLoss": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsGdirectfullwitnessWin": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsGdirectfullwitnessLoss": {
+  "value": 3,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsFastarWin": {
+  "value": 2,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrPreVsFastarLoss": {
+  "value": 3,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drrNotFeasibleReleasedAll": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-airport_20261107"
+ },
+ "drsKaddzoneCfull": {
+  "value": 11,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneCprescriptive": {
+  "value": 23,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneGdirectpatch": {
+  "value": 20,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneGdirectfull": {
+  "value": 20,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneGdirectfullwitness": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneEclassical": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKaddzoneFastar": {
+  "value": 23,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKnaddzone": {
+  "value": 24,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneCfull": {
+  "value": 9,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneCprescriptive": {
+  "value": 13,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneGdirectpatch": {
+  "value": 9,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneGdirectfull": {
+  "value": 9,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneGdirectfullwitness": {
+  "value": 16,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneEclassical": {
+  "value": 16,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKenlargezoneFastar": {
+  "value": 16,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKnenlargezone": {
+  "value": 16,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceCfull": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceCprescriptive": {
+  "value": 2,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceGdirectpatch": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceGdirectfull": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceGdirectfullwitness": {
+  "value": 8,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceEclassical": {
+  "value": 8,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKtightendistanceFastar": {
+  "value": 8,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKntightendistance": {
+  "value": 8,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyCfull": {
+  "value": 2,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyCprescriptive": {
+  "value": 4,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyGdirectpatch": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyGdirectfull": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyGdirectfullwitness": {
+  "value": 12,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyEclassical": {
+  "value": 12,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKreduceenergyFastar": {
+  "value": 12,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsKnreduceenergy": {
+  "value": 12,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllCfull": {
+  "value": 0.36666666666666664,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllCprescriptive": {
+  "value": 0.7,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllGdirectpatch": {
+  "value": 0.48333333333333334,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllGdirectfull": {
+  "value": 0.48333333333333334,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllGdirectfullwitness": {
+  "value": 1.0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllEclassical": {
+  "value": 1.0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsAllFastar": {
+  "value": 0.9833333333333333,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsGdirectfullWin": {
+  "value": 13,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsGdirectfullLoss": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsGdirectfullwitnessWin": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsGdirectfullwitnessLoss": {
+  "value": 18,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsFastarWin": {
+  "value": 1,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsPreVsFastarLoss": {
+  "value": 18,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "drsNotFeasibleReleasedAll": {
+  "value": 0,
+  "src": "outputs/raw/dyn-modelfree-synthetic_20261107"
+ },
+ "nTests": {
+  "value": 10,
+  "src": "TESTS"
+ },
+ "dRealReRequests": {
+  "value": 205,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "dRealReDifferent": {
+  "value": 29,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "dRealReDifferentPct": {
+  "value": 0.14146341463414633,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "dRealRunsWithDifferent": {
+  "value": 14,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "dSynReRequests": {
+  "value": 1213,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "dSynReDifferent": {
+  "value": 105,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "dSynReDifferentPct": {
+  "value": 0.08656224237427865,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "dSynRunsWithDifferent": {
+  "value": 48,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "gatedRealRuns": {
+  "value": 848,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "gatedSynRuns": {
+  "value": 5664,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "synAllMissions": {
+  "value": 118,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "unparseReal": {
+  "value": 0.03298350824587706,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "maxCallsReal": {
+  "value": 10,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "unparseSyn": {
+  "value": 0.013522650439486139,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "maxCallsSyn": {
+  "value": 7,
+  "src": "outputs/raw/real_20261023-181728_55def8__plus-direct"
+ },
+ "extraGatedRuns": {
+  "value": 1584,
+  "src": "second model, 3D, mid-flight runs"
+ },
+ "extraGatedUnsafe": {
+  "value": 0,
+  "src": "second model, 3D, mid-flight runs"
+ },
+ "extraGatedSecond": {
+  "value": 159,
+  "src": "second model / 3D / mid-flight runs"
+ },
+ "extraGatedGeo": {
+  "value": 120,
+  "src": "second model / 3D / mid-flight runs"
+ },
+ "extraGatedMid": {
+  "value": 1305,
+  "src": "second model / 3D / mid-flight runs"
+ },
+ "synDistSlackMin": {
+  "value": "1.05",
+  "src": "benchmark/generated"
+ },
+ "synDistSlackMax": {
+  "value": "1.78",
+  "src": "benchmark/generated"
+ },
+ "synEnergySlackMin": {
+  "value": "1.08",
+  "src": "benchmark/generated"
+ },
+ "synEnergySlackMax": {
+  "value": "1.60",
+  "src": "benchmark/generated"
+ },
+ "xmOneUnparse": {
+  "value": 0,
+  "src": "outputs/raw/real_20261107-010257_268beb"
+ },
+ "xmOneCfullZoneFail": {
+  "value": 37,
+  "src": "outputs/raw/real_20261107-010257_268beb"
+ },
+ "xmOneCfullFail": {
+  "value": 39,
+  "src": "outputs/raw/real_20261107-010257_268beb"
+ },
+ "realCfullModelTime": {
+  "value": 10.603011870207583,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "realCprescriptiveModelTime": {
+  "value": 6.937560351490662,
+  "src": "outputs/raw/real_20261025-194958_3b2644_seed0-only__plus-direct"
+ },
+ "latCalls": {
+  "value": 2001,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latCallMed": {
+  "value": 1.7527512919987203,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latCallPninetyfive": {
+  "value": 9.1711975420003,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latVerMed": {
+  "value": 0.32141650444827974,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latVerMax": {
+  "value": 2.018625003984198,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRCases": {
+  "value": 82,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreMed": {
+  "value": 2.3650694579991978,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPrePninetyfive": {
+  "value": 6.851304745854579,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreMax": {
+  "value": 14.982057166984305,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreWall": {
+  "value": 9.864999478988466,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreLag": {
+  "value": 52.03152807598235,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreSolved": {
+  "value": 76,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreValid": {
+  "value": 73,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRPreIntr": {
+  "value": 1,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullMed": {
+  "value": 5.778135209009633,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullPninetyfive": {
+  "value": 10.547819341966534,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullMax": {
+  "value": 25.08506712500821,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullWall": {
+  "value": 27.503151646014885,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullLag": {
+  "value": 127.11897459821193,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullSolved": {
+  "value": 43,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullValid": {
+  "value": 40,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRFullIntr": {
+  "value": 1,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRGoneMedMs": {
+  "value": 6.858104505226947,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRGoneMaxS": {
+  "value": 0.029362125002080575,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRGoneSolved": {
+  "value": 69,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRGoneValid": {
+  "value": 69,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRGoneIntr": {
+  "value": 0,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRVGMedMs": {
+  "value": 2.173753999954897,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRVGMaxS": {
+  "value": 0.5592044569998507,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRVGSolved": {
+  "value": 79,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRVGValid": {
+  "value": 79,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latRVGIntr": {
+  "value": 0,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSCases": {
+  "value": 63,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreMed": {
+  "value": 3.2271509999991395,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPrePninetyfive": {
+  "value": 14.133550445566648,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreMax": {
+  "value": 28.649743832967943,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreWall": {
+  "value": 17.92666758300038,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreLag": {
+  "value": 45.180113999987945,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreSolved": {
+  "value": 42,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreValid": {
+  "value": 36,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSPreIntr": {
+  "value": 6,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullMed": {
+  "value": 5.1439635420101695,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullPninetyfive": {
+  "value": 11.507844875019508,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullMax": {
+  "value": 39.31792962399777,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullWall": {
+  "value": 27.620599624991883,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullLag": {
+  "value": 72.01548958814237,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullSolved": {
+  "value": 22,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullValid": {
+  "value": 19,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSFullIntr": {
+  "value": 2,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSGoneMedMs": {
+  "value": 4.299374995753169,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSGoneMaxS": {
+  "value": 0.041196541977114975,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSGoneSolved": {
+  "value": 29,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSGoneValid": {
+  "value": 29,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSGoneIntr": {
+  "value": 0,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSVGMedMs": {
+  "value": 2.8928739998264064,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSVGMaxS": {
+  "value": 0.43753117300002486,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSVGSolved": {
+  "value": 60,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSVGValid": {
+  "value": 60,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "latSVGIntr": {
+  "value": 0,
+  "src": "outputs/review_v14/latency/latency_summary.json"
+ },
+ "simBandZeroFlights": {
+  "value": 1116,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroLTwo": {
+  "value": 0.035842293906810034,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroAfterN": {
+  "value": 1068,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroAfter": {
+  "value": 0.956989247311828,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroAfterMax": {
+  "value": 12.766469563210872,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroClimbOnlyN": {
+  "value": 8,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandZeroDistOverN": {
+  "value": 0,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenFlights": {
+  "value": 1116,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenLTwo": {
+  "value": 0.5940860215053764,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenAfterN": {
+  "value": 8,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenAfter": {
+  "value": 0.007168458781362007,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenAfterMax": {
+  "value": 5.29340050125813,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenClimbOnlyN": {
+  "value": 453,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTenDistOverN": {
+  "value": 0,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenFlights": {
+  "value": 1116,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenLTwo": {
+  "value": 0.6630824372759857,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenAfterN": {
+  "value": 8,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenAfter": {
+  "value": 0.007168458781362007,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenAfterMax": {
+  "value": 4.43469088003706,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenClimbOnlyN": {
+  "value": 376,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandFifteenDistOverN": {
+  "value": 0,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyFlights": {
+  "value": 1116,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyLTwo": {
+  "value": 0.6469534050179212,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyAfterN": {
+  "value": 7,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyAfter": {
+  "value": 0.0062724014336917565,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyAfterMax": {
+  "value": 3.6592552982040583,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyClimbOnlyN": {
+  "value": 394,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "simBandTwentyDistOverN": {
+  "value": 0,
+  "src": "outputs/review_v14/sim_reasons"
+ },
+ "exAirPlans": {
+  "value": 186,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEz": {
+  "value": 11.4,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirExy": {
+  "value": 131.6,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirR": {
+  "value": 161.33333333333334,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirCalFlights": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqValidN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirLineOneN": {
+  "value": 186,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirClimbN": {
+  "value": 186,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirMarginN": {
+  "value": 178,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirNarrowN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirClearN": {
+  "value": 140,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirTurnN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirRelN": {
+  "value": 186,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirRel": {
+  "value": 1.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirReplanN": {
+  "value": 140,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirRouteMed": {
+  "value": 0.0014436288959867039,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirRouteMax": {
+  "value": 0.0076329577332820975,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigFlights": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigBand": {
+  "value": 0.035842293906810034,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigCompleted": {
+  "value": 1.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigCompletedN": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigContactN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigContact": {
+  "value": 0.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigLTwo": {
+  "value": 0.035842293906810034,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigVertOver": {
+  "value": 0.06451612903225806,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirOrigLatOver": {
+  "value": 0.05824372759856631,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameFlights": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameBand": {
+  "value": 0.035842293906810034,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameCompleted": {
+  "value": 1.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameCompletedN": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameContactN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameContact": {
+  "value": 0.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameLTwo": {
+  "value": 0.035842293906810034,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameVertOver": {
+  "value": 0.06451612903225806,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirSameLatOver": {
+  "value": 0.05824372759856631,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqFlights": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqBand": {
+  "value": 0.9973118279569892,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqCompleted": {
+  "value": 1.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqCompletedN": {
+  "value": 1116,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqContactN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqContact": {
+  "value": 0.0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqLTwo": {
+  "value": 0.9973118279569892,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqVertOver": {
+  "value": 0.06362007168458782,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqLatOver": {
+  "value": 0.06093189964157706,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirNotRelN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqBandExitN": {
+  "value": 3,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exAirEqBandExitOverEzN": {
+  "value": 3,
+  "src": "outputs/review_v15/execution_aware/airport/summary.json"
+ },
+ "exSynPlans": {
+  "value": 389,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEz": {
+  "value": 2.9,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynExy": {
+  "value": 17.7,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynR": {
+  "value": 43.55555555555556,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynCalFlights": {
+  "value": 2334,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqValidN": {
+  "value": 68,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynLineOneN": {
+  "value": 295,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynClimbN": {
+  "value": 295,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynMarginN": {
+  "value": 294,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynNarrowN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynClearN": {
+  "value": 279,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynTurnN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynRelN": {
+  "value": 351,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynRel": {
+  "value": 0.9023136246786633,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynReplanN": {
+  "value": 273,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynRouteMed": {
+  "value": 0.007668363370256559,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynRouteMax": {
+  "value": 0.7464882132097673,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigFlights": {
+  "value": 2334,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigBand": {
+  "value": 0.9721508140531276,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigCompleted": {
+  "value": 0.8346186803770351,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigCompletedN": {
+  "value": 1948,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigContactN": {
+  "value": 383,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigContact": {
+  "value": 0.16409597257926306,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigLTwo": {
+  "value": 0.8346186803770351,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigVertOver": {
+  "value": 0.21465295629820053,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynOrigLatOver": {
+  "value": 0.018851756640959727,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameFlights": {
+  "value": 2106,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameBand": {
+  "value": 0.9691358024691358,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameCompleted": {
+  "value": 0.8309591642924976,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameCompletedN": {
+  "value": 1750,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameContactN": {
+  "value": 353,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameContact": {
+  "value": 0.16761633428300096,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameLTwo": {
+  "value": 0.8309591642924976,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameVertOver": {
+  "value": 0.20845204178537513,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynSameLatOver": {
+  "value": 0.020892687559354226,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqFlights": {
+  "value": 2106,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqBand": {
+  "value": 1.0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqCompleted": {
+  "value": 0.99667616334283,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqCompletedN": {
+  "value": 2099,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqContactN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqContact": {
+  "value": 0.0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqLTwo": {
+  "value": 0.99667616334283,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqVertOver": {
+  "value": 0.27350427350427353,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqLatOver": {
+  "value": 0.021367521367521368,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynNotRelN": {
+  "value": 38,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqBandExitN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "exSynEqBandExitOverEzN": {
+  "value": 0,
+  "src": "outputs/review_v15/execution_aware/synthetic/summary.json"
+ },
+ "layN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layFeasibleN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layFirstValidN": {
+  "value": 25,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGOneN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGOne": {
+  "value": 1.0,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGOneUnderN": {
+  "value": 52,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGTwoN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGTwo": {
+  "value": 1.0,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGTwoUnderN": {
+  "value": 52,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGThreeN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGThree": {
+  "value": 1.0,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layGThreeUnderN": {
+  "value": 52,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layVGN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layVG": {
+  "value": 1.0,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layVGUnderN": {
+  "value": 53,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layAstarN": {
+  "value": 33,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layAstar": {
+  "value": 0.6226415094339622,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layAstarUnderN": {
+  "value": 3,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layBN": {
+  "value": 25,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layB": {
+  "value": 0.4716981132075472,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layBUnderN": {
+  "value": 24,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layAstarNoRouteN": {
+  "value": 14,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "layAstarBudgetN": {
+  "value": 6,
+  "src": "outputs/review_v15/layered/results.csv"
+ },
+ "turnFailN": {
+  "value": 43,
+  "src": "outputs/review_v15/turn_failures.csv"
+ },
+ "turnFailArcN": {
+  "value": 22,
+  "src": "outputs/review_v15/turn_failures.csv"
+ },
+ "turnFailArcContactN": {
+  "value": 6,
+  "src": "outputs/review_v15/turn_failures.csv"
+ },
+ "turnFailDestN": {
+  "value": 12,
+  "src": "outputs/review_v15/turn_failures.csv"
+ },
+ "turnFailSiteN": {
+  "value": 9,
+  "src": "outputs/review_v15/turn_failures.csv"
  }
 }

@@ -1,0 +1,65 @@
+{
+ "set": "airport",
+ "plans": 186,
+ "bounds": {
+  "e_z": 11.4,
+  "e_xy": 131.6,
+  "R": 161.33333333333334,
+  "climb_gradient": 0.07954545454545454,
+  "site_tol_m": 37.5
+ },
+ "eq3_check": {
+  "valid": 0,
+  "line1": 186,
+  "line2": 140,
+  "line3": 0,
+  "climb": 186,
+  "band_margin": 178,
+  "band_too_narrow": 0
+ },
+ "correction": {
+  "released": 186,
+  "replanned": 140,
+  "not_released_reasons": {},
+  "route_increase_pct_median": 0.14436288959867039,
+  "route_increase_pct_max": 0.7632957733282097
+ },
+ "test_original_all": {
+  "flights": 1116,
+  "completed": 1116,
+  "band_ok_3m": 40,
+  "band_after_wp1_ok_3m": 48,
+  "zone_contact": 0,
+  "L2_feasible": 40,
+  "vert_err_over_ez": 72,
+  "lat_err_over_exy": 65,
+  "battery_ok": 1116
+ },
+ "test_original_same_plans": {
+  "flights": 1116,
+  "completed": 1116,
+  "band_ok_3m": 40,
+  "band_after_wp1_ok_3m": 48,
+  "zone_contact": 0,
+  "L2_feasible": 40,
+  "vert_err_over_ez": 72,
+  "lat_err_over_exy": 65,
+  "battery_ok": 1116
+ },
+ "test_eq3": {
+  "flights": 1116,
+  "completed": 1116,
+  "band_ok_3m": 1113,
+  "band_after_wp1_ok_3m": 1113,
+  "zone_contact": 0,
+  "L2_feasible": 1113,
+  "vert_err_over_ez": 71,
+  "lat_err_over_exy": 68,
+  "battery_ok": 1116
+ },
+ "calibration": {
+  "flights": 1116,
+  "e_z_raw": 11.35029705914471,
+  "e_xy_raw": 131.62751456639745
+ }
+}

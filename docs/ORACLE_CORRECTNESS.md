@@ -1,4 +1,4 @@
-# Feasibility oracle: supported problem class and correctness argument (v10)
+# Feasibility oracle: supported problem class and correctness argument
 
 Code: `src/benchmark/feasibility.py`. Empirical validation: `python scripts/oracle_validation.py` (418 missions in the last run: 118 stored + 300 random stress missions with random
 altitude/ordering/distance/energy/zone/terrain combinations, families randomly switched off, proxy and physical energy). Result: 0 soundness violations (S1, S2, S3), UNKNOWN rate 11.7 %.
@@ -36,7 +36,7 @@ over v) plus m g Δh⁺/η for climb (independent of speed in the model), avioni
 ## 3. What is *not* guaranteed (and how it is reported)
 * **Completeness.** UNKNOWN means "no witness and no proof"; it is not "infeasible". Measured: 11.7 % UNKNOWN on the stress set; for a sample of those an independent solver finds solutions, i.e. the
   oracle is incomplete there. Reasons: constant-altitude or terrain-following witness only; fixed visiting order for the witness; polygon inflation by vertex push-out (heuristic for concave zones).
-* **Optimality / approximation error of circles.** Witness: circumscribed 12-gon, wrapped length overestimates by ≤ tan(π/12)/(π/12) − 1 = 2.35 % (v12 correction: earlier versions said 1.15 %, the value for a 17-gon). Lower bound: inscribed 24-gon, underestimates by ≤ 1 − sin(π/24)/(π/24) = 0.29 %.
+* **Optimality / approximation error of circles.** Witness: circumscribed 12-gon, wrapped length overestimates by ≤ tan(π/12)/(π/12) − 1 = 2.35 % (earlier versions said 1.15 %, the value for a 17-gon). Lower bound: inscribed 24-gon, underestimates by ≤ 1 − sin(π/24)/(π/24) = 0.29 %.
   `assess(M, certify=True)` returns the certified bracket `route_bracket = (LB, UB)` of the true shortest chain length. Measured on the stress set: median relative gap 0.74 %; the maximum (86 %) occurs when zones that can be
   overflown, or non-convex zones, are excluded from the lower bound (the bracket is then valid but loose).
 * **Numerics.** float64 + absolute tolerance 1e-9 (conservative: a grazing contact counts as intersecting). `src/utils/exact_geometry.py` decides the same predicates in exact rational arithmetic; the float verifier never

@@ -159,7 +159,7 @@ def run_experiment(default_cfg_path: str, exp_cfg_path: str, provider: str | Non
     with open(os.path.join(out_dir, "manifest.json"), "w") as f:
         json.dump(manifest, f, indent=1)
     progress(f"checking feasibility of {len(scen)} missions with the oracle (no model calls; terrain missions take up to a minute each) ...")
-    from src.benchmark.oracle_cache import assess_cached       # v12: verdicts cached on disk (re-verified on load)
+    from src.benchmark.oracle_cache import assess_cached       # verdicts cached on disk (re-verified on load)
     feas_cache = {s["scenario_id"]: assess_cached(Mission.from_dict(s["mission"])) for s in scen}
     calls_used, stop_reason, t_start = 0, None, time.time()
     stop_struct = None
@@ -208,7 +208,7 @@ def run_experiment(default_cfg_path: str, exp_cfg_path: str, provider: str | Non
     except KeyboardInterrupt:
         stop_reason = "interrupted by user (Ctrl-C)"
     manifest["temperature_audit"] = temperature_audit(out_path)
-    manifest["stop"] = stop_struct or stop_info(None, stop_reason)     # v12: structured (kind = none | budget | interrupted | daily_quota | rate_limit | auth | bad_request | provider_error)
+    manifest["stop"] = stop_struct or stop_info(None, stop_reason)     # structured (kind = none | budget | interrupted | daily_quota | rate_limit | auth | bad_request | provider_error)
     manifest.update(stopped_reason=stop_reason, stopped_early_by_call_budget=bool(stop_reason and "budget" in stop_reason),
                     api_calls_this_session=calls_used, n_runs=n, finished=time.strftime("%Y-%m-%dT%H:%M:%S%z"))
     with open(os.path.join(out_dir, "manifest.json"), "w") as f:

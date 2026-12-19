@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yaml
 
 
-from src.utils.dotenv import load_dotenv   # v12: shared, BOM/quote tolerant
+from src.utils.dotenv import load_dotenv   # shared loader, tolerant of a BOM and quotes
 
 
 load_dotenv()

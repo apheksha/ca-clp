@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Execution-aware clearance study (v12, no model calls).
+"""Execution-aware clearance study (no model calls).
 
 Shortest-path witnesses hug zone boundaries (clearance 0.5 map units = 10 m at 20 m/unit on the synthetic map), and a flown vehicle cuts corners and drifts. This script
 re-plans every feasible mission with the visibility-graph planner at larger clearances, optionally lifts altitudes into the band by a margin, RE-VERIFIES the plan against the

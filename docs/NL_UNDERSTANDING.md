@@ -1,4 +1,4 @@
-# Natural-language understanding (v10)
+# Natural-language understanding
 
 * Collection: `data/human_missions/missions.yaml` — 22 instructions + a fictional map (sites, zones). **Provenance: written by the development team, not collected from operators.** The file format is documented in its header;
   add real operator instructions in the same format and run `python scripts/nl_eval.py --missions yourfile.yaml`.

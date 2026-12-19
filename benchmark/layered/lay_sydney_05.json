@@ -1,0 +1,744 @@
+{
+ "scenario_id": "lay_sydney_05",
+ "difficulty": "real_hard",
+ "mission": {
+  "mission_id": "lay_sydney_05",
+  "description": "The drone leaves its base at (-4614, 18527) and has to end up at (-22571, 4558). On the way it must stop at A (Long Reef Helipad) at (14797, 17878), B (Royal North Shore Hospital Helipad) at (3878, 8760), C (Westmead - Children's Hospital Helipad) at (-14429, 10859), D (Wanda Beach Helipad) at (1246, -15622); visit A before B; visit B before C; visit C before D. Keep it no lower than 40 m and no higher than 80 m. The restricted areas and obstacles (Z1 [Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m], Z2 [Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m]) are off limits, and that includes cutting across a corner of one on the way between two stops. The whole trip may not be longer than 125457 meters. The battery only allows 131448 energy units, where energy = route length + 30 x total climb (so low altitudes save battery). (START is Sydney Adventist Hospital Helipad; DEST is Fairfield Hospital Helipad.) Coordinates are meters east/north of the region center.",
+  "start": [
+   -4614.1,
+   18526.7
+  ],
+  "destination": [
+   -22570.6,
+   4557.7
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 14797.4,
+    "y": 17877.9
+   },
+   {
+    "id": "B",
+    "x": 3878.4,
+    "y": 8759.5
+   },
+   {
+    "id": "C",
+    "x": -14428.8,
+    "y": 10859.4
+   },
+   {
+    "id": "D",
+    "x": 1246.0,
+    "y": -15621.5
+   }
+  ],
+  "min_altitude": 40.0,
+  "max_altitude": 80.0,
+  "max_distance": 125457.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6681.2,
+      -5125.9
+     ],
+     [
+      6262.8,
+      -2536.8
+     ],
+     [
+      3792.1,
+      -848.6
+     ],
+     [
+      1012.3,
+      -1215.5
+     ],
+     [
+      -951.9,
+      -2683.7
+     ],
+     [
+      -1717.2,
+      -5125.9
+     ],
+     [
+      -1045.7,
+      -7552.8
+     ],
+     [
+      1087.0,
+      -9124.4
+     ],
+     [
+      3880.9,
+      -9539.6
+     ],
+     [
+      5826.4,
+      -7820.8
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6261.5,
+      -5125.9
+     ],
+     [
+      12333.5,
+      -5125.9
+     ],
+     [
+      11192.7,
+      -1522.0
+     ],
+     [
+      8972.6,
+      1354.6
+     ],
+     [
+      5157.5,
+      -2460.5
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5157.5,
+      -2460.5
+     ],
+     [
+      9425.1,
+      1807.1
+     ],
+     [
+      6089.5,
+      3559.0
+     ],
+     [
+      2492.1,
+      4623.4
+     ],
+     [
+      2492.1,
+      -1356.5
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2492.1,
+      -1356.5
+     ],
+     [
+      2492.1,
+      3985.7
+     ],
+     [
+      -1015.2,
+      3341.5
+     ],
+     [
+      -4416.7,
+      1782.9
+     ],
+     [
+      -173.3,
+      -2460.5
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -173.3,
+      -2460.5
+     ],
+     [
+      -4462.4,
+      1828.6
+     ],
+     [
+      -6419.6,
+      -1434.5
+     ],
+     [
+      -7071.0,
+      -5125.9
+     ],
+     [
+      -1277.3,
+      -5125.9
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1277.3,
+      -5125.9
+     ],
+     [
+      -7020.1,
+      -5125.9
+     ],
+     [
+      -6284.9,
+      -8761.5
+     ],
+     [
+      -4391.1,
+      -12009.1
+     ],
+     [
+      -173.3,
+      -7791.3
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -173.3,
+      -7791.3
+     ],
+     [
+      -4507.8,
+      -12125.8
+     ],
+     [
+      -1011.8,
+      -13585.0
+     ],
+     [
+      2492.1,
+      -14991.6
+     ],
+     [
+      2492.1,
+      -8895.3
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2492.1,
+      -8895.3
+     ],
+     [
+      2492.1,
+      -14470.8
+     ],
+     [
+      6152.1,
+      -13961.9
+     ],
+     [
+      9211.3,
+      -11845.1
+     ],
+     [
+      5157.5,
+      -7791.3
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      5157.5,
+      -7791.3
+     ],
+     [
+      9059.3,
+      -11693.1
+     ],
+     [
+      11543.4,
+      -8875.1
+     ],
+     [
+      11822.5,
+      -5125.9
+     ],
+     [
+      6261.5,
+      -5125.9
+     ]
+    ],
+    "description": "Sydney Kingsford Smith International Airport (YSSY, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12011.6,
+      -2626.2
+     ],
+     [
+      -12412.3,
+      -974.0
+     ],
+     [
+      -13873.2,
+      110.2
+     ],
+     [
+      -15494.0,
+      -191.4
+     ],
+     [
+      -16760.6,
+      -1005.9
+     ],
+     [
+      -17370.5,
+      -2626.2
+     ],
+     [
+      -17109.8,
+      -4144.5
+     ],
+     [
+      -15515.1,
+      -5400.8
+     ],
+     [
+      -13812.2,
+      -5141.8
+     ],
+     [
+      -12448.1,
+      -4133.5
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12337.9,
+      -2626.2
+     ],
+     [
+      -8826.6,
+      -2626.2
+     ],
+     [
+      -8976.2,
+      -257.9
+     ],
+     [
+      -10385.7,
+      1681.9
+     ],
+     [
+      -13027.9,
+      -960.3
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13027.9,
+      -960.3
+     ],
+     [
+      -10657.0,
+      1410.6
+     ],
+     [
+      -12306.9,
+      3136.3
+     ],
+     [
+      -14693.8,
+      3433.0
+     ],
+     [
+      -14693.8,
+      -270.3
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14693.8,
+      -270.3
+     ],
+     [
+      -14693.8,
+      3552.0
+     ],
+     [
+      -17075.6,
+      3124.0
+     ],
+     [
+      -18910.1,
+      1590.1
+     ],
+     [
+      -16359.7,
+      -960.3
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16359.7,
+      -960.3
+     ],
+     [
+      -18683.4,
+      1363.4
+     ],
+     [
+      -19976.5,
+      -438.0
+     ],
+     [
+      -20530.2,
+      -2626.2
+     ],
+     [
+      -17049.7,
+      -2626.2
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17049.7,
+      -2626.2
+     ],
+     [
+      -20467.6,
+      -2626.2
+     ],
+     [
+      -20100.8,
+      -4865.9
+     ],
+     [
+      -19019.7,
+      -6952.1
+     ],
+     [
+      -16359.7,
+      -4292.1
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16359.7,
+      -4292.1
+     ],
+     [
+      -18698.0,
+      -6630.4
+     ],
+     [
+      -16964.5,
+      -8108.0
+     ],
+     [
+      -14693.8,
+      -8649.4
+     ],
+     [
+      -14693.8,
+      -4982.1
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14693.8,
+      -4982.1
+     ],
+     [
+      -14693.8,
+      -8552.8
+     ],
+     [
+      -12365.5,
+      -8247.2
+     ],
+     [
+      -10349.3,
+      -6970.7
+     ],
+     [
+      -13027.9,
+      -4292.1
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13027.9,
+      -4292.1
+     ],
+     [
+      -10451.2,
+      -6868.8
+     ],
+     [
+      -9341.9,
+      -4843.0
+     ],
+     [
+      -8870.7,
+      -2626.2
+     ],
+     [
+      -12337.9,
+      -2626.2
+     ]
+    ],
+    "description": "Sydney Bankstown Airport (YSBK, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "D"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": 131448.0,
+  "energy_k_v": 30.0,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_sydney_05",
+  "region": "sydney",
+  "region_center": [
+   -33.9,
+   151.15
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 2,
+  "zone_density": 0.0989,
+  "distance_slack": 1.08,
+  "altitude_band_width": 40.0,
+  "n_required": 4,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 114501.602523,
+  "lower_bound": 114063.5,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": 1.12,
+  "nl_style": "narrative",
+  "site_names": {
+   "A": "Long Reef Helipad",
+   "B": "Royal North Shore Hospital Helipad",
+   "C": "Westmead - Children's Hospital Helipad",
+   "D": "Wanda Beach Helipad",
+   "START": "Sydney Adventist Hospital Helipad",
+   "DEST": "Fairfield Hospital Helipad"
+  },
+  "n_blocked_legs": 2,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

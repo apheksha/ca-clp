@@ -1,4 +1,4 @@
-"""LLM AS THE LANGUAGE INTERFACE (v12): free-text mission -> structured specification -> classical planner -> verifier against the TRUE mission.
+"""LLM AS THE LANGUAGE INTERFACE: free-text mission -> structured specification -> classical planner -> verifier against the TRUE mission.
 
 Motivation (review, point D): with the structured specification in the prompt, a visibility-graph planner already solves every feasible mission, so the open
 question is whether a language model can supply that specification from the operator's text. This module measures exactly that, with one model call per mission:

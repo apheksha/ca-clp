@@ -1,0 +1,1976 @@
+{
+ "scenario_id": "lay_los_angeles_02",
+ "difficulty": "real_hard",
+ "mission": {
+  "mission_id": "lay_los_angeles_02",
+  "description": "The drone leaves its base at (3906, 17093) and has to end up at (-10817, 6785). On the way it must stop at A (Mesa Heliport) at (11892, 22762), B (Los Angeles Unified School District Headquarters Helipad) at (3903, 6281), C (Garland Center Heliport) at (3176, 5668), D (Harbor/UCLA Medical Center Heliport) at (682.2, -18992); visit A before B; visit B before C; visit C before D. Keep it no lower than 40 m and no higher than 80 m. The restricted areas and obstacles (Z1 [Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m], Z2 [Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m], Z3 [Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m], Z4 [Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m], Z5 [Long Beach International Airport (KLGB, large_airport) protection radius 8000 m], Z6 [Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m]) are off limits, and that includes cutting across a corner of one on the way between two stops. The whole trip may not be longer than 91452 meters. The battery only allows 96183 energy units, where energy = route length + 30 x total climb (so low altitudes save battery). (START is 520 North Central Avenue Heliport; DEST is Century City Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   3905.9,
+   17092.9
+  ],
+  "destination": [
+   -10817.3,
+   6784.6
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": 11892.0,
+    "y": 22761.6
+   },
+   {
+    "id": "B",
+    "x": 3903.1,
+    "y": 6281.4
+   },
+   {
+    "id": "C",
+    "x": 3176.5,
+    "y": 5667.8
+   },
+   {
+    "id": "D",
+    "x": 682.2,
+    "y": -18992.1
+   }
+  ],
+  "min_altitude": 40.0,
+  "max_altitude": 80.0,
+  "max_distance": 91452.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -337.5,
+      -8584.5
+     ],
+     [
+      -820.9,
+      -7010.4
+     ],
+     [
+      -2315.0,
+      -6026.2
+     ],
+     [
+      -4094.4,
+      -5905.1
+     ],
+     [
+      -5527.5,
+      -6907.3
+     ],
+     [
+      -6202.8,
+      -8584.5
+     ],
+     [
+      -5614.4,
+      -10228.1
+     ],
+     [
+      -4140.3,
+      -11242.1
+     ],
+     [
+      -2359.3,
+      -11043.4
+     ],
+     [
+      -1056.7,
+      -10317.3
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -870.5,
+      -8584.5
+     ],
+     [
+      2565.2,
+      -8584.5
+     ],
+     [
+      2025.1,
+      -6409.3
+     ],
+     [
+      1154.9,
+      -4203.2
+     ],
+     [
+      -1560.5,
+      -6918.6
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1560.5,
+      -6918.6
+     ],
+     [
+      913.7,
+      -4444.4
+     ],
+     [
+      -836.8,
+      -2815.6
+     ],
+     [
+      -3226.4,
+      -2940.5
+     ],
+     [
+      -3226.4,
+      -6228.6
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -3226.4,
+      -6228.6
+     ],
+     [
+      -3226.4,
+      -2584.6
+     ],
+     [
+      -5416.6,
+      -3296.8
+     ],
+     [
+      -7512.5,
+      -4298.4
+     ],
+     [
+      -4892.3,
+      -6918.6
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -4892.3,
+      -6918.6
+     ],
+     [
+      -7205.9,
+      -4605.0
+     ],
+     [
+      -8751.7,
+      -6295.9
+     ],
+     [
+      -9249.4,
+      -8584.5
+     ],
+     [
+      -5582.3,
+      -8584.5
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5582.3,
+      -8584.5
+     ],
+     [
+      -9384.9,
+      -8584.5
+     ],
+     [
+      -8707.5,
+      -10854.8
+     ],
+     [
+      -7450.5,
+      -12808.6
+     ],
+     [
+      -4892.3,
+      -10250.4
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -4892.3,
+      -10250.4
+     ],
+     [
+      -7313.3,
+      -12671.4
+     ],
+     [
+      -5554.4,
+      -14204.8
+     ],
+     [
+      -3226.4,
+      -14280.4
+     ],
+     [
+      -3226.4,
+      -10940.4
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -3226.4,
+      -10940.4
+     ],
+     [
+      -3226.4,
+      -14468.9
+     ],
+     [
+      -909.4,
+      -14178.2
+     ],
+     [
+      856.5,
+      -12667.4
+     ],
+     [
+      -1560.5,
+      -10250.4
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1560.5,
+      -10250.4
+     ],
+     [
+      897.7,
+      -12708.6
+     ],
+     [
+      2092.0,
+      -10787.5
+     ],
+     [
+      2688.9,
+      -8584.5
+     ],
+     [
+      -870.5,
+      -8584.5
+     ]
+    ],
+    "description": "Jack Northrop Field Hawthorne Municipal Airport (KHHR, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5689.6,
+      -6393.6
+     ],
+     [
+      -6241.2,
+      -3827.3
+     ],
+     [
+      -8576.2,
+      -1968.4
+     ],
+     [
+      -11306.0,
+      -2434.2
+     ],
+     [
+      -13295.3,
+      -3767.3
+     ],
+     [
+      -14246.9,
+      -6393.6
+     ],
+     [
+      -13797.5,
+      -8842.3
+     ],
+     [
+      -11347.1,
+      -10885.4
+     ],
+     [
+      -8578.2,
+      -10887.1
+     ],
+     [
+      -6433.4,
+      -9039.7
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -6186.3,
+      -6393.6
+     ],
+     [
+      -771.1,
+      -6393.6
+     ],
+     [
+      -1308.8,
+      -2811.9
+     ],
+     [
+      -3584.7,
+      -22.6
+     ],
+     [
+      -7290.3,
+      -3728.2
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7290.3,
+      -3728.2
+     ],
+     [
+      -3249.8,
+      312.3
+     ],
+     [
+      -6354.6,
+      2300.3
+     ],
+     [
+      -9955.7,
+      3408.1
+     ],
+     [
+      -9955.7,
+      -2624.2
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9955.7,
+      -2624.2
+     ],
+     [
+      -9955.7,
+      3427.3
+     ],
+     [
+      -13552.2,
+      2289.1
+     ],
+     [
+      -16999.4,
+      650.1
+     ],
+     [
+      -12621.1,
+      -3728.2
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12621.1,
+      -3728.2
+     ],
+     [
+      -16607.3,
+      258.0
+     ],
+     [
+      -18330.1,
+      -2924.8
+     ],
+     [
+      -19039.7,
+      -6393.6
+     ],
+     [
+      -13725.1,
+      -6393.6
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13725.1,
+      -6393.6
+     ],
+     [
+      -19171.9,
+      -6393.6
+     ],
+     [
+      -18970.9,
+      -10127.8
+     ],
+     [
+      -16420.1,
+      -12858.0
+     ],
+     [
+      -12621.1,
+      -9059.0
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12621.1,
+      -9059.0
+     ],
+     [
+      -16964.1,
+      -13402.0
+     ],
+     [
+      -13699.8,
+      -15432.7
+     ],
+     [
+      -9955.7,
+      -16342.3
+     ],
+     [
+      -9955.7,
+      -10163.0
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9955.7,
+      -10163.0
+     ],
+     [
+      -9955.7,
+      -15767.6
+     ],
+     [
+      -6384.3,
+      -15015.6
+     ],
+     [
+      -3099.5,
+      -13249.8
+     ],
+     [
+      -7290.3,
+      -9059.0
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7290.3,
+      -9059.0
+     ],
+     [
+      -3454.6,
+      -12894.7
+     ],
+     [
+      -725.0,
+      -10217.1
+     ],
+     [
+      -832.3,
+      -6393.6
+     ],
+     [
+      -6186.3,
+      -6393.6
+     ]
+    ],
+    "description": "Los Angeles International Airport (KLAX, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11035.5,
+      1756.9
+     ],
+     [
+      -11531.9,
+      3497.6
+     ],
+     [
+      -13029.8,
+      4427.2
+     ],
+     [
+      -14741.4,
+      4598.5
+     ],
+     [
+      -16316.4,
+      3417.8
+     ],
+     [
+      -16634.5,
+      1756.9
+     ],
+     [
+      -15986.9,
+      152.2
+     ],
+     [
+      -14839.9,
+      -973.7
+     ],
+     [
+      -13004.5,
+      -899.8
+     ],
+     [
+      -11562.4,
+      10.6
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11563.7,
+      1756.9
+     ],
+     [
+      -8072.9,
+      1756.9
+     ],
+     [
+      -8698.5,
+      3919.6
+     ],
+     [
+      -9639.7,
+      6036.8
+     ],
+     [
+      -12253.7,
+      3422.8
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12253.7,
+      3422.8
+     ],
+     [
+      -9586.0,
+      6090.5
+     ],
+     [
+      -11530.7,
+      7524.2
+     ],
+     [
+      -13919.6,
+      7662.0
+     ],
+     [
+      -13919.6,
+      4112.8
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13919.6,
+      4112.8
+     ],
+     [
+      -13919.6,
+      7718.4
+     ],
+     [
+      -16233.9,
+      7344.1
+     ],
+     [
+      -17923.1,
+      5760.4
+     ],
+     [
+      -15585.5,
+      3422.8
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15585.5,
+      3422.8
+     ],
+     [
+      -18204.3,
+      6041.6
+     ],
+     [
+      -19624.8,
+      4120.1
+     ],
+     [
+      -19874.0,
+      1756.9
+     ],
+     [
+      -16275.5,
+      1756.9
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -16275.5,
+      1756.9
+     ],
+     [
+      -19631.4,
+      1756.9
+     ],
+     [
+      -19320.6,
+      -480.3
+     ],
+     [
+      -18106.1,
+      -2429.6
+     ],
+     [
+      -15585.5,
+      91.0
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15585.5,
+      91.0
+     ],
+     [
+      -18336.7,
+      -2660.2
+     ],
+     [
+      -16097.0,
+      -3499.9
+     ],
+     [
+      -13919.6,
+      -4490.6
+     ],
+     [
+      -13919.6,
+      -599.0
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -13919.6,
+      -599.0
+     ],
+     [
+      -13919.6,
+      -4146.8
+     ],
+     [
+      -11696.0,
+      -3611.4
+     ],
+     [
+      -9747.8,
+      -2414.9
+     ],
+     [
+      -12253.7,
+      91.0
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -12253.7,
+      91.0
+     ],
+     [
+      -9752.6,
+      -2410.1
+     ],
+     [
+      -8410.1,
+      -525.2
+     ],
+     [
+      -7960.7,
+      1756.9
+     ],
+     [
+      -11563.7,
+      1756.9
+     ]
+    ],
+    "description": "Santa Monica Municipal Airport (KSMO, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -956.8,
+      22554.1
+     ],
+     [
+      -1735.8,
+      25052.5
+     ],
+     [
+      -3990.1,
+      26701.5
+     ],
+     [
+      -6672.7,
+      26447.7
+     ],
+     [
+      -8816.1,
+      25140.6
+     ],
+     [
+      -10019.1,
+      22554.1
+     ],
+     [
+      -8785.1,
+      19929.0
+     ],
+     [
+      -6759.1,
+      18492.2
+     ],
+     [
+      -4081.0,
+      18564.5
+     ],
+     [
+      -1526.6,
+      20064.4
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z4S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -1581.9,
+      22554.1
+     ],
+     [
+      4260.1,
+      22554.1
+     ],
+     [
+      3755.0,
+      26326.0
+     ],
+     [
+      1471.4,
+      29376.8
+     ],
+     [
+      -2685.9,
+      25219.5
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -2685.9,
+      25219.5
+     ],
+     [
+      1577.7,
+      29483.1
+     ],
+     [
+      -1773.4,
+      31192.0
+     ],
+     [
+      -5351.3,
+      32122.2
+     ],
+     [
+      -5351.3,
+      26323.5
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5351.3,
+      26323.5
+     ],
+     [
+      -5351.3,
+      32354.1
+     ],
+     [
+      -8808.2,
+      30899.8
+     ],
+     [
+      -11876.1,
+      29078.9
+     ],
+     [
+      -8016.7,
+      25219.5
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8016.7,
+      25219.5
+     ],
+     [
+      -12275.7,
+      29478.5
+     ],
+     [
+      -13946.8,
+      26114.5
+     ],
+     [
+      -15309.5,
+      22554.1
+     ],
+     [
+      -9120.7,
+      22554.1
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9120.7,
+      22554.1
+     ],
+     [
+      -14592.8,
+      22554.1
+     ],
+     [
+      -13877.2,
+      19022.6
+     ],
+     [
+      -12309.6,
+      15595.8
+     ],
+     [
+      -8016.7,
+      19888.7
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -8016.7,
+      19888.7
+     ],
+     [
+      -11724.2,
+      16181.2
+     ],
+     [
+      -8957.9,
+      13847.1
+     ],
+     [
+      -5351.3,
+      12637.4
+     ],
+     [
+      -5351.3,
+      18784.7
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -5351.3,
+      18784.7
+     ],
+     [
+      -5351.3,
+      13029.8
+     ],
+     [
+      -1901.2,
+      14224.9
+     ],
+     [
+      1287.2,
+      15915.6
+     ],
+     [
+      -2685.9,
+      19888.7
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -2685.9,
+      19888.7
+     ],
+     [
+      1520.3,
+      15682.5
+     ],
+     [
+      3680.6,
+      18813.0
+     ],
+     [
+      4144.7,
+      22554.1
+     ],
+     [
+      -1581.9,
+      22554.1
+     ]
+    ],
+    "description": "Hollywood Burbank/Bob Hope Airport (KBUR, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      18281.5,
+      -20401.7
+     ],
+     [
+      17349.4,
+      -17897.2
+     ],
+     [
+      15163.4,
+      -16325.7
+     ],
+     [
+      12379.4,
+      -16238.0
+     ],
+     [
+      9960.6,
+      -17807.6
+     ],
+     [
+      9551.7,
+      -20401.7
+     ],
+     [
+      10338.2,
+      -23191.0
+     ],
+     [
+      12575.1,
+      -24844.7
+     ],
+     [
+      15245.0,
+      -24946.9
+     ],
+     [
+      17510.6,
+      -22839.1
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z5S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17607.2,
+      -20401.7
+     ],
+     [
+      23819.8,
+      -20401.7
+     ],
+     [
+      22740.0,
+      -16714.3
+     ],
+     [
+      20703.7,
+      -13535.8
+     ],
+     [
+      16503.2,
+      -17736.3
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      16503.2,
+      -17736.3
+     ],
+     [
+      20835.5,
+      -13404.0
+     ],
+     [
+      17570.7,
+      -11389.7
+     ],
+     [
+      13837.8,
+      -11151.3
+     ],
+     [
+      13837.8,
+      -16632.3
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      13837.8,
+      -16632.3
+     ],
+     [
+      13837.8,
+      -10403.9
+     ],
+     [
+      10136.8,
+      -11466.6
+     ],
+     [
+      7071.7,
+      -13635.6
+     ],
+     [
+      11172.4,
+      -17736.3
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11172.4,
+      -17736.3
+     ],
+     [
+      7034.3,
+      -13598.2
+     ],
+     [
+      5485.0,
+      -16941.9
+     ],
+     [
+      4609.0,
+      -20401.7
+     ],
+     [
+      10068.4,
+      -20401.7
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      10068.4,
+      -20401.7
+     ],
+     [
+      4096.6,
+      -20401.7
+     ],
+     [
+      5006.8,
+      -24059.6
+     ],
+     [
+      7191.4,
+      -27048.1
+     ],
+     [
+      11172.4,
+      -23067.1
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11172.4,
+      -23067.1
+     ],
+     [
+      7237.4,
+      -27002.1
+     ],
+     [
+      10256.1,
+      -29048.7
+     ],
+     [
+      13837.8,
+      -29587.0
+     ],
+     [
+      13837.8,
+      -24171.1
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      13837.8,
+      -24171.1
+     ],
+     [
+      13837.8,
+      -29522.3
+     ],
+     [
+      17419.0,
+      -29047.6
+     ],
+     [
+      20701.8,
+      -27265.7
+     ],
+     [
+      16503.2,
+      -23067.1
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z5S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      16503.2,
+      -23067.1
+     ],
+     [
+      20642.8,
+      -27206.7
+     ],
+     [
+      22792.8,
+      -24111.0
+     ],
+     [
+      22920.9,
+      -20401.7
+     ],
+     [
+      17607.2,
+      -20401.7
+     ]
+    ],
+    "description": "Long Beach International Airport (KLGB, large_airport) protection radius 8000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14526.8,
+      23328.8
+     ],
+     [
+      -15287.4,
+      25078.8
+     ],
+     [
+      -16694.1,
+      25828.3
+     ],
+     [
+      -18312.5,
+      25811.6
+     ],
+     [
+      -19661.5,
+      25038.1
+     ],
+     [
+      -20178.6,
+      23328.8
+     ],
+     [
+      -19785.5,
+      21590.7
+     ],
+     [
+      -18385.1,
+      20729.1
+     ],
+     [
+      -16657.4,
+      20796.5
+     ],
+     [
+      -15112.8,
+      21619.1
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z6S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15159.0,
+      23328.8
+     ],
+     [
+      -11528.4,
+      23328.8
+     ],
+     [
+      -11977.5,
+      25622.5
+     ],
+     [
+      -13098.8,
+      27744.9
+     ],
+     [
+      -15849.0,
+      24994.7
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15849.0,
+      24994.7
+     ],
+     [
+      -13348.6,
+      27495.1
+     ],
+     [
+      -15315.1,
+      28639.5
+     ],
+     [
+      -17514.9,
+      29316.5
+     ],
+     [
+      -17514.9,
+      25684.7
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17514.9,
+      25684.7
+     ],
+     [
+      -17514.9,
+      29119.2
+     ],
+     [
+      -19799.8,
+      28845.0
+     ],
+     [
+      -21753.7,
+      27567.6
+     ],
+     [
+      -19180.8,
+      24994.7
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19180.8,
+      24994.7
+     ],
+     [
+      -21674.9,
+      27488.8
+     ],
+     [
+      -23011.1,
+      25605.4
+     ],
+     [
+      -23246.1,
+      23328.8
+     ],
+     [
+      -19870.8,
+      23328.8
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19870.8,
+      23328.8
+     ],
+     [
+      -23428.2,
+      23328.8
+     ],
+     [
+      -23143.7,
+      20997.3
+     ],
+     [
+      -21720.6,
+      19123.1
+     ],
+     [
+      -19180.8,
+      21662.9
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -19180.8,
+      21662.9
+     ],
+     [
+      -21769.6,
+      19074.1
+     ],
+     [
+      -19858.6,
+      17670.6
+     ],
+     [
+      -17514.9,
+      17671.0
+     ],
+     [
+      -17514.9,
+      20972.9
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -17514.9,
+      20972.9
+     ],
+     [
+      -17514.9,
+      17655.9
+     ],
+     [
+      -15152.0,
+      17624.4
+     ],
+     [
+      -13470.6,
+      19284.5
+     ],
+     [
+      -15849.0,
+      21662.9
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   },
+   {
+    "id": "Z6S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15849.0,
+      21662.9
+     ],
+     [
+      -13266.8,
+      19080.7
+     ],
+     [
+      -12175.4,
+      21117.1
+     ],
+     [
+      -11460.2,
+      23328.8
+     ],
+     [
+      -15159.0,
+      23328.8
+     ]
+    ],
+    "description": "Van Nuys Airport (KVNY, medium_airport) protection radius 5000 m -- layered: shelf, floor 60 m",
+    "category": "nfz",
+    "z_min": 60.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "D"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": 96183.0,
+  "energy_k_v": 30.0,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_los_angeles_02",
+  "region": "los_angeles",
+  "region_center": [
+   34.0,
+   -118.3
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 6,
+  "zone_density": 0.2967,
+  "distance_slack": 1.08,
+  "altitude_band_width": 40.0,
+  "n_required": 4,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 83073.850069,
+  "lower_bound": 82070.1,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": 1.12,
+  "nl_style": "narrative",
+  "site_names": {
+   "A": "Mesa Heliport",
+   "B": "Los Angeles Unified School District Headquarters Helipad",
+   "C": "Garland Center Heliport",
+   "D": "Harbor/UCLA Medical Center Heliport",
+   "START": "520 North Central Avenue Heliport",
+   "DEST": "Century City Heliport"
+  },
+  "n_blocked_legs": 3,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

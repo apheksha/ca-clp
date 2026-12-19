@@ -189,7 +189,7 @@ class NoFlyZone:
         if self.kind == "circle":
             return G.closest_on_segment(self.centroid(), a, b)[2] <= self.radius + G.TOL
         vs = self._verts()
-        # exact fast reject (v12): any contact under the closed-set test (tolerance G.TOL) needs the bounding boxes to overlap within that tolerance,
+        # exact fast reject: any contact under the closed-set test (tolerance G.TOL) needs the bounding boxes to overlap within that tolerance,
         # so a gap larger than 1e-6 can never hide an intersection; this only skips work (large building sets made the oracle slow).
         e = 1e-6
         if (max(a[0], b[0]) < min(v[0] for v in vs) - e or min(a[0], b[0]) > max(v[0] for v in vs) + e
@@ -255,7 +255,7 @@ class Mission:
     speed_h: float = 10.0                  # horizontal speed (units/s) for the flight-time estimate
     speed_v: float = 2.0                   # climb speed (units/s)
     active: list = field(default_factory=lambda: list(ALL_FAMILIES))   # constraint families enforced (controlled single/combined tests)
-    # --- v10: physical models (all optional; defaults reproduce the earlier behaviour exactly) ---
+    # --- physical models (all optional; defaults reproduce the earlier behaviour exactly) ---
     unit_m: float = 1.0                    # metres per map unit (needed by the physical energy model, terrain and dynamics)
     energy_model: str = "proxy"            # "proxy": E = L + k_v A + k_wp n (route-length units) | "physical": battery energy in Wh (src/models/energy.py)
     vehicle: Any = None                    # vehicle profile name or parameter dict (config/vehicles.yaml); required for energy_model="physical"

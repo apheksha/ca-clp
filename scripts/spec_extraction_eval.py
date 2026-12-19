@@ -17,7 +17,7 @@ from src.planner.llm import make_client, LLMError, LLMResponse, stop_info
 from src.utils.io import append_jsonl, read_jsonl, env_manifest
 
 
-from src.utils.dotenv import load_dotenv   # v12: shared, BOM/quote tolerant
+from src.utils.dotenv import load_dotenv   # shared loader, tolerant of a BOM and quotes
 
 
 class TruthEcho:

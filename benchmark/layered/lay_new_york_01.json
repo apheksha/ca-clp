@@ -1,0 +1,1350 @@
+{
+ "scenario_id": "lay_new_york_01",
+ "difficulty": "real_medium",
+ "mission": {
+  "mission_id": "lay_new_york_01",
+  "description": "Route START(-6720,491.8) -> DEST(20968,13599) via A (Linden Airport) at (-24827, -11408), B (Martens Stadium Heliport) at (-21852, 6004), C (North Shore University Hospital Nr 2 Heliport) at (20622, 5493). Order: visit A before B; visit B before C. Altitude 30-100 m at all waypoints. No entry to or crossing of Z1 [LaGuardia Airport (KLGA, large_airport) protection radius 8000 m], Z2 [John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m], Z3 [Teterboro Airport (KTEB, medium_airport) protection radius 5000 m], Z4 [Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m]. Total length <= 116579 meters. Battery: 127464 energy units, where energy = route length + 30 x total climb (so low altitudes save battery). (START is Newport Helistop; DEST is Thomson Industries Inc Heliport.) Coordinates are meters east/north of the region center.",
+  "start": [
+   -6720.0,
+   491.8
+  ],
+  "destination": [
+   20967.5,
+   13599.2
+  ],
+  "required_waypoints": [
+   {
+    "id": "A",
+    "x": -24827.4,
+    "y": -11408.5
+   },
+   {
+    "id": "B",
+    "x": -21852.4,
+    "y": 6004.3
+   },
+   {
+    "id": "C",
+    "x": 20622.3,
+    "y": 5493.2
+   }
+  ],
+  "min_altitude": 30.0,
+  "max_altitude": 100.0,
+  "max_distance": 116579.0,
+  "no_fly_zones": [
+   {
+    "id": "Z1C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11039.8,
+      6360.2
+     ],
+     [
+      10305.5,
+      8884.8
+     ],
+     [
+      7964.6,
+      10480.4
+     ],
+     [
+      5225.0,
+      10460.3
+     ],
+     [
+      2928.8,
+      8947.6
+     ],
+     [
+      2027.2,
+      6360.2
+     ],
+     [
+      2745.0,
+      3773.9
+     ],
+     [
+      5199.4,
+      2187.9
+     ],
+     [
+      7822.5,
+      2105.8
+     ],
+     [
+      9975.5,
+      3918.6
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z1S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      10292.6,
+      6360.2
+     ],
+     [
+      16480.7,
+      6360.2
+     ],
+     [
+      15455.8,
+      10060.2
+     ],
+     [
+      13583.9,
+      13420.9
+     ],
+     [
+      9188.6,
+      9025.6
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      9188.6,
+      9025.6
+     ],
+     [
+      13040.1,
+      12877.1
+     ],
+     [
+      10348.6,
+      15595.5
+     ],
+     [
+      6523.2,
+      15609.7
+     ],
+     [
+      6523.2,
+      10129.6
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6523.2,
+      10129.6
+     ],
+     [
+      6523.2,
+      15954.7
+     ],
+     [
+      2733.2,
+      15510.2
+     ],
+     [
+      -442.7,
+      13326.1
+     ],
+     [
+      3857.8,
+      9025.6
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3857.8,
+      9025.6
+     ],
+     [
+      -479.6,
+      13363.0
+     ],
+     [
+      -2017.9,
+      9898.0
+     ],
+     [
+      -2799.3,
+      6360.2
+     ],
+     [
+      2753.8,
+      6360.2
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      2753.8,
+      6360.2
+     ],
+     [
+      -2607.4,
+      6360.2
+     ],
+     [
+      -2696.6,
+      2541.2
+     ],
+     [
+      -366.2,
+      -529.2
+     ],
+     [
+      3857.8,
+      3694.8
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      3857.8,
+      3694.8
+     ],
+     [
+      82.5,
+      -80.5
+     ],
+     [
+      3042.4,
+      -2043.3
+     ],
+     [
+      6523.2,
+      -3577.8
+     ],
+     [
+      6523.2,
+      2590.8
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      6523.2,
+      2590.8
+     ],
+     [
+      6523.2,
+      -3336.1
+     ],
+     [
+      10007.7,
+      -2052.2
+     ],
+     [
+      13117.8,
+      -234.4
+     ],
+     [
+      9188.6,
+      3694.8
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z1S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      9188.6,
+      3694.8
+     ],
+     [
+      13286.5,
+      -403.1
+     ],
+     [
+      14969.1,
+      2861.8
+     ],
+     [
+      16208.3,
+      6360.2
+     ],
+     [
+      10292.6,
+      6360.2
+     ]
+    ],
+    "description": "LaGuardia Airport (KLGA, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      19070.8,
+      -8957.1
+     ],
+     [
+      18008.5,
+      -6278.8
+     ],
+     [
+      15865.1,
+      -4559.6
+     ],
+     [
+      13027.1,
+      -4737.2
+     ],
+     [
+      11026.6,
+      -6244.0
+     ],
+     [
+      9613.1,
+      -8957.1
+     ],
+     [
+      10599.8,
+      -11621.3
+     ],
+     [
+      13027.8,
+      -13412.3
+     ],
+     [
+      15678.9,
+      -13455.6
+     ],
+     [
+      17780.4,
+      -11722.8
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z2S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      18153.8,
+      -8957.1
+     ],
+     [
+      24043.4,
+      -8957.1
+     ],
+     [
+      23137.0,
+      -5331.6
+     ],
+     [
+      21294.8,
+      -2046.7
+     ],
+     [
+      17049.8,
+      -6291.7
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17049.8,
+      -6291.7
+     ],
+     [
+      21228.8,
+      -2112.7
+     ],
+     [
+      18153.4,
+      142.1
+     ],
+     [
+      14384.4,
+      798.6
+     ],
+     [
+      14384.4,
+      -5187.7
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14384.4,
+      -5187.7
+     ],
+     [
+      14384.4,
+      361.5
+     ],
+     [
+      10798.3,
+      -299.5
+     ],
+     [
+      7679.9,
+      -2252.6
+     ],
+     [
+      11719.0,
+      -6291.7
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11719.0,
+      -6291.7
+     ],
+     [
+      7625.1,
+      -2197.8
+     ],
+     [
+      5256.3,
+      -5176.1
+     ],
+     [
+      5109.5,
+      -8957.1
+     ],
+     [
+      10615.0,
+      -8957.1
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      10615.0,
+      -8957.1
+     ],
+     [
+      5261.1,
+      -8957.1
+     ],
+     [
+      5924.6,
+      -12461.3
+     ],
+     [
+      7811.5,
+      -15530.0
+     ],
+     [
+      11719.0,
+      -11622.5
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      11719.0,
+      -11622.5
+     ],
+     [
+      7935.8,
+      -15405.7
+     ],
+     [
+      10878.4,
+      -17421.3
+     ],
+     [
+      14384.4,
+      -18011.9
+     ],
+     [
+      14384.4,
+      -12726.5
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      14384.4,
+      -12726.5
+     ],
+     [
+      14384.4,
+      -17972.7
+     ],
+     [
+      18177.1,
+      -18113.5
+     ],
+     [
+      21395.8,
+      -15968.5
+     ],
+     [
+      17049.8,
+      -11622.5
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z2S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      17049.8,
+      -11622.5
+     ],
+     [
+      21441.9,
+      -16014.6
+     ],
+     [
+      23374.5,
+      -12680.9
+     ],
+     [
+      24028.2,
+      -8957.1
+     ],
+     [
+      18153.8,
+      -8957.1
+     ]
+    ],
+    "description": "John F. Kennedy International Airport (KJFK, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -6701.3,
+      14466.6
+     ],
+     [
+      -7169.3,
+      16039.6
+     ],
+     [
+      -8419.3,
+      17007.6
+     ],
+     [
+      -10235.0,
+      17143.3
+     ],
+     [
+      -11509.8,
+      16194.1
+     ],
+     [
+      -12021.4,
+      14466.6
+     ],
+     [
+      -11626.4,
+      12764.1
+     ],
+     [
+      -10198.6,
+      11987.0
+     ],
+     [
+      -8511.7,
+      11693.8
+     ],
+     [
+      -7270.6,
+      12707.8
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z3S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -6981.7,
+      14466.6
+     ],
+     [
+      -3574.8,
+      14466.6
+     ],
+     [
+      -3939.8,
+      16702.4
+     ],
+     [
+      -5236.3,
+      18567.9
+     ],
+     [
+      -7671.7,
+      16132.5
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7671.7,
+      16132.5
+     ],
+     [
+      -5164.4,
+      18639.8
+     ],
+     [
+      -7172.6,
+      19693.4
+     ],
+     [
+      -9337.6,
+      20594.6
+     ],
+     [
+      -9337.6,
+      16822.5
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9337.6,
+      16822.5
+     ],
+     [
+      -9337.6,
+      20399.4
+     ],
+     [
+      -11580.1,
+      19880.6
+     ],
+     [
+      -13669.7,
+      18798.7
+     ],
+     [
+      -11003.5,
+      16132.5
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11003.5,
+      16132.5
+     ],
+     [
+      -13497.5,
+      18626.5
+     ],
+     [
+      -14618.7,
+      16654.1
+     ],
+     [
+      -15037.4,
+      14466.6
+     ],
+     [
+      -11693.5,
+      14466.6
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11693.5,
+      14466.6
+     ],
+     [
+      -15110.1,
+      14466.6
+     ],
+     [
+      -14905.7,
+      12160.2
+     ],
+     [
+      -13637.5,
+      10166.7
+     ],
+     [
+      -11003.5,
+      12800.7
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -11003.5,
+      12800.7
+     ],
+     [
+      -13552.3,
+      10251.9
+     ],
+     [
+      -11704.7,
+      8751.9
+     ],
+     [
+      -9337.6,
+      8326.9
+     ],
+     [
+      -9337.6,
+      12110.7
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -9337.6,
+      12110.7
+     ],
+     [
+      -9337.6,
+      8390.3
+     ],
+     [
+      -7000.8,
+      8825.1
+     ],
+     [
+      -5128.4,
+      10257.4
+     ],
+     [
+      -7671.7,
+      12800.7
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z3S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -7671.7,
+      12800.7
+     ],
+     [
+      -5328.7,
+      10457.7
+     ],
+     [
+      -3619.4,
+      12098.0
+     ],
+     [
+      -3586.3,
+      14466.6
+     ],
+     [
+      -6981.7,
+      14466.6
+     ]
+    ],
+    "description": "Teterboro Airport (KTEB, medium_airport) protection radius 5000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4C",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14410.1,
+      -3402.6
+     ],
+     [
+      -15266.6,
+      -581.8
+     ],
+     [
+      -17208.5,
+      1127.6
+     ],
+     [
+      -19849.2,
+      815.3
+     ],
+     [
+      -22344.0,
+      -840.4
+     ],
+     [
+      -23085.0,
+      -3402.6
+     ],
+     [
+      -22128.8,
+      -6168.8
+     ],
+     [
+      -19873.2,
+      -7630.4
+     ],
+     [
+      -17196.4,
+      -7572.8
+     ],
+     [
+      -15055.7,
+      -5933.7
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: core, surface to unlimited",
+    "category": "nfz",
+    "z_min": null,
+    "z_max": null
+   },
+   {
+    "id": "Z4S1",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -14817.1,
+      -3402.6
+     ],
+     [
+      -8890.6,
+      -3402.6
+     ],
+     [
+      -9839.2,
+      220.6
+     ],
+     [
+      -11719.5,
+      3464.4
+     ],
+     [
+      -15921.1,
+      -737.2
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S2",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15921.1,
+      -737.2
+     ],
+     [
+      -11582.1,
+      3601.8
+     ],
+     [
+      -15108.0,
+      4995.2
+     ],
+     [
+      -18586.5,
+      5623.9
+     ],
+     [
+      -18586.5,
+      366.8
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S3",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18586.5,
+      366.8
+     ],
+     [
+      -18586.5,
+      5782.7
+     ],
+     [
+      -22182.2,
+      5278.3
+     ],
+     [
+      -25138.7,
+      3149.6
+     ],
+     [
+      -21251.9,
+      -737.2
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S4",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21251.9,
+      -737.2
+     ],
+     [
+      -25643.8,
+      3654.7
+     ],
+     [
+      -27343.0,
+      224.5
+     ],
+     [
+      -28135.5,
+      -3402.6
+     ],
+     [
+      -22355.9,
+      -3402.6
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S5",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -22355.9,
+      -3402.6
+     ],
+     [
+      -28376.6,
+      -3402.6
+     ],
+     [
+      -27454.6,
+      -7075.9
+     ],
+     [
+      -25492.1,
+      -10308.2
+     ],
+     [
+      -21251.9,
+      -6068.0
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S6",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -21251.9,
+      -6068.0
+     ],
+     [
+      -25462.5,
+      -10278.6
+     ],
+     [
+      -22300.5,
+      -12368.9
+     ],
+     [
+      -18586.5,
+      -13098.8
+     ],
+     [
+      -18586.5,
+      -7172.0
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S7",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -18586.5,
+      -7172.0
+     ],
+     [
+      -18586.5,
+      -13386.1
+     ],
+     [
+      -14959.7,
+      -12158.5
+     ],
+     [
+      -12004.3,
+      -9984.8
+     ],
+     [
+      -15921.1,
+      -6068.0
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   },
+   {
+    "id": "Z4S8",
+    "kind": "polygon",
+    "center": null,
+    "radius": null,
+    "vertices": [
+     [
+      -15921.1,
+      -6068.0
+     ],
+     [
+      -12097.5,
+      -9891.6
+     ],
+     [
+      -9556.7,
+      -7142.9
+     ],
+     [
+      -8885.1,
+      -3402.6
+     ],
+     [
+      -14817.1,
+      -3402.6
+     ]
+    ],
+    "description": "Newark Liberty International Airport (KEWR, large_airport) protection radius 8000 m -- layered: shelf, floor 65 m",
+    "category": "nfz",
+    "z_min": 65.0,
+    "z_max": null
+   }
+  ],
+  "ordering": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C"
+   ]
+  ],
+  "position_tolerance": 1.0,
+  "start_altitude": 0.0,
+  "max_energy": 127464.0,
+  "energy_k_v": 30.0,
+  "energy_k_wp": 0.0,
+  "speed_h": 10.0,
+  "speed_v": 2.0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "unit_m": 1.0,
+  "energy_model": "proxy",
+  "vehicle": null,
+  "payload_kg": 0.0,
+  "wind": null,
+  "terrain": null,
+  "min_agl": 0.0,
+  "max_agl": null,
+  "terrain_exempt_m": 0.0
+ },
+ "metadata": {
+  "source": "layered from real_new_york_01",
+  "region": "new_york",
+  "region_center": [
+   40.72,
+   -73.95
+  ],
+  "airports_csv_sha256": "fe7f0d9dc2646e41b0cc520f1733d99b9c76a6b26a3e6a55f66fa89e62083ad5",
+  "n_zones": 4,
+  "zone_density": 0.2768,
+  "distance_slack": 1.2,
+  "altitude_band_width": 70.0,
+  "n_required": 3,
+  "feasibility": "FEASIBLE",
+  "witness_distance": 90806.753992,
+  "lower_bound": 89924.1,
+  "infeasible_kind": null,
+  "n_polygon_zones": 0,
+  "active": [
+   "altitude",
+   "no_fly_zone",
+   "distance",
+   "ordering",
+   "energy"
+  ],
+  "n_active": 5,
+  "n_obstacles": 0,
+  "witness_energy": null,
+  "energy_slack": 1.3,
+  "nl_style": "terse",
+  "site_names": {
+   "A": "Linden Airport",
+   "B": "Martens Stadium Heliport",
+   "C": "North Shore University Hospital Nr 2 Heliport",
+   "START": "Newport Helistop",
+   "DEST": "Thomson Industries Inc Heliport"
+  },
+  "n_blocked_legs": 2,
+  "assumptions": "zone radii by airport type, altitude band <=120 m AGL, equirectangular projection",
+  "layered": {
+   "core": 0.6,
+   "shelf": 1.25,
+   "n_core": 10,
+   "n_sectors": 8,
+   "seed": 2027
+  }
+ }
+}

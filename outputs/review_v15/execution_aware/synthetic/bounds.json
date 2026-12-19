@@ -1,0 +1,21 @@
+{
+ "set": "synthetic",
+ "vehicle": "generic_quad_large",
+ "unit_m": 20.0,
+ "calibration_flights": 2334,
+ "calibration_seeds": [
+  0,
+  1,
+  2
+ ],
+ "quantile": 0.95,
+ "bounds": {
+  "e_z": 2.9,
+  "e_xy": 17.7,
+  "R": 43.55555555555556,
+  "climb_gradient": 0.14285714285714285,
+  "site_tol_m": 6.0
+ },
+ "e_z_raw": 2.9477484099157536,
+ "e_xy_raw": 17.720026946233716
+}

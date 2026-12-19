@@ -1,0 +1,80 @@
+{
+ "missions": 53,
+ "feasible": 53,
+ "first_plan_valid": 25,
+ "first_plan_shelf_violation": 28,
+ "conditions": {
+  "B_llm_verify": {
+   "n": 53,
+   "success": 25,
+   "rate": 0.4716981132075472,
+   "ci": [
+    0.343820276089814,
+    0.6034014769924354
+   ],
+   "under_shelf": 24,
+   "failure_violations": {
+    "NFZ_SEGMENT": 28
+   }
+  },
+  "E_classical": {
+   "n": 53,
+   "success": 53,
+   "rate": 1.0,
+   "ci": [
+    0.9324156955469234,
+    1.0
+   ],
+   "under_shelf": 53,
+   "failure_violations": {}
+  },
+  "F_astar": {
+   "n": 53,
+   "success": 33,
+   "rate": 0.6226415094339622,
+   "ci": [
+    0.4880665023609231,
+    0.7406392342826617
+   ],
+   "under_shelf": 3,
+   "failure_violations": {
+    "": 14,
+    "DISTANCE_EXCEEDED": 4,
+    "DISTANCE_EXCEEDED+ENERGY_EXCEEDED": 2
+   }
+  },
+  "G_direct_full": {
+   "n": 53,
+   "success": 53,
+   "rate": 1.0,
+   "ci": [
+    0.9324156955469234,
+    1.0
+   ],
+   "under_shelf": 52,
+   "failure_violations": {}
+  },
+  "G_direct_full_witness": {
+   "n": 53,
+   "success": 53,
+   "rate": 1.0,
+   "ci": [
+    0.9324156955469234,
+    1.0
+   ],
+   "under_shelf": 52,
+   "failure_violations": {}
+  },
+  "G_direct_patch": {
+   "n": 53,
+   "success": 53,
+   "rate": 1.0,
+   "ci": [
+    0.9324156955469234,
+    1.0
+   ],
+   "under_shelf": 52,
+   "failure_violations": {}
+  }
+ }
+}
